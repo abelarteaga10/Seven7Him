@@ -1,0 +1,187 @@
+{
+  "numero": 288,
+  "titulo": "Al contemplarte, mi Salvador",
+  "audio": "himnos audio/288AlContemplarteMiSalvador.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Al contemplarte, mi Salvador,",
+        "y al meditar en tu gran amor,"
+      ],
+      "inicio_ms": 12580,
+      "fin_ms": 25080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "veo en mi vida mucho pecar.",
+        "Tómala, Cristo, quiero triunfar."
+      ],
+      "inicio_ms": 25080,
+      "fin_ms": 37580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cubre mi vida, Cristo Jesús.",
+        "Blanca cual nieve la hace tu luz."
+      ],
+      "inicio_ms": 37580,
+      "fin_ms": 50280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tuya es mi vida, soy pecador,",
+        "pero en tu nombre soy vencedor."
+      ],
+      "inicio_ms": 50280,
+      "fin_ms": 64180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hondas heridas de transgresión",
+        "manchan mi vida sin tu perdón."
+      ],
+      "inicio_ms": 64180,
+      "fin_ms": 76980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cúbreme, Cristo, mora en mí,",
+        "vive tu vida, vívela en mí."
+      ],
+      "inicio_ms": 76980,
+      "fin_ms": 88380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cubre mi vida, Cristo Jesús.",
+        "Blanca cual nieve la hace tu luz."
+      ],
+      "inicio_ms": 88380,
+      "fin_ms": 101180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tuya es mi vida, soy pecador,",
+        "pero en tu nombre soy vencedor."
+      ],
+      "inicio_ms": 101180,
+      "fin_ms": 114280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dame la dicha de tu perdón,",
+        "dame tu manto de salvación;"
+      ],
+      "inicio_ms": 114280,
+      "fin_ms": 126980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cristo, lo acepto, dejo el pecar,",
+        "dame las fuerzas para triunfar."
+      ],
+      "inicio_ms": 126980,
+      "fin_ms": 139180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cubre mi vida, Cristo Jesús.",
+        "Blanca cual nieve la hace tu luz."
+      ],
+      "inicio_ms": 139180,
+      "fin_ms": 151980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tuya es mi vida, soy pecador,",
+        "pero en tu nombre soy vencedor."
+      ],
+      "inicio_ms": 151980,
+      "fin_ms": 165180
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Reconciliado por tu morir,",
+        "justificado por tu vivir,"
+      ],
+      "inicio_ms": 165180,
+      "fin_ms": 177780
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "santificado por tu poder,",
+        "glorificado al verte volver."
+      ],
+      "inicio_ms": 177780,
+      "fin_ms": 190280
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cubre mi vida, Cristo Jesús.",
+        "Blanca cual nieve la hace tu luz."
+      ],
+      "inicio_ms": 190280,
+      "fin_ms": 203580
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tuya es mi vida, soy pecador,",
+        "pero en tu nombre soy vencedor."
+      ],
+      "inicio_ms": 203580,
+      "fin_ms": 218800
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 220682
+}

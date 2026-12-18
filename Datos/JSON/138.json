@@ -1,0 +1,191 @@
+{
+  "numero": 138,
+  "titulo": "De mi amante Salvador",
+  "audio": "himnos audio/138DeMiAmanteSalvador.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "De mi amante Salvador cantaré el inmenso amor;",
+        "gloriareme en el favor de Jesús."
+      ],
+      "inicio_ms": 13485,
+      "fin_ms": 25076
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "De tinieblas me llamó, de cadenas me libró,",
+        "de la muerte me salvó, mi Jesús."
+      ],
+      "inicio_ms": 25076,
+      "fin_ms": 36402
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Mi Jesús! ¡Mi Jesús!",
+        "¡Cuán precioso es el nombre de Jesús!",
+        "Con su sangre me limpió,"
+      ],
+      "inicio_ms": 36402,
+      "fin_ms": 48853
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "de su gozo me llenó,",
+        "de su vida me dotó, mi Jesús."
+      ],
+      "inicio_ms": 48853,
+      "fin_ms": 60110
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Oh, qué triste condición de mi impío corazón!",
+        "Lo salvó de perdición mi Jesús."
+      ],
+      "inicio_ms": 60110,
+      "fin_ms": 71337
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mi pecado perdonó, de la ruina me salvó,",
+        "de la angustia me sacó mi Jesús."
+      ],
+      "inicio_ms": 71337,
+      "fin_ms": 83308
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Mi Jesús! ¡Mi Jesús!",
+        "¡Cuán precioso es el nombre de Jesús!",
+        "Con su sangre me limpió,"
+      ],
+      "inicio_ms": 83308,
+      "fin_ms": 96185
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "de su gozo me llenó,",
+        "de su vida me dotó, mi Jesús."
+      ],
+      "inicio_ms": 96185,
+      "fin_ms": 107035
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Por el mundo al vagar, solitario, sin hogar,",
+        "ignoraba el amor de Jesús."
+      ],
+      "inicio_ms": 107035,
+      "fin_ms": 118412
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mas las lágrimas de ayer han pasado, y hoy placer",
+        "ya comienzo a tener en Jesús."
+      ],
+      "inicio_ms": 118412,
+      "fin_ms": 130458
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Mi Jesús! ¡Mi Jesús!",
+        "¡Cuán precioso es el nombre de Jesús!",
+        "Con su sangre me limpió,"
+      ],
+      "inicio_ms": 130458,
+      "fin_ms": 143110
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "de su gozo me llenó,",
+        "de su vida me dotó, mi Jesús."
+      ],
+      "inicio_ms": 143110,
+      "fin_ms": 154110
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "De lo falso a la verdad, de lo impuro a santidad,",
+        "ya me trajo la bondad de Jesús."
+      ],
+      "inicio_ms": 154110,
+      "fin_ms": 174029
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Y hecho fuerte en la virtud de su perennal salud,",
+        "himnos doy de gratitud a Jesús."
+      ],
+      "inicio_ms": 174029,
+      "fin_ms": 180408
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Mi Jesús! ¡Mi Jesús!",
+        "¡Cuán precioso es el nombre de Jesús!",
+        "Con su sangre me limpió,"
+      ],
+      "inicio_ms": 180408,
+      "fin_ms": 190351
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "de su gozo me llenó,",
+        "de su vida me dotó, mi Jesús."
+      ],
+      "inicio_ms": 190351,
+      "fin_ms": 203250
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 206315
+}

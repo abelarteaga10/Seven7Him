@@ -1,0 +1,161 @@
+{
+  "numero": 337,
+  "titulo": "Nunca más adiós",
+  "audio": "himnos audio/337NuncaMsAdis.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [
+    "Coro muy largo: revisar legibilidad"
+  ],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hay una tierra sin maldad,",
+        "de dicha, paz y amor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "con días sin oscuridad",
+        "y goces sin dolor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vamos a la tierra de Emanuel,",
+        "la trompeta ya nos llama a Sion.",
+        "Reinaremos siempre allí con él",
+        "y nunca habrá separación.",
+        "¡Qué! ¿Nunca más adiós?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No, ¡nunca más adiós!",
+        "¡Qué! ¿Nunca más adiós?",
+        "No, ¡nunca más adiós!",
+        "Reinaremos siempre allí con él",
+        "y nunca habrá separación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Es siempre primavera allá",
+        "y sin marchita flor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Muy poco nos separa ya",
+        "de ese hogar mejor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vamos a la tierra de Emanuel,",
+        "la trompeta ya nos llama a Sion.",
+        "Reinaremos siempre allí con él",
+        "y nunca habrá separación.",
+        "¡Qué! ¿Nunca más adiós?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No, ¡nunca más adiós!",
+        "¡Qué! ¿Nunca más adiós?",
+        "No, ¡nunca más adiós!",
+        "Reinaremos siempre allí con él",
+        "y nunca habrá separación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Si pudiésemos cual Moisés mirar",
+        "la hermosa tierra más allá,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "los placeres que este mundo da",
+        "no nos encantarían más."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vamos a la tierra de Emanuel,",
+        "la trompeta ya nos llama a Sion.",
+        "Reinaremos siempre allí con él",
+        "y nunca habrá separación.",
+        "¡Qué! ¿Nunca más adiós?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No, ¡nunca más adiós!",
+        "¡Qué! ¿Nunca más adiós?",
+        "No, ¡nunca más adiós!",
+        "Reinaremos siempre allí con él",
+        "y nunca habrá separación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

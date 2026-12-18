@@ -1,0 +1,80 @@
+{
+  "numero": 75,
+  "titulo": "Grande es Jehová",
+  "audio": "himnos audio/075GrandeEsJehov.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Grande es Jehová, poderoso Señor;",
+        "a su nombre rendimos honor.",
+        "Grande es Jehová, el supremo Hacedor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "bondadoso nos da su amor.",
+        "Grande es Jehová, y digno de gloria;",
+        "Dios sin igual, bendito Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Grande es Jehová, alcemos la voz",
+        "con santa unción;",
+        "grande es Jehová, grande es Jehová."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Grande es Jehová, poderoso Señor;",
+        "a su nombre rendimos honor.",
+        "Grande es Jehová, el supremo Hacedor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "bondadoso nos da su amor.",
+        "Grande eres tú, y digno de gloria;",
+        "te exaltaré, mi Dios y mi Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Grande eres tú, te alabaré con todo mi ser;",
+        "grande eres tú, grande eres tú."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

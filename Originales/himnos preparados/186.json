@@ -1,0 +1,97 @@
+{
+  "numero": 186,
+  "titulo": "Hace años escuché",
+  "audio": "himnos audio/186HaceAosEscuch.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hace años escuché que Jesús volverá;",
+        "con gozo acepté esta verdad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "La esperanza firme está, pues ahora bien yo sé",
+        "que mi Cristo muy pronto volverá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Todo proclama con poder,",
+        "y las señales anuncian ya el fin."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Atención: la vista levantad,",
+        "la redención muy cerca ya está."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Odio y guerras por doquier; violencia y maldad.",
+        "No dudes, vendrá el buen Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Su promesa cumplirá, por sus hijos volverá;",
+        "sí, confiad, pronto nuestro Rey vendrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Todo proclama con poder,",
+        "y las señales anuncian ya el fin."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Atención: la vista levantad,",
+        "la redención muy cerca ya está."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

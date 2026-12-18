@@ -1,0 +1,77 @@
+{
+  "numero": 207,
+  "titulo": "Dios nos habla",
+  "audio": "himnos audio/207DiosNosHabla.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dios nos habla por profetas; su Palabra nos envió.",
+        "Pues fielmente cada uno el mensaje transmitió."
+      ],
+      "inicio_ms": 11980,
+      "fin_ms": 46980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En el mundo tormentoso roca firme es su voz.",
+        "Dios no cambia; Dios nos ama, y sus dones nos dará."
+      ],
+      "inicio_ms": 46980,
+      "fin_ms": 66980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Dios nos habla por su Hijo; el Eterno se encarnó.",
+        "Él es uno con el Padre y su gloria reveló."
+      ],
+      "inicio_ms": 66980,
+      "fin_ms": 104180
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo dijo: \"Soy la Vida, el Camino, la Verdad;",
+        "al que crea en mi nombre vida eterna le daré\"."
+      ],
+      "inicio_ms": 104180,
+      "fin_ms": 124880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Por su Espíritu, Dios habla; nos ayuda a entender",
+        "la Palabra revelada que da vida y poder."
+      ],
+      "inicio_ms": 124880,
+      "fin_ms": 161180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La por cae y se seca, mas la Biblia durará.",
+        "Ilumina nuestra mente, y renueva nuestro ser."
+      ],
+      "inicio_ms": 161180,
+      "fin_ms": 190900
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 194194
+}

@@ -1,0 +1,97 @@
+{
+  "numero": 249,
+  "titulo": "Tal como soy",
+  "audio": "himnos audio/249TalComoSoy.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tal como soy de pecador,",
+        "sin otra fianza que tu amor,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "a tu llamado vengo a ti,",
+        "Cordero de Dios, heme aquí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tal como soy, buscando paz,",
+        "en mi desgracia y mal tenaz,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "combate rudo siento en mí",
+        "Cordero de Dios, heme aquí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tal como soy, con mi maldad,",
+        "miseria, pena y ceguedad,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "pues hay remedio pleno en ti,",
+        "Cordero de Dios, heme aquí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Tal como soy, me aceptarás;",
+        "perdón y alivio me darás,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "pues tu promesa ya creí,",
+        "Cordero de Dios, heme aquí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "numero": 93,
+  "titulo": "Hubo Uno que quiso",
+  "audio": "himnos audio/093HuboUnoQueQuiso.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hubo Uno que quiso por mí padecer",
+        "y morir, por mi alma salvar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "el camino tan cruento a la cruz recorrer,",
+        "para así mis pecados lavar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡En la cruz, en la cruz",
+        "mis pecados clavó!",
+        "¡Cuánto quiso por mí padecer!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con angustia a la cruz",
+        "fue el benigno Jesús,",
+        "y en su cuerpo mis culpas llevó."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El es todo ternura y amor para mí,",
+        "mi alma impura su sangre lavó;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "ya no hay condenación, libre soy, yo lo sé;",
+        "mi pecado en la cruz él clavó."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡En la cruz, en la cruz",
+        "mis pecados clavó!",
+        "¡Cuánto quiso por mí padecer!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con angustia a la cruz",
+        "fue el benigno Jesús,",
+        "y en su cuerpo mis culpas llevó."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Me atendré al Maestro, jamás dejaré",
+        "el sendero que él mismo trazó,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y mis labios y mi alma alzarán su canción,",
+        "pues él todas mis culpas quitó."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡En la cruz, en la cruz",
+        "mis pecados clavó!",
+        "¡Cuánto quiso por mí padecer!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con angustia a la cruz",
+        "fue el benigno Jesús,",
+        "y en su cuerpo mis culpas llevó."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

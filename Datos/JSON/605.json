@@ -1,0 +1,55 @@
+{
+  "numero": 605,
+  "titulo": "Jesús tiene tiempo",
+  "audio": "himnos audio/605JessTieneTiempo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mientras Jesús enseñaba a la gente,",
+        "madres traían sus niños a él."
+      ],
+      "inicio_ms": 6680,
+      "fin_ms": 19680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "\"Salgan, no estorben\", dijeron algunos;",
+        "\"no tiene tiempo, salid\"."
+      ],
+      "inicio_ms": 19680,
+      "fin_ms": 31880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "\"Por favor, den lugar, que se acerquen a mí;",
+        "vengan ya, sin temor, pues los quiero recibir."
+      ],
+      "inicio_ms": 31880,
+      "fin_ms": 45280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Para dar bendición tengo tiempo y amor;",
+        "de los niños mi reino será\"."
+      ],
+      "inicio_ms": 45280,
+      "fin_ms": 60800
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 64836
+}

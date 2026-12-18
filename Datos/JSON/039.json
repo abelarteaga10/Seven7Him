@@ -1,0 +1,55 @@
+{
+  "numero": 39,
+  "titulo": "Despide hoy tu grey",
+  "audio": "himnos audio/039DespideHoyTuGrey.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Despide hoy tu grey",
+        "en paz y bendición,"
+      ],
+      "inicio_ms": 10180,
+      "fin_ms": 19280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y las palabras de tu Ley",
+        "conserve el corazón."
+      ],
+      "inicio_ms": 19280,
+      "fin_ms": 28980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Enséñanos, Señor,",
+        "tu Ley a meditar,"
+      ],
+      "inicio_ms": 28980,
+      "fin_ms": 38580
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "vivir unidos en amor,",
+        "y en él por siempre andar."
+      ],
+      "inicio_ms": 38580,
+      "fin_ms": 51900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 54909
+}

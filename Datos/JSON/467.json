@@ -1,0 +1,187 @@
+{
+  "numero": 467,
+  "titulo": "¡Siempre el Salvador conmigo!",
+  "audio": "himnos audio/467siempreElSalvadorConmigo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Siempre el Salvador conmigo!",
+        "Nada soy sin su poder."
+      ],
+      "inicio_ms": 20480,
+      "fin_ms": 28280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Su presencia necesito:",
+        "voy, sin él, a perecer."
+      ],
+      "inicio_ms": 28280,
+      "fin_ms": 36480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Me guiará mi Salvador;",
+        "hoy en él yo confiaré."
+      ],
+      "inicio_ms": 36480,
+      "fin_ms": 45880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con amor donde él me lleve",
+        "sus pisadas seguiré."
+      ],
+      "inicio_ms": 45880,
+      "fin_ms": 56480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Siempre el Salvador conmigo!",
+        "Puédeme la fe faltar."
+      ],
+      "inicio_ms": 56480,
+      "fin_ms": 64880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Sus palabras me consuelan;",
+        "cual él nadie puede hablar."
+      ],
+      "inicio_ms": 64880,
+      "fin_ms": 71980
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Me guiará mi Salvador;",
+        "hoy en él yo confiaré."
+      ],
+      "inicio_ms": 71980,
+      "fin_ms": 82080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con amor donde él me lleve",
+        "sus pisadas seguiré."
+      ],
+      "inicio_ms": 82080,
+      "fin_ms": 93280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Siempre el Salvador conmigo!",
+        "Ilumíneme su faz"
+      ],
+      "inicio_ms": 93280,
+      "fin_ms": 100580
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "en la calma, en la tormenta,",
+        "en la lucha y en la paz."
+      ],
+      "inicio_ms": 100580,
+      "fin_ms": 107980
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Me guiará mi Salvador;",
+        "hoy en él yo confiaré."
+      ],
+      "inicio_ms": 107980,
+      "fin_ms": 117980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con amor donde él me lleve",
+        "sus pisadas seguiré."
+      ],
+      "inicio_ms": 117980,
+      "fin_ms": 129380
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¡Siempre el Salvador conmigo!",
+        "Sus consejos me guiarán"
+      ],
+      "inicio_ms": 129380,
+      "fin_ms": 136880
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "hasta que esté en la orilla",
+        "anhelada del Jordán."
+      ],
+      "inicio_ms": 136880,
+      "fin_ms": 144580
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Me guiará mi Salvador;",
+        "hoy en él yo confiaré."
+      ],
+      "inicio_ms": 144580,
+      "fin_ms": 154280
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con amor donde él me lleve",
+        "sus pisadas seguiré."
+      ],
+      "inicio_ms": 154280,
+      "fin_ms": 166700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 169796
+}

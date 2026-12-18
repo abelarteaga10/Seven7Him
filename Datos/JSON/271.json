@@ -1,0 +1,143 @@
+{
+  "numero": 271,
+  "titulo": "Hoy me llama el mundo en vano",
+  "audio": "himnos audio/271HoyMeLlamaElMundoEnVano.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hoy me llama el mundo en vano,",
+        "quiero ser cual Cristo;"
+      ],
+      "inicio_ms": 11580,
+      "fin_ms": 20680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "ya no sirvo a lo mundano,",
+        "quiero ser cual Cristo."
+      ],
+      "inicio_ms": 20680,
+      "fin_ms": 30480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Ser como él de corazón!,",
+        "es mi sola aspiración;"
+      ],
+      "inicio_ms": 30480,
+      "fin_ms": 39980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en cualquiera condición",
+        "quiero ser cual Cristo."
+      ],
+      "inicio_ms": 39980,
+      "fin_ms": 50380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mis cadenas Cristo ha roto,",
+        "quiero ser cual Cristo;"
+      ],
+      "inicio_ms": 50380,
+      "fin_ms": 59280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "su servicio haré devoto,",
+        "quiero ser cual Cristo."
+      ],
+      "inicio_ms": 59280,
+      "fin_ms": 68780
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Ser como él de corazón!,",
+        "es mi sola aspiración;"
+      ],
+      "inicio_ms": 68780,
+      "fin_ms": 78680
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en cualquiera condición",
+        "quiero ser cual Cristo."
+      ],
+      "inicio_ms": 78680,
+      "fin_ms": 88780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Él al cielo va a llevarme,",
+        "quiero ser cual Cristo;"
+      ],
+      "inicio_ms": 88780,
+      "fin_ms": 97780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y corona quiere darme,",
+        "quiero ser cual Cristo."
+      ],
+      "inicio_ms": 97780,
+      "fin_ms": 107580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Ser como él de corazón!,",
+        "es mi sola aspiración;"
+      ],
+      "inicio_ms": 107580,
+      "fin_ms": 117680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en cualquiera condición",
+        "quiero ser cual Cristo."
+      ],
+      "inicio_ms": 117680,
+      "fin_ms": 130300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 132389
+}

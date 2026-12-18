@@ -1,0 +1,104 @@
+{
+  "numero": 372,
+  "titulo": "¿Cómo agradecer?",
+  "audio": "himnos audio/372cmoAgradecer.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Cómo agradecer lo que hiciste en mi favor?",
+        "Aunque indigno soy, me salvaste por tu gran amor.",
+        "Las voces de un millón de seres"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "no alcanzan para agradecer;",
+        "pues lo que soy,",
+        "y lo que espero ser,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "lo debo todo a ti.",
+        "A Dios sea gloria,",
+        "a Dios sea gloria,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "a Dios sea gloria,",
+        "¡tanto hizo por mí!",
+        "Me salvó con su sangre,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "me libró del pecado;",
+        "a Dios sea gloria,",
+        "¡tanto hizo por mí!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Quiero vivir, Señor,",
+        "para agradarte solo a ti;",
+        "y si algo puedo lograr"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "te daré la gloria, mi Salvador.",
+        "Me salvó con su sangre,",
+        "me libró del pecado;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "a Dios sea gloria",
+        "¡tanto hizo por mí!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

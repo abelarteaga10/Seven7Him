@@ -1,0 +1,144 @@
+{
+  "numero": 103,
+  "titulo": "Jesús resucitado",
+  "audio": "himnos audio/103JessResucitado.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús resucitado está en el mundo hoy.",
+        "Los hombres no lo creen. mas yo seguro estoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Su tierna mano siento y puedo oír su voz,",
+        "y encuentro dondequiera al Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús, Jesús mi Cristo vive hoy.",
+        "Hablándome, mirándome, conmigo va el Señor.",
+        "Jesús, Jesús, imparte salvación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Contento voy, pues suyo soy:",
+        "ganó mi corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Por dondequiera miro, lo puedo contemplar.",
+        "Y si la angustia llena mi alma de pesar,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "yo sé que Cristo vive y al fin me llevará",
+        "al a mansión del cielo, donde él está."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús, Jesús mi Cristo vive hoy.",
+        "Hablándome, mirándome, conmigo va el Señor.",
+        "Jesús, Jesús, imparte salvación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Contento voy, pues suyo soy:",
+        "ganó mi corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Alégrate, cristiano! Tu voz levanta ya",
+        "y canta aleluya al Padre celestial."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Nos trajo esperanza de eterna salvación,",
+        "pues en su Hijo amado hay redención."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús, Jesús mi Cristo vive hoy.",
+        "Hablándome, mirándome, conmigo va el Señor.",
+        "Jesús, Jesús, imparte salvación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Contento voy, pues suyo soy:",
+        "ganó mi corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "numero": 344,
+  "titulo": "Entonad un himno",
+  "audio": "himnos audio/344EntonadUnHimno.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Entonad un himno que alegre el corazón,",
+        "vamos pronto a nuestro eterno hogar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "porque pasará esta noche de aflicción,",
+        "vamos pronto a nuestro eterno hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vamos pronto, sí, vamos pronto, sí,",
+        "a cruzar el fiero mar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "tras la tempestad, nos veremos más alla;",
+        "vamos pronto a nuestro eterno hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuanto pida Dios el fiel siervo cumplirá,",
+        "vamos pronto a nuestro eterno hogar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y su Espíritu nuevas fuerzas nos dará,",
+        "vamos pronto a nuestro eterno hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vamos pronto, sí, vamos pronto, sí,",
+        "a cruzar el fiero mar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "tras la tempestad, nos veremos más alla;",
+        "vamos pronto a nuestro eterno hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Id a encaminar a los extraviados pies,",
+        "vamos pronto a nuestro eterno hogar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "el amor de Cristo enseñad con sencillez,",
+        "vamos pronto a nuestro eterno hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vamos pronto, sí, vamos pronto, sí,",
+        "a cruzar el fiero mar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "tras la tempestad, nos veremos más alla;",
+        "vamos pronto a nuestro eterno hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Hay perfecta paz y reposo más allá,",
+        "vamos pronto a nuestro eterno hogar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "en la Tierra Nueva ya lágrimas no habrá,",
+        "vamos pronto a nuestro eterno hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vamos pronto, sí, vamos pronto, sí,",
+        "a cruzar el fiero mar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "tras la tempestad, nos veremos más alla;",
+        "vamos pronto a nuestro eterno hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

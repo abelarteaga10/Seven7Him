@@ -1,0 +1,141 @@
+{
+  "numero": 220,
+  "titulo": "Allá la puerta abierta está",
+  "audio": "himnos audio/220AllLaPuertaAbiertaEst.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Allá la puerta abierta está,",
+        "su luz es refulgente."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "La cruz se mira más allá,",
+        "señal de amor ferviente."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, cuánto me ama Dios a mí!",
+        "La puerta abierta está por mí,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "por mí, por mí.",
+        "Sí, quiero entrar allí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si tienes fe avanza tú;",
+        "la puerta es franca ahora."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si quieres palma, ten la cruz,",
+        "señal de eterna gloria."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, cuánto me ama Dios a mí!",
+        "La puerta abierta está por mí,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "por mí, por mí.",
+        "Sí, quiero entrar allí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Pasando el río, más allá,",
+        "en celestial pradera,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "con Cristo gozo y paz habrá,",
+        "¡eterna primavera!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, cuánto me ama Dios a mí!",
+        "La puerta abierta está por mí,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "por mí, por mí.",
+        "Sí, quiero entrar allí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

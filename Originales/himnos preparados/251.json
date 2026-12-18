@@ -1,0 +1,97 @@
+{
+  "numero": 251,
+  "titulo": "No yo, sino él",
+  "audio": "himnos audio/251NoYoSinol.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "No yo, sino él, reciba amor y honra;",
+        "no yo, sino él, en mí ha de reinar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "no yo, sino él, en todo cuanto haga;",
+        "no yo, sino él, en todo mi pensar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No yo, sino él, a confortar mis penas;",
+        "no yo, sino él, mis llantos a enjugar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "no yo, sino él, a aligerar mis cargas,",
+        "no yo, sino él, mi duda a disipar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Jesús, no más diré palabra ociosa;",
+        "Jesús, no más, quisiera yo pecar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Jesús, no más, me venza el orgullo;",
+        "Jesús, no más, inspire el \"yo\" mi hablar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "No yo, sino él, lo que me falta suple;",
+        "no yo, sino él, da fuerza y sanidad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Jesús a ti, mi espíritu, alma y cuerpo,",
+        "lo rindo hoy por la eternidad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

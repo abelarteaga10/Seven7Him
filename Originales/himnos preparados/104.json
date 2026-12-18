@@ -1,0 +1,114 @@
+{
+  "numero": 104,
+  "titulo": "La tumba le encerró",
+  "audio": "himnos audio/104LaTumbaLeEncerr.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "La tumba le encerró. ¡Cristo bendito!",
+        "El alba allí esperó Cristo el Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo la tumba venció;",
+        "y con gran poder resucitó;",
+        "ha vencido a la muerte y el dolor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "vive para siempre nuestro Salvador.",
+        "¡Gloria a Dios! ¡Gloria a Dios!",
+        "El Señor resucitó."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "De guardas escapó. ¡Cristo bendito!",
+        "El sello destruyó Cristo el Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo la tumba venció;",
+        "y con gran poder resucitó;",
+        "ha vencido a la muerte y el dolor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "vive para siempre nuestro Salvador.",
+        "¡Gloria a Dios! ¡Gloria a Dios!",
+        "El Señor resucitó."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La muerte dominó. ¡Cristo bendito!",
+        "y su poder venció Cristo el Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo la tumba venció;",
+        "y con gran poder resucitó;",
+        "ha vencido a la muerte y el dolor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "vive para siempre nuestro Salvador.",
+        "¡Gloria a Dios! ¡Gloria a Dios!",
+        "El Señor resucitó."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

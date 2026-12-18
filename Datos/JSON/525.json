@@ -1,0 +1,77 @@
+{
+  "numero": 525,
+  "titulo": "Con gratitud, llegamos",
+  "audio": "himnos audio/525ConGratitudLlegamos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Con gratitud, llegamos",
+        "a tu altar, Señor;"
+      ],
+      "inicio_ms": 9180,
+      "fin_ms": 19980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "gozosos te adoramos,",
+        "cantamos con fervor."
+      ],
+      "inicio_ms": 19980,
+      "fin_ms": 30880
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Queremos devolverte",
+        "el diezmo sin tardar;"
+      ],
+      "inicio_ms": 30880,
+      "fin_ms": 41780
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "por eso hoy, fielmente,",
+        "lo vamos a entregar."
+      ],
+      "inicio_ms": 41780,
+      "fin_ms": 52980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Con gozo, nuestra ofrenda",
+        "te damos, oh Señor;"
+      ],
+      "inicio_ms": 52980,
+      "fin_ms": 64480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "acéptala cual prenda",
+        "de todo nuestro amor."
+      ],
+      "inicio_ms": 64480,
+      "fin_ms": 77100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 79778
+}

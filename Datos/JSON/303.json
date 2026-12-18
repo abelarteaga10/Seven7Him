@@ -1,0 +1,77 @@
+{
+  "numero": 303,
+  "titulo": "Sublime gracia",
+  "audio": "himnos audio/303SublimeGracia.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sublime gracia del Señor,",
+        "de muerte me libró."
+      ],
+      "inicio_ms": 17980,
+      "fin_ms": 36080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Perdido fui, me rescató;",
+        "fui ciego, me hizo ver."
+      ],
+      "inicio_ms": 36080,
+      "fin_ms": 52580
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mi corazón enterneció,",
+        "mis dudas disipó."
+      ],
+      "inicio_ms": 52580,
+      "fin_ms": 72980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Preciosa fue la hora en que",
+        "rendí mi vida a él."
+      ],
+      "inicio_ms": 72980,
+      "fin_ms": 91480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Jesús promete darme el bien;",
+        "confío siempre en él."
+      ],
+      "inicio_ms": 91480,
+      "fin_ms": 109480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mi protector y guía fiel",
+        "me llevará al hogar."
+      ],
+      "inicio_ms": 109480,
+      "fin_ms": 130600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 132754
+}

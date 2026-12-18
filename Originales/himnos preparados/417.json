@@ -1,0 +1,105 @@
+{
+  "numero": 417,
+  "titulo": "Dame la fe de mi Jesús",
+  "audio": "himnos audio/417DameLaFeDeMiJess.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dame la fe de mi Jesús,",
+        "es mi oración, oh buen Señor:",
+        "la fe que al alma da la paz,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "la fe que salva de temor;",
+        "fe de los santos galardón,",
+        "gloriosa fe de salvación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Dame la fe que trae poder,",
+        "que a los demonios da terror;",
+        "que fieras no podrán vencer,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "ni dominarla el opresor;",
+        "fe de los santos galardón,",
+        "gloriosa fe de salvación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dame la fe que vencerá,",
+        "bendita fe de mi Jesús.",
+        "Dame la fe que fijará"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "mi vista en su divina cruz;",
+        "fe de los santos galardón,",
+        "gloriosa fe de salvación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Dame la fe que da el valor,",
+        "que ayuda al débil a triunfar,",
+        "que todo sufre con amor"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y puede en el dolor cantar;",
+        "fe de los santos galardón,",
+        "gloriosa fe de salvación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

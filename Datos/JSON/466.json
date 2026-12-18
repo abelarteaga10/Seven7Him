@@ -1,0 +1,143 @@
+{
+  "numero": 466,
+  "titulo": "Guíame, ¡oh Salvador!",
+  "audio": "himnos audio/466GuameohSalvador.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Guíame, ¡Oh Salvador!,",
+        "por la senda de salud."
+      ],
+      "inicio_ms": 23980,
+      "fin_ms": 35480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A tu lado no hay temor;",
+        "solo hay gozo, paz, quietud."
+      ],
+      "inicio_ms": 35480,
+      "fin_ms": 46680
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cristo! ¡Cristo!",
+        "¡No me dejes, oh Señor!"
+      ],
+      "inicio_ms": 46680,
+      "fin_ms": 57980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Siendo tú mi guía fiel,",
+        "saldré más que vencedor."
+      ],
+      "inicio_ms": 57980,
+      "fin_ms": 70280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No me dejes, ¡oh Señor!,",
+        "mientras en el mundo esté."
+      ],
+      "inicio_ms": 70280,
+      "fin_ms": 81580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Haz que arribe, sin temor,",
+        "donde en ti descansaré."
+      ],
+      "inicio_ms": 81580,
+      "fin_ms": 93080
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cristo! ¡Cristo!",
+        "¡No me dejes, oh Señor!"
+      ],
+      "inicio_ms": 93080,
+      "fin_ms": 104180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Siendo tú mi guía fiel,",
+        "saldré más que vencedor."
+      ],
+      "inicio_ms": 104180,
+      "fin_ms": 117180
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tú, de mi alma salvación",
+        "en la ruda tempestad,"
+      ],
+      "inicio_ms": 117180,
+      "fin_ms": 128580
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "al venir la tentación,",
+        "¡que me libre tu piedad!"
+      ],
+      "inicio_ms": 128580,
+      "fin_ms": 139780
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cristo! ¡Cristo!",
+        "¡No me dejes, oh Señor!"
+      ],
+      "inicio_ms": 139780,
+      "fin_ms": 151180
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Siendo tú mi guía fiel,",
+        "saldré más que vencedor."
+      ],
+      "inicio_ms": 151180,
+      "fin_ms": 165500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 168281
+}

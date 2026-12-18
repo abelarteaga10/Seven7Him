@@ -1,0 +1,143 @@
+{
+  "numero": 379,
+  "titulo": "Habla, Señor, a mi alma",
+  "audio": "himnos audio/379HablaSeorAMiAlma.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Habla, Señor, a mi alma; hable tu dulce voz;",
+        "susurre en tierna notas: \"Tú no estás solo, no\"."
+      ],
+      "inicio_ms": 17880,
+      "fin_ms": 35180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mi corazón prepara, presto a escuchar tu Ley;",
+        "canciones mi alma llenen de gratitud y fe."
+      ],
+      "inicio_ms": 35180,
+      "fin_ms": 52280
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Háblame en dulces notas, háblame con amor:",
+        "\"Ya la victoria es tuya, no tengas más temor\"."
+      ],
+      "inicio_ms": 52280,
+      "fin_ms": 69580
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Háblame cada día, hable tu tierna voz;",
+        "susurre en mis oídos: \"Tú no estás solo, no\"."
+      ],
+      "inicio_ms": 69580,
+      "fin_ms": 87080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Habla a tus hijos siempre, dales tu santidad;",
+        "llénalos de tu gozo; enséñales a orar."
+      ],
+      "inicio_ms": 87080,
+      "fin_ms": 104380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "A ti consagren todo, vivan tan solo en ti,",
+        "traigan tu reino pronto, vean tu rostro aquí."
+      ],
+      "inicio_ms": 104380,
+      "fin_ms": 121880
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Háblame en dulces notas, háblame con amor:",
+        "\"Ya la victoria es tuya, no tengas más temor\"."
+      ],
+      "inicio_ms": 121880,
+      "fin_ms": 138680
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Háblame cada día, hable tu tierna voz;",
+        "susurre en mis oídos: \"Tú no estás solo, no\"."
+      ],
+      "inicio_ms": 138680,
+      "fin_ms": 156380
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Habla cual en lo antiguo diste tu santa Ley.",
+        "Tus testimonios siempre quiero guardar por fe."
+      ],
+      "inicio_ms": 156380,
+      "fin_ms": 173780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Quiero magnificarte, quiero a tu gloria dar",
+        "el grato testimonio de obedecer y amar."
+      ],
+      "inicio_ms": 173780,
+      "fin_ms": 190980
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Háblame en dulces notas, háblame con amor:",
+        "\"Ya la victoria es tuya, no tengas más temor\"."
+      ],
+      "inicio_ms": 190980,
+      "fin_ms": 208080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Háblame cada día, hable tu tierna voz;",
+        "susurre en mis oídos: \"Tú no estás solo, no\"."
+      ],
+      "inicio_ms": 208080,
+      "fin_ms": 227300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 229251
+}

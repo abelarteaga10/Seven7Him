@@ -1,0 +1,141 @@
+{
+  "numero": 380,
+  "titulo": "Ando con Cristo",
+  "audio": "himnos audio/380AndoConCristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ando con Cristo, somos amigos,",
+        "y mantenemos fiel comunión;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "ya de su lado nunca me aparto;",
+        "¡cuánto me alienta su comprensión!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ando con Cristo, somos amigos,",
+        "todas mis cuitas las llevo a él."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ando con Cristo, marcho a su lado,",
+        "oigo la suave voz de Emanuel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Los oropeles vanos del mundo",
+        "abandonelos sin vacilar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Siendo su amor tan caro y profundo,",
+        "llena de encanto nuestra amistad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ando con Cristo, somos amigos,",
+        "todas mis cuitas las llevo a él."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ando con Cristo, marcho a su lado,",
+        "oigo la suave voz de Emanuel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Hasta las pruebas que en mi camino",
+        "quieren quitarme todo valor,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "solo son ayos que me conducen",
+        "a la presencia del Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ando con Cristo, somos amigos,",
+        "todas mis cuitas las llevo a él."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ando con Cristo, marcho a su lado,",
+        "oigo la suave voz de Emanuel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

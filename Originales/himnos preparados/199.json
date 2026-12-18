@@ -1,0 +1,108 @@
+{
+  "numero": 199,
+  "titulo": "Movidos por tu Espíritu",
+  "audio": "himnos audio/199MovidosPorTuEspritu.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Movidos por tu Espíritu, Señor,",
+        "podemos alcanzar consagración,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "lanzarnos a los campos con fervor",
+        "sirviéndote con gozo y devoción."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Muévenos, Señor; muévenos, Señor.",
+        "Muévanos tu Espíritu, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El mundo necesita tu poder,",
+        "vencer al enemigo, conquistar"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "el Reino de justicia y conocer",
+        "al que tiene virtud para salvar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Muévenos, Señor; muévenos, Señor.",
+        "Muévanos tu Espíritu, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tu iglesia está despierta y en pie,",
+        "ungida con tu Espíritu de amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Unidos marcharemos por la fe",
+        "en Cristo nuestro amante Redentor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Muévenos, Señor; muévenos, Señor.",
+        "Muévanos tu Espíritu, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

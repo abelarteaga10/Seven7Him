@@ -1,0 +1,1 @@
+Organiza aquí tus karaokes por carpetas. También puedes vincular carpetas externas en carpetas.txt.

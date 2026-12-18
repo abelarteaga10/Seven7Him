@@ -1,0 +1,185 @@
+{
+  "numero": 607,
+  "titulo": "Nítido rayo por Cristo",
+  "audio": "himnos audio/607NtidoRayoPorCristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Nítido rayo por Cristo,",
+        "yo quiero siempre ser;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en todo quiero agradarle,",
+        "y hacerlo con placer."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Un nítido rayo,",
+        "nítido rayo por Cristo."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Un nítido rayo,",
+        "nítido rayo seré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "A Cristo quiero acercarme",
+        "en mi temprana edad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "por siempre quiero amarlo",
+        "y hacer su voluntad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Un nítido rayo,",
+        "nítido rayo por Cristo."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Un nítido rayo,",
+        "nítido rayo seré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Nítido rayo en tinieblas",
+        "deseo siempre ser."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Almas perdidas a Cristo",
+        "anhelo conducir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Un nítido rayo,",
+        "nítido rayo por Cristo."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Un nítido rayo,",
+        "nítido rayo seré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Una mansión en el cielo",
+        "fue Cristo a preparar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y cuando venga a buscarme",
+        "con él iré a morar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Un nítido rayo,",
+        "nítido rayo por Cristo."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Un nítido rayo,",
+        "nítido rayo seré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

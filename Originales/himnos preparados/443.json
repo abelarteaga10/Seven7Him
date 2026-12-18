@@ -1,0 +1,75 @@
+{
+  "numero": 443,
+  "titulo": "Hay un lugar do quiero estar, cerca de ti",
+  "audio": "himnos audio/443HayUnLugarDoQuieroEstarCercaDeTi.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hay un lugar do quiero estar, cerca de ti, Señor;",
+        "allí podré yo descansar en tu divino amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oh, ven, Jesús bendito, lléname de tu amor;",
+        "mantenme siempre firme cerca de ti, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hay un lugar de dulce paz, cerca de ti, Señor.",
+        "Vivir yo quiero donde estás, querido Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Oh, ven, Jesús bendito, lléname de tu amor;",
+        "mantenme siempre firme cerca de ti, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Solo hay segura salvación cerca de ti, Señor;",
+        "hay gozo y luz y bendición cerca de ti, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Oh, Salvador bendito, recibe a un pecador,",
+        "y tómame en tus brazos de paternal amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

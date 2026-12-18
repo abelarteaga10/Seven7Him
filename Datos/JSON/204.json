@@ -1,0 +1,146 @@
+{
+  "numero": 204,
+  "titulo": "Oh, cantádmelas otra vez",
+  "audio": "himnos audio/204OhCantdmelasOtraVez.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oh, cantádmelas otra vez,",
+        "bellas palabras de vida;",
+        "hallo en ellas mi gozo y luz,"
+      ],
+      "inicio_ms": 22980,
+      "fin_ms": 37480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "bellas palabras de vida.",
+        "Sí, de luz y vida; son sostén y guía."
+      ],
+      "inicio_ms": 37480,
+      "fin_ms": 51880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Qué bellas son! ¡Qué bellas son!",
+        "Bellas palabras de vida."
+      ],
+      "inicio_ms": 51880,
+      "fin_ms": 60380
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Qué bellas son! ¡Qué bellas son!",
+        "Bellas palabras de vida."
+      ],
+      "inicio_ms": 60380,
+      "fin_ms": 72180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Jesucristo a todos da",
+        "bellas palabras de vida;",
+        "hoy escúchalas pecador,"
+      ],
+      "inicio_ms": 72180,
+      "fin_ms": 86480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "bellas palabras de vida.",
+        "Bondadoso te salva, y al cielo te llama."
+      ],
+      "inicio_ms": 86480,
+      "fin_ms": 100780
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Qué bellas son! ¡Qué bellas son!",
+        "Bellas palabras de vida."
+      ],
+      "inicio_ms": 100780,
+      "fin_ms": 110280
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Qué bellas son! ¡Qué bellas son!",
+        "Bellas palabras de vida."
+      ],
+      "inicio_ms": 110280,
+      "fin_ms": 121680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Grato el cántico sonará:",
+        "bellas palabras de vida;",
+        "tus pecados perdonará,"
+      ],
+      "inicio_ms": 121680,
+      "fin_ms": 136280
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "bellas palabras de vida.",
+        "Sí, de luz y vida; son sostén y guía."
+      ],
+      "inicio_ms": 136280,
+      "fin_ms": 150780
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Qué bellas son! ¡Qué bellas son!",
+        "Bellas palabras de vida."
+      ],
+      "inicio_ms": 150780,
+      "fin_ms": 160280
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Qué bellas son! ¡Qué bellas son!",
+        "Bellas palabras de vida."
+      ],
+      "inicio_ms": 160280,
+      "fin_ms": 173100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 175438
+}

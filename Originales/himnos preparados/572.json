@@ -1,0 +1,113 @@
+{
+  "numero": 572,
+  "titulo": "Pescadores de hombres",
+  "audio": "himnos audio/572PescadorDeHombres.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Pescadores de hombres seréis,",
+        "de hombres seréis,",
+        "de hombres seréis;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "pescadores de hombres seréis",
+        "al seguirme a mí.",
+        "Al seguirme a mí, al seguirme a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Pescadores de hombres seréis,",
+        "al seguirme a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo llama: \"Venid a mí,",
+        "venid a mí, venid a mí\".",
+        "Cristo llama: \"Venid a mí,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y descansaréis\".",
+        "\"Y descansaréis,",
+        "y descansaréis\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo llama: \"Venid a mí,",
+        "y descansaréis\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cristo dice: \"Yo soy la Luz,",
+        "Yo soy la Luz, Yo soy la Luz\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cristo dice: \"Yo soy la Luz,",
+        "a la Luz venid\".",
+        "\"A la Luz venid, a la Luz venid\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cristo dice: \"Yo soy la Luz,",
+        "a la Luz venid\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

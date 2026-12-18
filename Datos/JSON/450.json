@@ -1,0 +1,99 @@
+{
+  "numero": 450,
+  "titulo": "¡Oh Jesús, Pastor divino!",
+  "audio": "himnos audio/450ohJessPastorDivino.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh Jesús, Pastor divino! Acudimos a rogar",
+        "que desciendas amoroso tus corderos a buscar."
+      ],
+      "inicio_ms": 16280,
+      "fin_ms": 45580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh Pastor!, ven, tu rebaño te reclama sin cesar,",
+        "te reclama sin cesar."
+      ],
+      "inicio_ms": 45580,
+      "fin_ms": 67880
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Al herido del pecado no lo dejes sucumbir;",
+        "al que va por otra senda déjale tu voz oír."
+      ],
+      "inicio_ms": 67880,
+      "fin_ms": 92380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Ven, Pastor!, el lobo llega y nos quiere destruir,",
+        "y nos quiere destruir."
+      ],
+      "inicio_ms": 92380,
+      "fin_ms": 111880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Guíanos por tus senderos al aprisco del amor;",
+        "llévanos cual corderitos en tu seno bienhechor."
+      ],
+      "inicio_ms": 111880,
+      "fin_ms": 132980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Guía, sí, a tus corderos, amantísimo Pastor,",
+        "amantísimo Pastor."
+      ],
+      "inicio_ms": 132980,
+      "fin_ms": 153080
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Oye, Cristo, nuestro ruego, oye nuestra petición;",
+        "ven, ampara tu rebaño con tu santa protección."
+      ],
+      "inicio_ms": 153080,
+      "fin_ms": 176380
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Te lo piden tus corderos con humilde corazón,",
+        "con humilde corazón."
+      ],
+      "inicio_ms": 176380,
+      "fin_ms": 192300
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 193881
+}

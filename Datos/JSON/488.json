@@ -1,0 +1,187 @@
+{
+  "numero": 488,
+  "titulo": "Al andar con Jesús",
+  "audio": "himnos audio/488AlAndarConJess.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Al andar con Jesús en su fúlgida luz,",
+        "en mi senda su gloria veré;"
+      ],
+      "inicio_ms": 15980,
+      "fin_ms": 29880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y su voz he de oír, pues promete vivir",
+        "con aquel que obedece por fe."
+      ],
+      "inicio_ms": 29880,
+      "fin_ms": 44480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Su santa Ley",
+        "obedezco por fe,"
+      ],
+      "inicio_ms": 44480,
+      "fin_ms": 51980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y feliz para siempre",
+        "con Jesús estaré."
+      ],
+      "inicio_ms": 51980,
+      "fin_ms": 60580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si trabajo y penar tengo aquí que cargar,",
+        "fortaleza en Jesús obtendré;"
+      ],
+      "inicio_ms": 60580,
+      "fin_ms": 74580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "pues alivia su amor mi afán, mi dolor,",
+        "cuando ve que obedezco por fe."
+      ],
+      "inicio_ms": 74580,
+      "fin_ms": 89180
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Su santa Ley",
+        "obedezco por fe,"
+      ],
+      "inicio_ms": 89180,
+      "fin_ms": 96680
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y feliz para siempre",
+        "con Jesús estaré."
+      ],
+      "inicio_ms": 96680,
+      "fin_ms": 105280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Nunca pude saber de su amor el placer",
+        "hasta que todo a Cristo entregué."
+      ],
+      "inicio_ms": 105280,
+      "fin_ms": 119180
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Su bondad, su favor, su poder redentor",
+        "goza aquel que obedece por fe."
+      ],
+      "inicio_ms": 119180,
+      "fin_ms": 133880
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Su santa Ley",
+        "obedezco por fe,"
+      ],
+      "inicio_ms": 133880,
+      "fin_ms": 141380
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y feliz para siempre",
+        "con Jesús estaré."
+      ],
+      "inicio_ms": 141380,
+      "fin_ms": 149980
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Fiel amigo él es; sentareme a sus pies,",
+        "y a su lado el camino andaré."
+      ],
+      "inicio_ms": 149980,
+      "fin_ms": 164080
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Lo que él diga, haré, donde él quiera, iré,",
+        "sin temor obedezco por fe."
+      ],
+      "inicio_ms": 164080,
+      "fin_ms": 178580
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Su santa Ley",
+        "obedezco por fe,"
+      ],
+      "inicio_ms": 178580,
+      "fin_ms": 186080
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y feliz para siempre",
+        "con Jesús estaré."
+      ],
+      "inicio_ms": 186080,
+      "fin_ms": 196700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 197851
+}

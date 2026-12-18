@@ -1,0 +1,143 @@
+{
+  "numero": 316,
+  "titulo": "Hay un mundo feliz más allá",
+  "audio": "himnos audio/316HayUnMundoFelizMsAll.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hay un mundo feliz más allá,",
+        "donde ángeles cantan en luz"
+      ],
+      "inicio_ms": 14380,
+      "fin_ms": 24980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "tributando eterno loor",
+        "al invicto, glorioso Jesús."
+      ],
+      "inicio_ms": 24980,
+      "fin_ms": 36280
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En el mundo feliz",
+        "reinaremos con nuestro Señor"
+      ],
+      "inicio_ms": 36280,
+      "fin_ms": 47580
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en el mundo feliz",
+        "reinaremos con nuestro Señor."
+      ],
+      "inicio_ms": 47580,
+      "fin_ms": 59680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cantaremos con gozo a Jesús,",
+        "al Cordero que nos rescató,"
+      ],
+      "inicio_ms": 59680,
+      "fin_ms": 70080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que con sangre vertida en la cruz",
+        "los pecados del mundo quitó."
+      ],
+      "inicio_ms": 70080,
+      "fin_ms": 83480
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En el mundo feliz",
+        "reinaremos con nuestro Señor"
+      ],
+      "inicio_ms": 83480,
+      "fin_ms": 94380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en el mundo feliz",
+        "reinaremos con nuestro Señor."
+      ],
+      "inicio_ms": 94380,
+      "fin_ms": 105080
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Para siempre en el mundo feliz",
+        "con los santos daremos honor"
+      ],
+      "inicio_ms": 105080,
+      "fin_ms": 115380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "al invicto, glorioso Jesús,",
+        "a Jesús, nuestro Rey y Señor."
+      ],
+      "inicio_ms": 115380,
+      "fin_ms": 126980
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En el mundo feliz",
+        "reinaremos con nuestro Señor"
+      ],
+      "inicio_ms": 126980,
+      "fin_ms": 137180
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en el mundo feliz",
+        "reinaremos con nuestro Señor."
+      ],
+      "inicio_ms": 137180,
+      "fin_ms": 152400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 153757
+}

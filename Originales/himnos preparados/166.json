@@ -1,0 +1,108 @@
+{
+  "numero": 166,
+  "titulo": "Siervos de Dios, la trompeta tocad",
+  "audio": "himnos audio/166SiervosDeDiosLaTrompetaTocad.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Siervos de Dios, la trompeta tocad:",
+        "¡Cristo muy pronto vendrá!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A todo el mundo las nuevas llevad:",
+        "¡Cristo muy pronto vendrá!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Pronto vendrá! ¡Pronto vendrá!",
+        "¡Cristo muy pronto vendrá!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Fieles de Cristo, doquier anunciad:",
+        "¡Cristo muy pronto vendrá!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Siempre alegres, contentos, cantad:",
+        "¡Cristo muy pronto vendrá!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Pronto vendrá! ¡Pronto vendrá!",
+        "¡Cristo muy pronto vendrá!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Montes y valles, canción entonad:",
+        "¡Cristo muy pronto vendrá!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Ondas del mar vuestras voces alzad:",
+        "¡Cristo muy pronto vendrá!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Pronto vendrá! ¡Pronto vendrá!",
+        "¡Cristo muy pronto vendrá!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

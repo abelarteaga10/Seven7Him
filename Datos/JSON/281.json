@@ -1,0 +1,77 @@
+{
+  "numero": 281,
+  "titulo": "He decidido seguir a Cristo",
+  "audio": "himnos audio/281HeDecididoSeguirACristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "He decidido seguir a Cristo,",
+        "he decidido seguir a Cristo,"
+      ],
+      "inicio_ms": 11280,
+      "fin_ms": 20280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "he decidido seguir a Cristo.",
+        "No vuelvo atrás, no vuelvo atrás."
+      ],
+      "inicio_ms": 20280,
+      "fin_ms": 31980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si otros vuelven, yo sigo a Cristo,",
+        "si otros vuelven, yo sigo a Cristo,"
+      ],
+      "inicio_ms": 31980,
+      "fin_ms": 42480
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "si otros vuelven, yo sigo a Cristo.",
+        "No vuelvo atrás, no vuelvo atrás."
+      ],
+      "inicio_ms": 42480,
+      "fin_ms": 53280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La cruz delante y el mundo atrás,",
+        "la cruz delante y el mundo atrás,"
+      ],
+      "inicio_ms": 53280,
+      "fin_ms": 63680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "la cruz delante y el mundo atrás.",
+        "No vuelvo atrás, no vuelvo atrás."
+      ],
+      "inicio_ms": 63680,
+      "fin_ms": 76000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 77897
+}

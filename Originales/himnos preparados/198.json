@@ -1,0 +1,97 @@
+{
+  "numero": 198,
+  "titulo": "Desciende, Espíritu de amor",
+  "audio": "himnos audio/198DesciendeEsprituDeAmor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Desciende, Espíritu de amor,",
+        "Paloma celestial,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "promesa fiel del Salvador,",
+        "de gracia manantial."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Aviva nuestra escasa fe,",
+        "concédenos salud;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "benigno, guía nuestro pie",
+        "por sendas de virtud."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Consuela nuestro corazón",
+        "y habita siempre en él;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "concédele el precioso don",
+        "de serte siempre fiel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "A nuestro Padre, celestial;",
+        "al Hijo, autor del bien,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y al Santo Espíritu eternal,",
+        "sea la gloria. Amén."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

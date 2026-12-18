@@ -1,0 +1,99 @@
+{
+  "numero": 322,
+  "titulo": "Busquemos la patria",
+  "audio": "himnos audio/322BusquemosLaPatria.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Busquemos la patria de justos y santos,",
+        "do mora la dicha, do reina el amor."
+      ],
+      "inicio_ms": 12180,
+      "fin_ms": 24080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dejemos ahora fugaces encantos",
+        "que ciegan y llevan a eterno dolor."
+      ],
+      "inicio_ms": 24080,
+      "fin_ms": 36680
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hermanos viajeros, felices marchemos,",
+        "delicias eternas allí Dios dará;"
+      ],
+      "inicio_ms": 36680,
+      "fin_ms": 49680
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "pues sobre collados de gloria andaremos,",
+        "y herencia esa tierra de todos será."
+      ],
+      "inicio_ms": 49680,
+      "fin_ms": 63580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Deseamos, hermano, en camino llevarte.",
+        "Por ti detenidos estamos; ¡oh ven!"
+      ],
+      "inicio_ms": 63580,
+      "fin_ms": 75480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En Cristo confía, que anhela salvarte",
+        "y hacerte morar en su célico Edén."
+      ],
+      "inicio_ms": 75480,
+      "fin_ms": 93480
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Tal vez desconfiado, te estás preguntando:",
+        "\"¿Quién puede mi negra conciencia limpiar?\""
+      ],
+      "inicio_ms": 93480,
+      "fin_ms": 105280
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Jesús es el único; ven, pues, orando:",
+        "\"Señor, haz que pueda a tu reino llegar\"."
+      ],
+      "inicio_ms": 105280,
+      "fin_ms": 128100
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 130247
+}

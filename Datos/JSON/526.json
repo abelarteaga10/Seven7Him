@@ -1,0 +1,106 @@
+{
+  "numero": 526,
+  "titulo": "Oh, mi patria, te prometo hoy",
+  "audio": "himnos audio/526OhMiPatriaTePrometoHoy.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oh, mi patria, te prometo hoy",
+        "humilde lealtad;",
+        "un servicio pleno y total"
+      ],
+      "inicio_ms": 23580,
+      "fin_ms": 38980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "brindado por amor;",
+        "un amor que se interesa,",
+        "que soporta la aflicción,"
+      ],
+      "inicio_ms": 38980,
+      "fin_ms": 53480
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que coloca sobre el altar",
+        "lo amado y lo mejor;",
+        "un amor que nunca dudará"
+      ],
+      "inicio_ms": 53480,
+      "fin_ms": 70280
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en entregarse fiel;",
+        "un amor que no claudicará",
+        "hasta vencer el mal."
+      ],
+      "inicio_ms": 70280,
+      "fin_ms": 88480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Sé que hay otra Patria, celestial,",
+        "de eterno gozo y paz.",
+        "Incontables son sus ángeles,"
+      ],
+      "inicio_ms": 88480,
+      "fin_ms": 104280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "sublime es su Rey.",
+        "Solo entrarán en ella los de puro corazón,",
+        "los que pacificadores son"
+      ],
+      "inicio_ms": 104280,
+      "fin_ms": 124780
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y sirven por amor.",
+        "Oh, Señor, que al vivir aquí",
+        "te honre sin cesar;"
+      ],
+      "inicio_ms": 124780,
+      "fin_ms": 140680
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y que pronto pueda ingresar",
+        "en tu hogar feliz."
+      ],
+      "inicio_ms": 140680,
+      "fin_ms": 154100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 156056
+}

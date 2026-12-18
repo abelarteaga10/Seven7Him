@@ -1,0 +1,116 @@
+{
+  "numero": 73,
+  "titulo": "La creación",
+  "audio": "himnos audio/073LaCreacin.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Cuán bella es, Señor, tu obra toda",
+        "y de cuánta majestad llenaste el universo!",
+        "Estrellas mil, que el cielo azul tachonan,"
+      ],
+      "inicio_ms": 10680,
+      "fin_ms": 35580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y el sol, al fulgurar, me cuentan tu bondad.",
+        "El vasto mar en su esplendor",
+        "relata en cada ola tu grandeza sin igual,"
+      ],
+      "inicio_ms": 35580,
+      "fin_ms": 60280
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y el tibio arroyo al susurrar",
+        "en rápidas corrientes canta de tu amor."
+      ],
+      "inicio_ms": 60280,
+      "fin_ms": 80480
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Potente veo el rayo refulgente",
+        "y la lluvia alrededor, que riega mansamente.",
+        "La suave brisa que las ramas mece"
+      ],
+      "inicio_ms": 80480,
+      "fin_ms": 104280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y las aves al trinar regalan bello son.",
+        "Ya tu imagen, Padre y Dios,",
+        "formaste tú mi cuerpo, y cada parte de mi ser."
+      ],
+      "inicio_ms": 104280,
+      "fin_ms": 129980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Excelso don, tu hijo soy!",
+        "Permite que te adore hoy con devoción."
+      ],
+      "inicio_ms": 129980,
+      "fin_ms": 148480
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Al contemplar, Señor, tus maravillas,",
+        "mi corazón te canta, lleno de alegría.",
+        "pues todo lo que veo testifica"
+      ],
+      "inicio_ms": 148480,
+      "fin_ms": 173180
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "de tu magno Y gran poder, en muda adoración.",
+        "Pues, ¿cómo yo podré callar?",
+        "Con cánticos te alabe, y para siempre dé loor."
+      ],
+      "inicio_ms": 173180,
+      "fin_ms": 198380
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "El orbe entero entonará:",
+        "\"¡ Honor y gloria al Rey y eterno Creador!\""
+      ],
+      "inicio_ms": 198380,
+      "fin_ms": 218600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 220891
+}

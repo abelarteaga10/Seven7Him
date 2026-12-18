@@ -1,0 +1,141 @@
+{
+  "numero": 284,
+  "titulo": "Me dice el Salvador",
+  "audio": "himnos audio/284MeDiceElSalvador.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Me dice el Salvador:",
+        "\"Es poco tu poder;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "hijo débil, halla en mí",
+        "todo cuanto has menester\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Todo debo a él, pues ya lo pagó;",
+        "de las manchas del pecar cual nieve me lavó."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "He hallado, mi Señor,",
+        "que solo tu poder"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "a mi duro corazón",
+        "es capaz de enternecer."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Todo debo a él, pues ya lo pagó;",
+        "de las manchas del pecar cual nieve me lavó."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Nada bueno hay en mí:",
+        "tu gracia buscaré,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y en la sangre de Jesús",
+        "mis pecados lavaré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Todo debo a él, pues ya lo pagó;",
+        "de las manchas del pecar cual nieve me lavó."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cuando ante el trono, allá,",
+        "completo en él esté,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "a los pies de mi Jesús",
+        "mi tributo ofreceré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Todo debo a él, pues ya lo pagó;",
+        "de las manchas del pecar cual nieve me lavó."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

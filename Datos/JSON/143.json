@@ -1,0 +1,81 @@
+{
+  "numero": 143,
+  "titulo": "Digno eres tú",
+  "audio": "himnos audio/143DignoEresT.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Eres la Perla de valor;",
+        "eres la Rosa de Sarón;",
+        "eres mi Salvador."
+      ],
+      "inicio_ms": 13280,
+      "fin_ms": 33580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Eres la Roca de poder,",
+        "el Manantial para mi sed;",
+        "contigo venceré."
+      ],
+      "inicio_ms": 33580,
+      "fin_ms": 54580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, mi Señor, digno eres tú.",
+        "Cristo, mi Señor, digno eres tú."
+      ],
+      "inicio_ms": 54580,
+      "fin_ms": 77280
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando tropiezo, cerca estás;",
+        "tu fuerte brazo es mi sostén;",
+        "eres mi Salvador."
+      ],
+      "inicio_ms": 77280,
+      "fin_ms": 99780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando regreses triunfador",
+        "llévame salvo a tu mansión;",
+        "contigo venceré."
+      ],
+      "inicio_ms": 99780,
+      "fin_ms": 120180
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, mi Señor, digno eres tú.",
+        "Cristo, mi Señor, digno eres tú."
+      ],
+      "inicio_ms": 120180,
+      "fin_ms": 139700
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 142158
+}

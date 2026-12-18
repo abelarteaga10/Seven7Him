@@ -1,0 +1,103 @@
+{
+  "numero": 554,
+  "titulo": "Con Cristo avanza hoy",
+  "audio": "himnos audio/554ConCristoAvanzaHoy.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Con Cristo avanza hoy,",
+        "él te llamó a ti.",
+        "Te ha guiado"
+      ],
+      "inicio_ms": 20680,
+      "fin_ms": 34380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y te guardará en su amor.",
+        "Él cumplirá fielmente lo que a",
+        "su iglesia prometió."
+      ],
+      "inicio_ms": 34380,
+      "fin_ms": 59180
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Con Cristo avanza hoy,",
+        "resuelto a alcanzar"
+      ],
+      "inicio_ms": 59180,
+      "fin_ms": 70080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "victorias en su nombre",
+        "y por su poder.",
+        "Te guardará,"
+      ],
+      "inicio_ms": 70080,
+      "fin_ms": 86680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "su Santo Espíritu",
+        "te fortalecerá."
+      ],
+      "inicio_ms": 86680,
+      "fin_ms": 98080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Con Cristo avanza hoy,",
+        "las buenas nuevas da;"
+      ],
+      "inicio_ms": 98080,
+      "fin_ms": 108680
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "que por su sangre",
+        "salvación ofrece ya.",
+        "Avanza hoy,"
+      ],
+      "inicio_ms": 108680,
+      "fin_ms": 124480
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "imita al Salvador,",
+        "con Cristo avanza hoy."
+      ],
+      "inicio_ms": 124480,
+      "fin_ms": 137600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 140748
+}

@@ -1,0 +1,110 @@
+{
+  "numero": 546,
+  "titulo": "Santo sábado, bendito",
+  "audio": "himnos audio/546SantoSbadoBendito.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Santo sábado, bendito,",
+        "joya de la creación,"
+      ],
+      "inicio_ms": 13780,
+      "fin_ms": 23780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que trasciende todo cambio,",
+        "es eterna bendición."
+      ],
+      "inicio_ms": 23780,
+      "fin_ms": 33980
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Santo sábado de Dios,",
+        "para el hombre lo creó."
+      ],
+      "inicio_ms": 33980,
+      "fin_ms": 45780
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El pecado y la tristeza",
+        "pronto no existirán."
+      ],
+      "inicio_ms": 45780,
+      "fin_ms": 56080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Pero el sábado es eterno,",
+        "y por siempre durará."
+      ],
+      "inicio_ms": 56080,
+      "fin_ms": 66180
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Santo sábado de Dios,",
+        "para el hombre lo creó."
+      ],
+      "inicio_ms": 66180,
+      "fin_ms": 77580
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "El reposo verdadero",
+        "hoy buscamos, Dios, en ti."
+      ],
+      "inicio_ms": 77580,
+      "fin_ms": 87780
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Que la paz del día santo,",
+        "sea un remanso aquí."
+      ],
+      "inicio_ms": 87780,
+      "fin_ms": 97880
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Santo sábado de Dios,",
+        "para el hombre lo creó."
+      ],
+      "inicio_ms": 97880,
+      "fin_ms": 111400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 113842
+}

@@ -1,0 +1,114 @@
+{
+  "numero": 474,
+  "titulo": "¿Qué me importan?",
+  "audio": "himnos audio/474quMeImportan.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Qué me importan del mundo las penas",
+        "y doblada tener la cerviz?",
+        "¿Qué me importa sufrir en cadenas"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "si me espera una patria feliz?",
+        "Resignado, tranquilo y dichoso,",
+        "de la aurora vislumbro la luz;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "mis prisiones las llevo gozoso",
+        "por Jesús, quien venció en la cruz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Aunque preso, las horas se vuelan",
+        "en gratísimo y santo solaz:",
+        "con la Biblia mis males se ausentan,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "pues de darme la dicha es capaz.",
+        "¡Libro santo!, mi vida ilumina;",
+        "nunca, nunca te apartes de mí;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "contemplando tu bella doctrina,",
+        "no hay males ni penas aquí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Evangelio sublime, preciado!",
+        "¡Bello pacto de amor sin igual!",
+        "Quiero siempre tenerte a mi lado,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "refulgiendo cual puro fanal.",
+        "Aun en valle de muerte, oscuro,",
+        "el que acude a los pies del Señor"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "hallará su consuelo seguro",
+        "en el bello evangelio de amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

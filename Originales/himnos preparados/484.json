@@ -1,0 +1,75 @@
+{
+  "numero": 484,
+  "titulo": "Busca al Señor",
+  "audio": "himnos audio/484BuscaAlSeor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mi hermano, eleva tu alma hacia lo mejor.",
+        "Deja lo que es pasajero, busca al Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Esta tierra pasará, ella nada puede dar.",
+        "Ya es hora de elevarse al celeste hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Como un río corre al mar sin interrupción;",
+        "como un astro en su curso va sin variación;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "el que aceptó al Señor busca contemplar su faz;",
+        "tiende hacia el cielo siempre, y recibe paz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Peregrino, enjuga el llanto, hacia el premio vas.",
+        "Pronto al Salvador viniendo en gran luz verás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Ya muy poco tardará, el hogar más cerca está.",
+        "Quedarán atrás las penas, gozo nos dará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

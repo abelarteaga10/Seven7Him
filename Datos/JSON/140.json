@@ -1,0 +1,99 @@
+{
+  "numero": 140,
+  "titulo": "Te quiero, te quiero",
+  "audio": "himnos audio/140TeQuieroTeQuiero.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Te quiero, te quiero, te quiero, Señor;",
+        "te quiero, Dios mío, mi fiel Salvador:"
+      ],
+      "inicio_ms": 12280,
+      "fin_ms": 31580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "a ti y a tu iglesia, tu casa, tu altar;",
+        "mas cuánto, mis obras te lo han de mostrar."
+      ],
+      "inicio_ms": 31580,
+      "fin_ms": 52280
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Placer indecible, profundo, eternal;",
+        "me encuentro en la cumbre de gozo inmortal;"
+      ],
+      "inicio_ms": 52280,
+      "fin_ms": 72980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "contemplo, arrobado, su gloria sin par,",
+        "y anhelo a Cristo y al cielo volar."
+      ],
+      "inicio_ms": 72980,
+      "fin_ms": 93780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Concédeme, oh Cristo, tu fuerza y virtud,",
+        "tu gozo, tu vida, reposo y salud."
+      ],
+      "inicio_ms": 93780,
+      "fin_ms": 113080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tu gracia, de mi alma es la inspiración;",
+        "tu amor y tu nombre, mi santa canción."
+      ],
+      "inicio_ms": 113080,
+      "fin_ms": 133580
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Oh Cristo, ¿a quién como tú puedo hallar?",
+        "Tu voz me consuela, me ayuda a cantar."
+      ],
+      "inicio_ms": 133580,
+      "fin_ms": 153480
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Tú ligas a mi alma con cuerdas de amor.",
+        "Te cantan mis labios con todo fervor."
+      ],
+      "inicio_ms": 153480,
+      "fin_ms": 176700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 179148
+}

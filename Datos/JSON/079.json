@@ -1,0 +1,149 @@
+{
+  "numero": 79,
+  "titulo": "Se oye un canto en alta esfera",
+  "audio": "himnos audio/079SeOyeUnCantoEnAltaEsfera.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Se oye un canto en alta esfera.",
+        "\"En los cielos gloria a Dios;"
+      ],
+      "inicio_ms": 20180,
+      "fin_ms": 28880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "al mortal paz en la tierra\",",
+        "canta la celeste voz.",
+        "Con los cielos alabemos"
+      ],
+      "inicio_ms": 28880,
+      "fin_ms": 41880
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "al eterno Rey, cantemos",
+        "a Jesús, a nuestro Bien,",
+        "con el coro de Belén."
+      ],
+      "inicio_ms": 41880,
+      "fin_ms": 55480
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Canta la celeste voz:",
+        "\"¡En los cielos gloria a Dios!\""
+      ],
+      "inicio_ms": 55480,
+      "fin_ms": 65880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El Señor de los señores,",
+        "el Ungido celestial,"
+      ],
+      "inicio_ms": 65880,
+      "fin_ms": 75280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "a salvar los pecadores",
+        "vino al seno virginal.",
+        "¡Gloria al Verbo encarnado,"
+      ],
+      "inicio_ms": 75280,
+      "fin_ms": 87880
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "en humanidad velado!",
+        "¡Gloria al Santo de Israel,",
+        "cuyo nombre es Emanuel!"
+      ],
+      "inicio_ms": 87880,
+      "fin_ms": 100380
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Canta la celeste voz:",
+        "\"¡En los cielos gloria a Dios!\""
+      ],
+      "inicio_ms": 100380,
+      "fin_ms": 111180
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Príncipe de paz eterna,",
+        "¡gloria a ti, Señor Jesús!"
+      ],
+      "inicio_ms": 111180,
+      "fin_ms": 120180
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Pues al dar tu vida entera",
+        "tú nos traes vida y luz.",
+        "Has tu majestad dejado,"
+      ],
+      "inicio_ms": 120180,
+      "fin_ms": 132680
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y buscarnos te has dignado;",
+        "para darnos el vivir",
+        "a la muerte quieres ir."
+      ],
+      "inicio_ms": 132680,
+      "fin_ms": 145280
+    },
+    {
+      "orden": 12,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Canta la celeste voz:",
+        "\"¡En los cielos gloria a Dios!\""
+      ],
+      "inicio_ms": 145280,
+      "fin_ms": 157700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 160601
+}

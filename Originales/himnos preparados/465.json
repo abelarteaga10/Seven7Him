@@ -1,0 +1,75 @@
+{
+  "numero": 465,
+  "titulo": "Ven junto a mí",
+  "audio": "himnos audio/465VenJuntoAM.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oh, Jesús, ven muy junto a mí.",
+        "Oh, Jesús, ven muy junto a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mientras ando por el mundo,",
+        "oh, Jesús, ven muy junto a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En mis pruebas ven junto a mí.",
+        "En mis pruebas ven junto a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si las sombras me rodean,",
+        "oh, Jesús, ven muy junto a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En mis penas ven junto a mí.",
+        "En mis penas ven junto a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Si en mi alma hay tristeza,",
+        "oh, Jesús, ven muy junto a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

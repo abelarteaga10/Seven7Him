@@ -1,0 +1,187 @@
+{
+  "numero": 252,
+  "titulo": "Dejo el mundo",
+  "audio": "himnos audio/252DejoElMundo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dejo el mundo y sigo a Cristo,",
+        "pues el mundo pasará;"
+      ],
+      "inicio_ms": 9180,
+      "fin_ms": 20480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "mas el tierno amor divino",
+        "por los siglos durará."
+      ],
+      "inicio_ms": 20480,
+      "fin_ms": 31380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, qué amor inmensurable!",
+        "¡Qué clemencia, qué bondad!"
+      ],
+      "inicio_ms": 31380,
+      "fin_ms": 41380
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, la plenitud de gracia,",
+        "prenda de inmortalidad!"
+      ],
+      "inicio_ms": 41380,
+      "fin_ms": 52580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Dejo el mundo y sigo a Cristo.",
+        "Mi alma en él consolaré."
+      ],
+      "inicio_ms": 52580,
+      "fin_ms": 62080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Sé que él vela mis pisadas;",
+        "su bondad ensalzaré."
+      ],
+      "inicio_ms": 62080,
+      "fin_ms": 73080
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, qué amor inmensurable!",
+        "¡Qué clemencia, qué bondad!"
+      ],
+      "inicio_ms": 73080,
+      "fin_ms": 83080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, la plenitud de gracia,",
+        "prenda de inmortalidad!"
+      ],
+      "inicio_ms": 83080,
+      "fin_ms": 93880
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dejo el mundo y sigo a Cristo,",
+        "mi benigno Salvador;"
+      ],
+      "inicio_ms": 93880,
+      "fin_ms": 104880
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "en mis peregrinaciones",
+        "brille en mí su resplandor."
+      ],
+      "inicio_ms": 104880,
+      "fin_ms": 114880
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, qué amor inmensurable!",
+        "¡Qué clemencia, qué bondad!"
+      ],
+      "inicio_ms": 114880,
+      "fin_ms": 124780
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, la plenitud de gracia,",
+        "prenda de inmortalidad!"
+      ],
+      "inicio_ms": 124780,
+      "fin_ms": 135580
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Dejo el mundo y sigo a Cristo.",
+        "Confiaré yo en su cruz"
+      ],
+      "inicio_ms": 135580,
+      "fin_ms": 145580
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "hasta que sin velo mire",
+        "cara a cara a mi Jesús."
+      ],
+      "inicio_ms": 145580,
+      "fin_ms": 156580
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, qué amor inmensurable!",
+        "¡Qué clemencia, qué bondad!"
+      ],
+      "inicio_ms": 156580,
+      "fin_ms": 166380
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, la plenitud de gracia,",
+        "prenda de inmortalidad!"
+      ],
+      "inicio_ms": 166380,
+      "fin_ms": 179500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 181238
+}

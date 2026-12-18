@@ -1,0 +1,143 @@
+{
+  "numero": 461,
+  "titulo": "A tu lado anhelo estar",
+  "audio": "himnos audio/461ATuLadoAnheloEstar.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oh, Señor, muy débil soy;",
+        "guárdame de todo mal."
+      ],
+      "inicio_ms": 27580,
+      "fin_ms": 39880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Solo en ti seguro estoy;",
+        "junto a ti, mi Jesús, quiero andar."
+      ],
+      "inicio_ms": 39880,
+      "fin_ms": 51880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A tu lado anhelo estar;",
+        "es mi ruego, mi Señor."
+      ],
+      "inicio_ms": 51880,
+      "fin_ms": 64280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Diariamente junto a ti,",
+        "guíame para andar en tu amor."
+      ],
+      "inicio_ms": 64280,
+      "fin_ms": 76780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En las pruebas y el dolor,",
+        "cuando acosa el tentador,"
+      ],
+      "inicio_ms": 76780,
+      "fin_ms": 88880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "solo tú, Señor Jesús,",
+        "eres mi fortaleza y luz."
+      ],
+      "inicio_ms": 88880,
+      "fin_ms": 101280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A tu lado anhelo estar;",
+        "es mi ruego, mi Señor."
+      ],
+      "inicio_ms": 101280,
+      "fin_ms": 113580
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Diariamente junto a ti,",
+        "guíame para andar en tu amor."
+      ],
+      "inicio_ms": 113580,
+      "fin_ms": 127080
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Junto a ti, mi Salvador,",
+        "para siempre quiero estar."
+      ],
+      "inicio_ms": 127080,
+      "fin_ms": 138180
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Oh, condúceme al final,",
+        "a tu dulce hogar celestial."
+      ],
+      "inicio_ms": 138180,
+      "fin_ms": 150480
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A tu lado anhelo estar;",
+        "es mi ruego, mi Señor."
+      ],
+      "inicio_ms": 150480,
+      "fin_ms": 162680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Diariamente junto a ti,",
+        "guíame para andar en tu amor."
+      ],
+      "inicio_ms": 162680,
+      "fin_ms": 177500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 181394
+}

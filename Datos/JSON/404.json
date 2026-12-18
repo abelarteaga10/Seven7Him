@@ -1,0 +1,143 @@
+{
+  "numero": 404,
+  "titulo": "A cualquiera parte",
+  "audio": "himnos audio/404ACualquieraParte.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A cualquiera parte sin temor iré",
+        "si Jesús dirige mi inseguro pie."
+      ],
+      "inicio_ms": 6380,
+      "fin_ms": 18480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sin su compañía todo es pavor,",
+        "mas si él me guía no tendré temor."
+      ],
+      "inicio_ms": 18480,
+      "fin_ms": 30580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con Jesús por doquier, sin temor iré;",
+        "si Jesús me guía, nada temeré."
+      ],
+      "inicio_ms": 30580,
+      "fin_ms": 43380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Con Jesús por guía adondequiera voy.",
+        "Caminando en pos de él seguro estoy."
+      ],
+      "inicio_ms": 43380,
+      "fin_ms": 55380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y aunque padre y madre puédenme faltar,",
+        "Jesucristo nunca me abandonará."
+      ],
+      "inicio_ms": 55380,
+      "fin_ms": 67380
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con Jesús por doquier, sin temor iré;",
+        "si Jesús me guía, nada temeré."
+      ],
+      "inicio_ms": 67380,
+      "fin_ms": 80280
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dondequiera pueda estar, en tierra y mar,",
+        "quiero ser su fiel testigo sin cesar."
+      ],
+      "inicio_ms": 80280,
+      "fin_ms": 92180
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y si por desierto mi camino va,",
+        "un seguro albergue mi Jesús será."
+      ],
+      "inicio_ms": 92180,
+      "fin_ms": 104780
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con Jesús por doquier, sin temor iré;",
+        "si Jesús me guía, nada temeré."
+      ],
+      "inicio_ms": 104780,
+      "fin_ms": 117380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Dondequiera afrontaré la noche atroz,",
+        "porque siempre oigo su benigna voz;"
+      ],
+      "inicio_ms": 117380,
+      "fin_ms": 129480
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Él de día y noche a mi lado está;",
+        "y en plena gloria me despertará."
+      ],
+      "inicio_ms": 129480,
+      "fin_ms": 141280
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con Jesús por doquier, sin temor iré;",
+        "si Jesús me guía, nada temeré."
+      ],
+      "inicio_ms": 141280,
+      "fin_ms": 155900
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 158302
+}

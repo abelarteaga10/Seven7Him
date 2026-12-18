@@ -1,0 +1,107 @@
+{
+  "numero": 221,
+  "titulo": "Puertas abiertas encontrarán",
+  "audio": "himnos audio/221PuertasAbiertasEncontrarn.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Puertas abiertas encontrarán, unos sí, otros no;",
+        "de alguien las glorias sin fin serán.",
+        "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
+      ],
+      "inicio_ms": 9980,
+      "fin_ms": 27580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Calles de oro, mar de cristal, pleno reposo, perfecto amor.",
+        "Unos tendrán celestial hogar:",
+        "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
+      ],
+      "inicio_ms": 27580,
+      "fin_ms": 46280
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Fieles discípulos de Jesús, unos sí, otros no,",
+        "logran corona en vez de cruz.",
+        "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
+      ],
+      "inicio_ms": 46280,
+      "fin_ms": 64080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mora el Rey en gloriosa luz, con él no puede haber dolor,",
+        "de alguien es esta beatitud:",
+        "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
+      ],
+      "inicio_ms": 64080,
+      "fin_ms": 83780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Puertas cerradas encontrarán, unos sí, otros no;",
+        "\"No te conozco\", escucharán.",
+        "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
+      ],
+      "inicio_ms": 83780,
+      "fin_ms": 101680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Ciegos y sordos, no creen hoy, tarde sabrán de su grande error,",
+        "el que desdeñan será su Juez:",
+        "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
+      ],
+      "inicio_ms": 101680,
+      "fin_ms": 121580
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Son herederos del porvenir, unos sí, otros no;",
+        "los que procuran por Dios vivir.",
+        "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
+      ],
+      "inicio_ms": 121580,
+      "fin_ms": 139280
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cuando concluya la dura lid, en compañía del Salvador",
+        "alguien será sin cesar feliz:",
+        "¿Y tú? ¿y yo? ¿Y tú? ¿y yo?"
+      ],
+      "inicio_ms": 139280,
+      "fin_ms": 161600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 164206
+}

@@ -1,0 +1,141 @@
+{
+  "numero": 403,
+  "titulo": "Cuando en la lucha",
+  "audio": "himnos audio/403CuandoEnLaLucha.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuando en la lucha me falte poder,",
+        "alguien sabrá, alguien sabrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Quién a mis ayes fin puede poner?",
+        "alguien sabrá: es Cristo."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Alguien sabrá, alguien sabrá;",
+        "cuando me oprima y me tiente Satán,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo me guardará siempre;",
+        "alguien sabrá, es Cristo."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Olas de pruebas no las temeré;",
+        "alguien sabrá, alguien sabrá;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "pues cuando mi alma en las sombras esté,",
+        "alguien sabrá: es Cristo."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Alguien sabrá, alguien sabrá;",
+        "cuando me oprima y me tiente Satán,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo me guardará siempre;",
+        "alguien sabrá, es Cristo."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Débil, herido, abrumado del mal,",
+        "alguien sabrá, alguien sabrá;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "miro con ansia al hogar celestial;",
+        "alguien sabrá: es Cristo."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Alguien sabrá, alguien sabrá;",
+        "cuando me oprima y me tiente Satán,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo me guardará siempre;",
+        "alguien sabrá, es Cristo."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

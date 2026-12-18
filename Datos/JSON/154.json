@@ -1,0 +1,59 @@
+{
+  "numero": 154,
+  "titulo": "Dad gloria al Cordero Rey",
+  "audio": "himnos audio/154DadGloriaAlCorderoRey.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dad gloria al Cordero Rey, suprema potestad;",
+        "de su divino amor la Ley postrados aceptad,",
+        "de su divino amor la Ley postrados aceptad."
+      ],
+      "inicio_ms": 11580,
+      "fin_ms": 42980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Vosotros, hijos de Israel, residuo de su grey,",
+        "loores dad a Emanuel y proclamadle Rey,",
+        "loores dad a Emanuel y proclamadle Rey."
+      ],
+      "inicio_ms": 42980,
+      "fin_ms": 74680
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Naciones todas, escuchad y obedeced su Ley",
+        "de gracia, amor y santidad, y proclamadle Rey,",
+        "de gracia, amor y santidad, y proclamadle Rey."
+      ],
+      "inicio_ms": 74680,
+      "fin_ms": 106880
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Dios quiera que con los que están del trono en derredor,",
+        "con cantos por la eternidad a Cristo demos honor,",
+        "con cantos por la eternidad a Cristo demos honor."
+      ],
+      "inicio_ms": 106880,
+      "fin_ms": 140500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 142785
+}

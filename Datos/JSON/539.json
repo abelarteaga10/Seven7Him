@@ -1,0 +1,77 @@
+{
+  "numero": 539,
+  "titulo": "¡Oh, día delicioso!",
+  "audio": "himnos audio/539ohDaDelicioso.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh, día delicioso de gozo, amor y paz;",
+        "de llantos y pesares el bálsamo eficaz!"
+      ],
+      "inicio_ms": 24680,
+      "fin_ms": 48680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En ti, postrados ante el trono celestial, cantamos:",
+        "\"¡Santo, Santo!\", loando al Eternal."
+      ],
+      "inicio_ms": 48680,
+      "fin_ms": 73380
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Seguro puerto eres en toda tempestad,",
+        "jardín do corren ríos de luz y santidad."
+      ],
+      "inicio_ms": 73380,
+      "fin_ms": 97580
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Divina fuente eres en yermo terrenal.",
+        "la cumbre de donde vemos la patria celestial."
+      ],
+      "inicio_ms": 97580,
+      "fin_ms": 122280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tus horas son sagradas, de santa reflexión,",
+        "en que del mundo al cielo se eleva la atención;"
+      ],
+      "inicio_ms": 122280,
+      "fin_ms": 147080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "sacando gracias nuevas de ti al reposar,",
+        "tu plenitud buscamos en nuestro eterno hogar."
+      ],
+      "inicio_ms": 147080,
+      "fin_ms": 173700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 175856
+}

@@ -1,0 +1,77 @@
+{
+  "numero": 40,
+  "titulo": "Shalom",
+  "audio": "himnos audio/040Shalom.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Que Dios te dé su bendición,",
+        "shalom, shalom."
+      ],
+      "inicio_ms": 12480,
+      "fin_ms": 23580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Te guarde Dios de todo mal,",
+        "shalom, shalom."
+      ],
+      "inicio_ms": 23580,
+      "fin_ms": 36780
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Misericordia tenga de ti,",
+        "shalom, shalom."
+      ],
+      "inicio_ms": 36780,
+      "fin_ms": 47680
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y resplandezca su bondad,",
+        "shalom, shalom."
+      ],
+      "inicio_ms": 47680,
+      "fin_ms": 60380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Él alce su rostro sobre ti,",
+        "shalom, shalom."
+      ],
+      "inicio_ms": 60380,
+      "fin_ms": 71980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Que ponga en ti su paz y amor,",
+        "shalom, shalom."
+      ],
+      "inicio_ms": 71980,
+      "fin_ms": 88000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 90906
+}

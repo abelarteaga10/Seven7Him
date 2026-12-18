@@ -1,0 +1,143 @@
+{
+  "numero": 444,
+  "titulo": "No me pases",
+  "audio": "himnos audio/444NoMePases.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "No me pases, no me olvides,",
+        "tierno Salvador;"
+      ],
+      "inicio_ms": 10480,
+      "fin_ms": 19980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "muchos gozan tus mercedes,",
+        "oye mi clamor."
+      ],
+      "inicio_ms": 19980,
+      "fin_ms": 32280
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, Cristo, oye tú mi voz;",
+        "Salvador, tu gracia dame, oye mi clamor."
+      ],
+      "inicio_ms": 32280,
+      "fin_ms": 48880
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ante el trono de tu gracia",
+        "hallo dulce paz;"
+      ],
+      "inicio_ms": 48880,
+      "fin_ms": 58480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "nada aquí mi alma sacia,",
+        "tú eres mi solaz."
+      ],
+      "inicio_ms": 58480,
+      "fin_ms": 68780
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, Cristo, oye tú mi voz;",
+        "Salvador, tu gracia dame, oye mi clamor."
+      ],
+      "inicio_ms": 68780,
+      "fin_ms": 87380
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Solo fío en tus bondades,",
+        "guíame en tu luz,"
+      ],
+      "inicio_ms": 87380,
+      "fin_ms": 96880
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y mi alma no deseches,",
+        "sálvame, Jesús."
+      ],
+      "inicio_ms": 96880,
+      "fin_ms": 106580
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, Cristo, oye tú mi voz;",
+        "Salvador, tu gracia dame, oye mi clamor."
+      ],
+      "inicio_ms": 106580,
+      "fin_ms": 127980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Fuente viva de consuelo",
+        "eres para mí;"
+      ],
+      "inicio_ms": 127980,
+      "fin_ms": 136480
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "mi alma pone en ti su anhelo,",
+        "solamente en ti."
+      ],
+      "inicio_ms": 136480,
+      "fin_ms": 146180
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, Cristo, oye tú mi voz;",
+        "Salvador, tu gracia dame, oye mi clamor."
+      ],
+      "inicio_ms": 146180,
+      "fin_ms": 167500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 169378
+}

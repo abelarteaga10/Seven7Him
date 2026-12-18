@@ -1,0 +1,35 @@
+{
+  "numero": 33,
+  "titulo": "Tu presencia, Padre amante, invocamos",
+  "audio": "himnos audio/033TuPresenciaPadreAmanteInvocamos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tu presencia, Padre amante,",
+        "invocamos reverentes.",
+        "Nuestro ser y amor"
+      ],
+      "inicio_ms": 21280,
+      "fin_ms": 49980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "ofrendamos, Señor,",
+        "y la gloria de tu verdad",
+        "hoy descienda a este lugar."
+      ],
+      "inicio_ms": 49980,
+      "fin_ms": 77900
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 80771
+}

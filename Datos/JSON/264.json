@@ -1,0 +1,187 @@
+{
+  "numero": 264,
+  "titulo": "Un día más por Cristo",
+  "audio": "himnos audio/264UnDaMsPorCristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Un día más por Cristo, y menos por vivir;",
+        "mas hoy el cielo, que tanto anhelo,"
+      ],
+      "inicio_ms": 18080,
+      "fin_ms": 31680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "más cerca está que ayer.",
+        "Colmada mi alma está de luz y amor."
+      ],
+      "inicio_ms": 31680,
+      "fin_ms": 41980
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Un día más por Cristo,",
+        "un día más por Cristo,"
+      ],
+      "inicio_ms": 41980,
+      "fin_ms": 49880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "un día más por Cristo,",
+        "y menos por vivir."
+      ],
+      "inicio_ms": 49880,
+      "fin_ms": 60280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Un día más por Cristo, por mi glorioso Rey;",
+        "pues mis deberes ya son placeres:"
+      ],
+      "inicio_ms": 60280,
+      "fin_ms": 74080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "su amor proclamaré.",
+        "Jesús murió; mi vida así compró."
+      ],
+      "inicio_ms": 74080,
+      "fin_ms": 84380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Un día más por Cristo,",
+        "un día más por Cristo,"
+      ],
+      "inicio_ms": 84380,
+      "fin_ms": 92180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "un día más por Cristo,",
+        "y menos por vivir."
+      ],
+      "inicio_ms": 92180,
+      "fin_ms": 102780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Un día más por Cristo; cuán grato es para mí",
+        "contar la historia, mostrar la gloria"
+      ],
+      "inicio_ms": 102780,
+      "fin_ms": 116380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "del que me salva aquí.",
+        "Mi corazón rebosa en bendición."
+      ],
+      "inicio_ms": 116380,
+      "fin_ms": 125580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Un día más por Cristo,",
+        "un día más por Cristo,"
+      ],
+      "inicio_ms": 125580,
+      "fin_ms": 134580
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "un día más por Cristo,",
+        "y menos por vivir."
+      ],
+      "inicio_ms": 134580,
+      "fin_ms": 144780
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¡Oh, cuán bendita obra de Cristo mi Señor!",
+        "Tras prueba dura, un alma pura"
+      ],
+      "inicio_ms": 144780,
+      "fin_ms": 158580
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "me da su santo amor.",
+        "Y esto sé: con Cristo reinaré."
+      ],
+      "inicio_ms": 158580,
+      "fin_ms": 167880
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Un día más por Cristo,",
+        "un día más por Cristo,"
+      ],
+      "inicio_ms": 167880,
+      "fin_ms": 176780
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "un día más por Cristo,",
+        "y menos por vivir."
+      ],
+      "inicio_ms": 176780,
+      "fin_ms": 189200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 191739
+}

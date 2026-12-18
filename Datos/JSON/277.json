@@ -1,0 +1,143 @@
+{
+  "numero": 277,
+  "titulo": "Amarte más",
+  "audio": "himnos audio/277AmarteMs.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Amarte más, Jesús, anhelo hoy;",
+        "oye mi humilde voz, pues tuyo soy."
+      ],
+      "inicio_ms": 11780,
+      "fin_ms": 35380
+    },
+    {
+      "orden": 2,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Esta es mi oración:",
+        "Quiero amarte más;"
+      ],
+      "inicio_ms": 35380,
+      "fin_ms": 46880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "amarte más,",
+        "amarte más."
+      ],
+      "inicio_ms": 46880,
+      "fin_ms": 58780
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Del mundo el placer, antes busqué;",
+        "mas por amor a ti, todo dejé."
+      ],
+      "inicio_ms": 58780,
+      "fin_ms": 82080
+    },
+    {
+      "orden": 5,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Esta es mi oración:",
+        "Quiero amarte más;"
+      ],
+      "inicio_ms": 82080,
+      "fin_ms": 93780
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "amarte más,",
+        "amarte más."
+      ],
+      "inicio_ms": 93780,
+      "fin_ms": 105580
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En medio del dolor refinador,",
+        "más cerca iré de ti, mi Salvador."
+      ],
+      "inicio_ms": 105580,
+      "fin_ms": 129580
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Esta es mi oración:",
+        "Quiero amarte más;"
+      ],
+      "inicio_ms": 129580,
+      "fin_ms": 140680
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "amarte más,",
+        "amarte más."
+      ],
+      "inicio_ms": 140680,
+      "fin_ms": 152480
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Y mientras viva aquí te serviré;",
+        "pues, por la eternidad, te amaré."
+      ],
+      "inicio_ms": 152480,
+      "fin_ms": 176280
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Esta es mi oración:",
+        "Quiero amarte más;"
+      ],
+      "inicio_ms": 176280,
+      "fin_ms": 187580
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "amarte más,",
+        "amarte más."
+      ],
+      "inicio_ms": 187580,
+      "fin_ms": 201400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 203807
+}

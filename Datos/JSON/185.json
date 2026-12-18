@@ -1,0 +1,145 @@
+{
+  "numero": 185,
+  "titulo": "Al cielo voy",
+  "audio": "himnos audio/185AlCieloVoy.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [
+    "Coro inicial según TXT y grabación. Revisar repeticiones."
+  ],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al cielo voy, al cielo voy;",
+        "yo confío en Jesús;"
+      ],
+      "inicio_ms": 17080,
+      "fin_ms": 27680
+    },
+    {
+      "orden": 2,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "él me salvó, él me salvó,",
+        "por mí ha muerto en la cruz."
+      ],
+      "inicio_ms": 27680,
+      "fin_ms": 38580
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Yo te veré a ti, Señor,",
+        "yo te veré, mi Salvador;"
+      ],
+      "inicio_ms": 38580,
+      "fin_ms": 49180
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en dulce luz y esplendor",
+        "yo te veré, mi Salvador."
+      ],
+      "inicio_ms": 49180,
+      "fin_ms": 63180
+    },
+    {
+      "orden": 5,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al cielo voy, al cielo voy;",
+        "yo confío en Jesús;"
+      ],
+      "inicio_ms": 63180,
+      "fin_ms": 73180
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "él me salvó, él me salvó,",
+        "por mí ha muerto en la cruz."
+      ],
+      "inicio_ms": 73180,
+      "fin_ms": 83880
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tu pura sangre carmesí",
+        "la mancha vil borró de mí;"
+      ],
+      "inicio_ms": 83880,
+      "fin_ms": 95080
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "ventura gozaré allí;",
+        "yo te veré, mi Salvador."
+      ],
+      "inicio_ms": 95080,
+      "fin_ms": 107880
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al cielo voy, al cielo voy;",
+        "yo confío en Jesús;"
+      ],
+      "inicio_ms": 107880,
+      "fin_ms": 118580
+    },
+    {
+      "orden": 10,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "él me salvó, él me salvó,",
+        "por mí ha muerto en la cruz."
+      ],
+      "inicio_ms": 118580,
+      "fin_ms": 129280
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Feliz aquel que en ti confió,",
+        "por Salvador te aceptó;"
+      ],
+      "inicio_ms": 129280,
+      "fin_ms": 139980
+    },
+    {
+      "orden": 12,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "en ti, también espero yo;",
+        "yo te veré, mi Salvador."
+      ],
+      "inicio_ms": 139980,
+      "fin_ms": 154100
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 158198
+}

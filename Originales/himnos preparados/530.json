@@ -1,0 +1,78 @@
+{
+  "numero": 530,
+  "titulo": "Somos un pequeño pueblo muy feliz",
+  "audio": "himnos audio/530SomosUnPequeoPuebloMuyFelz.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Somos un pequeño pueblo muy feliz,",
+        "somos un pequeño pueblo muy feliz.",
+        "Cristo es nuestro Salvador"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y muy pronto volverá.",
+        "Somos un pequeño pueblo muy feliz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hay señales del regreso de Jesús,",
+        "pues hay guerras, hay temor y ansiedad;",
+        "pestes y hambre por doquier,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y aumenta la maldad;",
+        "pronto Cristo nos traerá liberación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Poco falta para el día del Señor,",
+        "late nuestro corazón con emoción.",
+        "Pronto vamos a elevar"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "la mirada para ver",
+        "a Jesús viniendo en gloria y majestad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

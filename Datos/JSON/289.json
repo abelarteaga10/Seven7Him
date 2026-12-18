@@ -1,0 +1,143 @@
+{
+  "numero": 289,
+  "titulo": "¿Qué me puede dar perdón?",
+  "audio": "himnos audio/289quMePuedeDarPerdn.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Qué me puede dar perdón?",
+        "Solo de Jesús la sangre."
+      ],
+      "inicio_ms": 11880,
+      "fin_ms": 22280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Y un nuevo corazón?",
+        "Solo de Jesús la sangre."
+      ],
+      "inicio_ms": 22280,
+      "fin_ms": 33880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Precioso es el raudal",
+        "que limpia todo mal."
+      ],
+      "inicio_ms": 33880,
+      "fin_ms": 42880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No hay otro manantial",
+        "sino de Jesús la sangre."
+      ],
+      "inicio_ms": 42880,
+      "fin_ms": 53480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Fue rescate eficaz",
+        "solo de Jesús la sangre."
+      ],
+      "inicio_ms": 53480,
+      "fin_ms": 64680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Trajo santidad y paz",
+        "solo de Jesús la sangre."
+      ],
+      "inicio_ms": 64680,
+      "fin_ms": 75780
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Precioso es el raudal",
+        "que limpia todo mal."
+      ],
+      "inicio_ms": 75780,
+      "fin_ms": 84780
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No hay otro manantial",
+        "sino de Jesús la sangre."
+      ],
+      "inicio_ms": 84780,
+      "fin_ms": 96280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cantaré junto a sus pies,",
+        "solo de Jesús la sangre."
+      ],
+      "inicio_ms": 96280,
+      "fin_ms": 105880
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "El Cordero digno es.",
+        "Solo de Jesús la sangre."
+      ],
+      "inicio_ms": 105880,
+      "fin_ms": 116080
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Precioso es el raudal",
+        "que limpia todo mal."
+      ],
+      "inicio_ms": 116080,
+      "fin_ms": 126480
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No hay otro manantial",
+        "sino de Jesús la sangre."
+      ],
+      "inicio_ms": 126480,
+      "fin_ms": 140500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 143726
+}

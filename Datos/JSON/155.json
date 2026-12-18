@@ -1,0 +1,77 @@
+{
+  "numero": 155,
+  "titulo": "En Sion Jesús hoy reina",
+  "audio": "himnos audio/155EnSionJessHoyReina.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En Sion Jesús hoy reina, alégrate, mortal,",
+        "y ve con devoción y fe al trono celestial."
+      ],
+      "inicio_ms": 18580,
+      "fin_ms": 40580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En Sion Jesús hoy reina en gloria y majestad,",
+        "venid, oh poderosos, y su gloria proclamad."
+      ],
+      "inicio_ms": 40580,
+      "fin_ms": 62180
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En Sion Jesús hoy reina cual infinito ser,",
+        "los mares y abismos él gobierna con poder."
+      ],
+      "inicio_ms": 62180,
+      "fin_ms": 83680
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Oh, todo el universo alabe al Salvador!",
+        "Proclámenle los pueblos cual amante Redentor."
+      ],
+      "inicio_ms": 83680,
+      "fin_ms": 105780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En Sion Jesús hoy reina, del orbe es regidor.",
+        "¡Venid con regocijo y adoradle con fervor!"
+      ],
+      "inicio_ms": 105780,
+      "fin_ms": 127280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y ante su grandeza venid con santa unción.",
+        "Venid y coronadle Rey con toda devoción."
+      ],
+      "inicio_ms": 127280,
+      "fin_ms": 150900
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 153182
+}

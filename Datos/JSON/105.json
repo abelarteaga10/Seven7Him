@@ -1,0 +1,99 @@
+{
+  "numero": 105,
+  "titulo": "Cristo ha resucitado",
+  "audio": "himnos audio/105CristoHaResucitado.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo ha resucitado, ¡aleluya!,",
+        "ya la muerte ha vencido, ¡aleluya!"
+      ],
+      "inicio_ms": 7580,
+      "fin_ms": 25280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Con poder y con virtud, ¡aleluya!,",
+        "cautivó la esclavitud. ¡Aleluya!"
+      ],
+      "inicio_ms": 25280,
+      "fin_ms": 45080
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hasta el polvo se humilló, ¡aleluya!,",
+        "vencedor se levantó, ¡aleluya!"
+      ],
+      "inicio_ms": 45080,
+      "fin_ms": 63680
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hoy cantamos en verdad, ¡aleluya!,",
+        "su gloriosa majestad. ¡Aleluya!"
+      ],
+      "inicio_ms": 63680,
+      "fin_ms": 83480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "A la muerte se entregó, ¡aleluya!,",
+        "el que así nos redimió, ¡aleluya!"
+      ],
+      "inicio_ms": 83480,
+      "fin_ms": 101980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Hoy en gloria celestial, ¡aleluya!,",
+        "reina en vida triunfal. ¡Aleluya!"
+      ],
+      "inicio_ms": 101980,
+      "fin_ms": 121780
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cristo, nuestro Salvador, ¡aleluya!,",
+        "de la muerte vencedor, ¡aleluya!,"
+      ],
+      "inicio_ms": 121780,
+      "fin_ms": 138880
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "todos te hemos de cantar, ¡aleluya!,",
+        "alabanzas sin cesar. ¡Aleluya!"
+      ],
+      "inicio_ms": 138880,
+      "fin_ms": 162500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 164833
+}

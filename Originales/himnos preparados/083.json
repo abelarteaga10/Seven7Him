@@ -1,0 +1,145 @@
+{
+  "numero": 83,
+  "titulo": "La primera Navidad",
+  "audio": "himnos audio/083LaPrimeraNavidad.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "La primera Navidad en Belén sucedió,",
+        "a pastores el ángel les anunció."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Velaban el rebaño con solicitud",
+        "en la noche de invierno de dulce quietud."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Navidad, Navidad,",
+        "Jesús nació.",
+        "Es el Mesías, el Rey de Israel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "La estrella contemplaron con grande pavor,",
+        "en el este brillando con gran resplandor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Día y noche alumbró esa luz celestial,",
+        "anunciando las nuevas de gozo eternal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Navidad, Navidad,",
+        "Jesús nació.",
+        "Es el Mesías, el Rey de Israel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Del oriente es guiada por esa gran luz,",
+        "una hueste de sabios buscando a Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Deseaban contemplar y adorar al Señor;",
+        "a la estrella siguieron por su resplandor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Navidad, Navidad,",
+        "Jesús nació.",
+        "Es el Mesías, el Rey de Israel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Los sabios, al llegar al humilde mesón,",
+        "reverentes se postran en adoración."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Oro y mirra le ofrecen al niño Jesús",
+        "y regresan gozosos con la nueva luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Navidad, Navidad,",
+        "Jesús nació.",
+        "Es el Mesías, el Rey de Israel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

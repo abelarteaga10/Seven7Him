@@ -1,0 +1,193 @@
+{
+  "numero": 110,
+  "titulo": "Cristo es el mejor amigo",
+  "audio": "himnos audio/110CristoEsElMejorAmigo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo es el mejor amigo",
+        "cuando triste o tentado estés;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "colmará de bendición",
+        "tu afligido corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo es el mejor amigo.",
+        "Cristo es el mejor amigo,",
+        "Cristo es el mejor amigo."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él tus súplicas oirá",
+        "y tu carga llevará.",
+        "¡Oh, es Cristo el mejor amigo!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En Jesús fiel amigo encuentro;",
+        "paz perfecta y plena a mi alma da."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Apoyado en él estoy,",
+        "mi confianza a él le doy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo es el mejor amigo.",
+        "Cristo es el mejor amigo,",
+        "Cristo es el mejor amigo."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él tus súplicas oirá",
+        "y tu carga llevará.",
+        "¡Oh, es Cristo el mejor amigo!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Aunque ande en algún peligro,",
+        "o en el valle de la muerte esté,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "ningún mal me alcanzará,",
+        "pues Jesús me amparará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo es el mejor amigo.",
+        "Cristo es el mejor amigo,",
+        "Cristo es el mejor amigo."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él tus súplicas oirá",
+        "y tu carga llevará.",
+        "¡Oh, es Cristo el mejor amigo!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cuando estemos al fin reunidos",
+        "con los redimidos más allá,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "cantaremos con fervor",
+        "en presencia del Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo es el mejor amigo.",
+        "Cristo es el mejor amigo,",
+        "Cristo es el mejor amigo."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él tus súplicas oirá",
+        "y tu carga llevará.",
+        "¡Oh, es Cristo el mejor amigo!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

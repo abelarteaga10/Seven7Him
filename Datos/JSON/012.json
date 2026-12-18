@@ -1,0 +1,81 @@
+{
+  "numero": 12,
+  "titulo": "Todos juntos reunidos",
+  "audio": "himnos audio/012TodosJuntosReunidos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Todos juntos reunidos",
+        "te alabamos, oh Señor;",
+        "a tus hijos muy queridos"
+      ],
+      "inicio_ms": 9880,
+      "fin_ms": 22380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "les concedes este honor.",
+        "Adorarte y alabarte",
+        "sea nuestra ocupación;"
+      ],
+      "inicio_ms": 22380,
+      "fin_ms": 33880
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que podamos proclamarte",
+        "Dios de nuestra salvación."
+      ],
+      "inicio_ms": 33880,
+      "fin_ms": 43080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Siempre seas alabado",
+        "por tu inmensa caridad,",
+        "oh gran Dios, y celebrado"
+      ],
+      "inicio_ms": 43080,
+      "fin_ms": 56180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "seas en la eternidad.",
+        "Eres el Señor benigno",
+        "que perdona con amor;"
+      ],
+      "inicio_ms": 56180,
+      "fin_ms": 67980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "de tus hijos eres digno",
+        "que te ofrezcan el loor."
+      ],
+      "inicio_ms": 67980,
+      "fin_ms": 79600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 82233
+}

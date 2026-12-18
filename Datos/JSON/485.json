@@ -1,0 +1,99 @@
+{
+  "numero": 485,
+  "titulo": "Unidos en verdad",
+  "audio": "himnos audio/485UnidosEnVerdad.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Por nuestro Señor, unidos en verdad,",
+        "lo adoramos con fervor."
+      ],
+      "inicio_ms": 13280,
+      "fin_ms": 26480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Gozo da vivir unidos por la fe;",
+        "siempre Jesús nos guiará."
+      ],
+      "inicio_ms": 26480,
+      "fin_ms": 39980
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vamos al cielo, Jesús nos espera;",
+        "hay un lugar para ti."
+      ],
+      "inicio_ms": 39980,
+      "fin_ms": 52780
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Contigo, yo quiero cantar en el cielo;",
+        "vamos, mi hermano, al hogar."
+      ],
+      "inicio_ms": 52780,
+      "fin_ms": 66780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Al gran capitán habremos de seguir;",
+        "la gran victoria cerca está."
+      ],
+      "inicio_ms": 66780,
+      "fin_ms": 80480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Sin vacilación al cielo vamos,",
+        "sí; que nadie falte allá."
+      ],
+      "inicio_ms": 80480,
+      "fin_ms": 93780
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vamos al cielo, Jesús nos espera;",
+        "hay un lugar para ti."
+      ],
+      "inicio_ms": 93780,
+      "fin_ms": 106480
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Contigo, yo quiero cantar en el cielo;",
+        "vamos, mi hermano, al hogar."
+      ],
+      "inicio_ms": 106480,
+      "fin_ms": 122600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 123977
+}

@@ -1,0 +1,99 @@
+{
+  "numero": 96,
+  "titulo": "Al contemplar la excelsa cruz",
+  "audio": "himnos audio/096AlContemplarLaExcelsaCruz.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Al contemplar la excelsa cruz",
+        "do el Rey de gloria sucumbió,"
+      ],
+      "inicio_ms": 9980,
+      "fin_ms": 27680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "lo que antes parecía luz",
+        "sin vacilar hoy dejo yo."
+      ],
+      "inicio_ms": 27680,
+      "fin_ms": 46680
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No me permitas, Dios, gloriar,",
+        "más que en la muerte del Señor;"
+      ],
+      "inicio_ms": 46680,
+      "fin_ms": 64480
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "lo que más pueda ambicionar",
+        "lo doy gozoso por su amor."
+      ],
+      "inicio_ms": 64480,
+      "fin_ms": 82380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Si la riqueza terrenal",
+        "pudiera yo a mis plantas ver,"
+      ],
+      "inicio_ms": 82380,
+      "fin_ms": 100080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "pequeña ofrenda mundanal",
+        "sería el írsela a ceder."
+      ],
+      "inicio_ms": 100080,
+      "fin_ms": 119080
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Aquel dolor tan grande y cruel",
+        "que así sufrió mi Salvador"
+      ],
+      "inicio_ms": 119080,
+      "fin_ms": 135580
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "demanda que consagre a él",
+        "mi ser, mi vida y mi amor."
+      ],
+      "inicio_ms": 135580,
+      "fin_ms": 157200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 159242
+}

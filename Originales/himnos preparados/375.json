@@ -1,0 +1,75 @@
+{
+  "numero": 375,
+  "titulo": "Sed puros y santos",
+  "audio": "himnos audio/375SedPurosYSantos.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sed puros y santos, mirad al Señor,",
+        "permaneced fieles, orad sin cesar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y que la Palabra del buen Salvador",
+        "os lleve en la vida a servir y amar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Sed puros y santos, Dios nos juzgará;",
+        "orad en secreto: respuesta vendrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Su Espíritu Santo revela a Jesús,",
+        "y su semejanza en nos él pondrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Sed puros y santos, Cristo nos guiará;",
+        "seguid su camino, en él confiad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "en paz o en zozobra, la calma dará",
+        "quien nos ha salvado de nuestra maldad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

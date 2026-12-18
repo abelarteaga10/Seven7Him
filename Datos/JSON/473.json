@@ -1,0 +1,77 @@
+{
+  "numero": 473,
+  "titulo": "Háblame, y hablaré",
+  "audio": "himnos audio/473HblameYHablar.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oh, háblame, y hablaré",
+        "cual eco vivo de tu voz."
+      ],
+      "inicio_ms": 11680,
+      "fin_ms": 22380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tal como me buscaste tú,",
+        "iré tras quien errante va."
+      ],
+      "inicio_ms": 22380,
+      "fin_ms": 34580
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Oh, guíame, y guiaré",
+        "al pie que vacilante va."
+      ],
+      "inicio_ms": 34580,
+      "fin_ms": 45780
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Susténtame, y yo daré",
+        "maná al que hambriento está."
+      ],
+      "inicio_ms": 45780,
+      "fin_ms": 57780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Oh, afírmame, y ayudaré",
+        "a estar en pie en Roca fiel."
+      ],
+      "inicio_ms": 57780,
+      "fin_ms": 67880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Sostenme, y extenderé",
+        "mi mano a quien va a caer."
+      ],
+      "inicio_ms": 67880,
+      "fin_ms": 81400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 83540
+}

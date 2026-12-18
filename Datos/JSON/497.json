@@ -1,0 +1,105 @@
+{
+  "numero": 497,
+  "titulo": "Manos",
+  "audio": "himnos audio/497Manos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Estas manos Dios me dio",
+        "para que puedan servir",
+        "al que a mi lado está",
+        "y no puede sonreír."
+      ],
+      "inicio_ms": 23780,
+      "fin_ms": 37680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Con mis manos quiero dar",
+        "paz, amor, felicidad;",
+        "imitando a Jesús."
+      ],
+      "inicio_ms": 37680,
+      "fin_ms": 52180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Manos ocupadas en la causa del amor.",
+        "Manos consagradas al servicio del Señor."
+      ],
+      "inicio_ms": 52180,
+      "fin_ms": 66080
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Manos preocupadas por asirse de Jesús.",
+        "Manos que no temen el encuentro con la luz."
+      ],
+      "inicio_ms": 66080,
+      "fin_ms": 83880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Estas manos se unirán",
+        "a las de mi Salvador,",
+        "demostrando así el poder",
+        "que mi vida transformó."
+      ],
+      "inicio_ms": 83880,
+      "fin_ms": 97680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tú también puedes andar",
+        "de la mano de aquel",
+        "que por ti su vida dio."
+      ],
+      "inicio_ms": 97680,
+      "fin_ms": 112280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Manos ocupadas en la causa del amor.",
+        "Manos consagradas al servicio del Señor."
+      ],
+      "inicio_ms": 112280,
+      "fin_ms": 126080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Manos preocupadas por asirse de Jesús.",
+        "Manos que no temen el encuentro con la luz."
+      ],
+      "inicio_ms": 126080,
+      "fin_ms": 143900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 148323
+}

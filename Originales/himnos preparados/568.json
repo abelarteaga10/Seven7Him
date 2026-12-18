@@ -1,0 +1,144 @@
+{
+  "numero": 568,
+  "titulo": "Hay lugar en la amplia viña",
+  "audio": "himnos audio/568HayLugarEnLaAmpliaVia.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hay lugar en la amplia viña para todo labrador;",
+        "ven y ayuda en la campiña del amante Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hoy esperan muchas almas la salud espiritual;",
+        "diles que Jesús las llama a su reino celestial."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Un lugar propicio quiero donde pueda trabajar;",
+        "aunque humilde, yo prefiero ir de Cristo a predicar;",
+        "dar la luz de Cristo al mundo"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "que se encuentra en perdición,",
+        "ha de ser celo profundo que domine el corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Quiero ser un buen maestro como fuera el Redentor;",
+        "dar la Biblia al mundo entero, donde encuentre salvación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "A los que le han conocido Jesucristo invita hoy",
+        "a salvar a los perdidos por los cuales él murió."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Un lugar propicio quiero donde pueda trabajar;",
+        "aunque humilde, yo prefiero ir de Cristo a predicar;",
+        "dar la luz de Cristo al mundo"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "que se encuentra en perdición,",
+        "ha de ser celo profundo que domine el corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Con las huestes celestiales ante el trono de Jesús",
+        "han de unirse los mortales redimidos por la cruz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y con gozo allá en la gloria cantaremos la canción",
+        "de los triunfos y victorias que nos dieron redención."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Un lugar propicio quiero donde pueda trabajar;",
+        "aunque humilde, yo prefiero ir de Cristo a predicar;",
+        "dar la luz de Cristo al mundo"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "que se encuentra en perdición,",
+        "ha de ser celo profundo que domine el corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

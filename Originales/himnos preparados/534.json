@@ -1,0 +1,141 @@
+{
+  "numero": 534,
+  "titulo": "En tu nombre comenzamos",
+  "audio": "himnos audio/534EnTuNombreComenzamos.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En tu nombre comenzamos",
+        "esta escuela, ¡oh Señor!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Con fervor te suplicamos",
+        "seas nuestro Director."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cada sábado venimos",
+        "a tu escuela, ¡oh Jesús!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ven, Señor, a instruirnos",
+        "en la ciencia de la cruz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Esta escuela nos enseña",
+        "tu Palabra a obedecer,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y tu Ley en nuestra vida",
+        "ante el mundo a enaltecer."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cada sábado venimos",
+        "a tu escuela, ¡oh Jesús!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ven, Señor, a instruirnos",
+        "en la ciencia de la cruz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Ven, Señor, a enseñarnos",
+        "tus preceptos a cumplir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Ya reunidos, esperamos",
+        "tu presencia aquí sentir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cada sábado venimos",
+        "a tu escuela, ¡oh Jesús!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ven, Señor, a instruirnos",
+        "en la ciencia de la cruz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

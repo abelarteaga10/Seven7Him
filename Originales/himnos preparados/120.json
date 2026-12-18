@@ -1,0 +1,141 @@
+{
+  "numero": 120,
+  "titulo": "¡Cuánto me alegra!",
+  "audio": "himnos audio/120cuntoMeAlegra.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Cuánto me alegra que nuestro Señor",
+        "diera su vida por el pecador!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hizo sin par maravillas aquí,",
+        "y la más grande es que me ama a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Qué maravilla! Me ama Jesús,",
+        "me ama Jesús, me ama Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Qué maravilla! Me ama Jesús;",
+        "sí, me ama aún a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Aunque vagaba olvidándome de él,",
+        "él me siguió porque siempre es fiel;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "presto a sus brazos amantes volví",
+        "al recordar que Jesús me ama a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Qué maravilla! Me ama Jesús,",
+        "me ama Jesús, me ama Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Qué maravilla! Me ama Jesús;",
+        "sí, me ama aún a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cuando en el cielo ver pueda a Jesús,",
+        "ya revestido de gloriosa luz,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "entonaré mi himno eterno allí:",
+        "\"¡Qué maravilla! ¡Jesús me ama a mí!\""
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Qué maravilla! Me ama Jesús,",
+        "me ama Jesús, me ama Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Qué maravilla! Me ama Jesús;",
+        "sí, me ama aún a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

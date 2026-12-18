@@ -1,0 +1,99 @@
+{
+  "numero": 94,
+  "titulo": "Sangró mi soberano Dios",
+  "audio": "himnos audio/094SangrMiSoberanoDios.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sangró mi soberano Dios,",
+        "murió mi Salvador."
+      ],
+      "inicio_ms": 18480,
+      "fin_ms": 27780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Su vida quiso entregar",
+        "por mí, tan pecador."
+      ],
+      "inicio_ms": 27780,
+      "fin_ms": 37280
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Y yo, contrito, al ver su cruz,",
+        "el rostro encubriré;"
+      ],
+      "inicio_ms": 37280,
+      "fin_ms": 46280
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "con lágrimas de gratitud",
+        "mi alma inundaré."
+      ],
+      "inicio_ms": 46280,
+      "fin_ms": 56480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mas no con llanto pagaré",
+        "la deuda de su amor."
+      ],
+      "inicio_ms": 56480,
+      "fin_ms": 65580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mi ser entero yo te doy,",
+        "¡no puedo más, Señor!"
+      ],
+      "inicio_ms": 65580,
+      "fin_ms": 75280
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¡Oh, Salvador, ayúdame;",
+        "que sea fiel a ti;"
+      ],
+      "inicio_ms": 75280,
+      "fin_ms": 84480
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y cuando en gloria reines tú,",
+        "acuérdate de mí!"
+      ],
+      "inicio_ms": 84480,
+      "fin_ms": 97200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 99840
+}

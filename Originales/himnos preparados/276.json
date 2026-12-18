@@ -1,0 +1,75 @@
+{
+  "numero": 276,
+  "titulo": "Con nuestras mentes",
+  "audio": "himnos audio/276ConNuestrasMentes.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Con nuestras mentes, oh Señor, queremos dar loor.",
+        "Ven, Santo Espíritu de amor, verdad impártenos."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Que al buscar tu voluntad, que en tu Palabra está,",
+        "podamos escuchar, oh Dios, Tu clara y dulce voz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Con nuestros cuerpos, oh Señor, queremos dar loor.",
+        "Un templo somos para ti, do siempre anhelas vivir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Nos entregamos ante aquel que en una cruz murió.",
+        "Nos consagramos a servir a nuestro Creador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Con nuestro corazón, Señor, queremos dar loor.",
+        "Mantennos puros para ver tus sendas por la fe."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Nos inclinamos ante ti, te damos nuestro ser.",
+        "Con mente, cuerpo y corazón queremos obedecer."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

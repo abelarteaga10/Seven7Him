@@ -1,0 +1,143 @@
+{
+  "numero": 106,
+  "titulo": "Tuya es la gloria",
+  "audio": "himnos audio/106TuyaEsLaGloria.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tuya es la gloria, Cristo vencedor.",
+        "De la muerte invicto eres, oh Señor."
+      ],
+      "inicio_ms": 21080,
+      "fin_ms": 41880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ángeles brillantes vieron tu esplendor,",
+        "cuando derrotaste muerte y dolor."
+      ],
+      "inicio_ms": 41880,
+      "fin_ms": 62680
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tuya es la gloria,",
+        "Cristo vencedor."
+      ],
+      "inicio_ms": 62680,
+      "fin_ms": 72780
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "De la muerte invicto",
+        "eres, oh Señor."
+      ],
+      "inicio_ms": 72780,
+      "fin_ms": 87080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Resucitado, Cristo el Salvador,",
+        "con amor invita, quita el temor."
+      ],
+      "inicio_ms": 87080,
+      "fin_ms": 104680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cante hoy la iglesia cántico triunfal;",
+        "Cristo ha vencido al bastión mortal."
+      ],
+      "inicio_ms": 104680,
+      "fin_ms": 125580
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tuya es la gloria,",
+        "Cristo vencedor."
+      ],
+      "inicio_ms": 125580,
+      "fin_ms": 134780
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "De la muerte invicto",
+        "eres, oh Señor."
+      ],
+      "inicio_ms": 134780,
+      "fin_ms": 147280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Ya no dudamos, Príncipe inmortal:",
+        "solo tú das vida, líbranos del mal."
+      ],
+      "inicio_ms": 147280,
+      "fin_ms": 167980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Danos la victoria por tu amor sin par;",
+        "llévanos a salvo al eterno hogar."
+      ],
+      "inicio_ms": 167980,
+      "fin_ms": 189680
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tuya es la gloria,",
+        "Cristo vencedor."
+      ],
+      "inicio_ms": 189680,
+      "fin_ms": 198880
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "De la muerte invicto",
+        "eres, oh Señor."
+      ],
+      "inicio_ms": 198880,
+      "fin_ms": 211600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 213734
+}

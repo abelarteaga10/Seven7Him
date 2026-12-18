@@ -1,0 +1,143 @@
+{
+  "numero": 37,
+  "titulo": "Dios os guarde",
+  "audio": "himnos audio/037DiosOsGuarde.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dios os guarde en su divino amor,",
+        "hasta el día en que lleguemos"
+      ],
+      "inicio_ms": 14680,
+      "fin_ms": 24380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "a la patria do estaremos",
+        "para siempre con el Salvador."
+      ],
+      "inicio_ms": 24380,
+      "fin_ms": 36480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al venir Jesús nos veremos a los pies de nuestro Rey;",
+        "reunidos todos seremos, un redil habrá y solo una grey."
+      ],
+      "inicio_ms": 36480,
+      "fin_ms": 61180
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Dios os guarde en su divino amor;",
+        "en la senda peligrosa"
+      ],
+      "inicio_ms": 61180,
+      "fin_ms": 72280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "de esta vida tormentosa",
+        "os conserve en paz y sin temor."
+      ],
+      "inicio_ms": 72280,
+      "fin_ms": 84380
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al venir Jesús nos veremos a los pies de nuestro Rey;",
+        "reunidos todos seremos, un redil habrá y solo una grey."
+      ],
+      "inicio_ms": 84380,
+      "fin_ms": 108980
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dios os guarde en su divino amor,",
+        "os conduzca su bandera,"
+      ],
+      "inicio_ms": 108980,
+      "fin_ms": 120180
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y os conceda en gran manera",
+        "de su Espíritu consolador."
+      ],
+      "inicio_ms": 120180,
+      "fin_ms": 132380
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al venir Jesús nos veremos a los pies de nuestro Rey;",
+        "reunidos todos seremos, un redil habrá y solo una grey."
+      ],
+      "inicio_ms": 132380,
+      "fin_ms": 156880
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Dios os guarde en su divino amor,",
+        "con su gracia os sostenga"
+      ],
+      "inicio_ms": 156880,
+      "fin_ms": 166880
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "hasta cuando Cristo venga",
+        "en su reino con gran esplendor."
+      ],
+      "inicio_ms": 166880,
+      "fin_ms": 180080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al venir Jesús nos veremos a los pies de nuestro Rey;",
+        "reunidos todos seremos, un redil habrá y solo una grey."
+      ],
+      "inicio_ms": 180080,
+      "fin_ms": 207600
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 211174
+}

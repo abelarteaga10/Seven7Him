@@ -1,0 +1,187 @@
+{
+  "numero": 225,
+  "titulo": "Un hombre llegose de noche a Jesús",
+  "audio": "himnos audio/225UnHombreLlegseDeNocheAJess.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Un hombre llegose de noche a Jesús,",
+        "buscando la senda de vida y luz;"
+      ],
+      "inicio_ms": 22880,
+      "fin_ms": 33980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "mas Cristo le dijo: \"Si a Dios quieres ver,",
+        "tendrás que renacer\"."
+      ],
+      "inicio_ms": 33980,
+      "fin_ms": 45680
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "\"Tendrás que renacer,",
+        "tendrás que renacer;"
+      ],
+      "inicio_ms": 45680,
+      "fin_ms": 56980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "de cierto, de cierto te digo a ti:",
+        "Tendrás que renacer\"."
+      ],
+      "inicio_ms": 56980,
+      "fin_ms": 69780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Y tú, si en el cielo quisieres entrar",
+        "y con los benditos allí descansar;"
+      ],
+      "inicio_ms": 69780,
+      "fin_ms": 81380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "si vida eterna quisieres tener,",
+        "tendrás que renacer."
+      ],
+      "inicio_ms": 81380,
+      "fin_ms": 93180
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "\"Tendrás que renacer,",
+        "tendrás que renacer;"
+      ],
+      "inicio_ms": 93180,
+      "fin_ms": 104480
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "de cierto, de cierto te digo a ti:",
+        "Tendrás que renacer\"."
+      ],
+      "inicio_ms": 104480,
+      "fin_ms": 116980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Amigo, no debes jamás desechar",
+        "palabras que Cristo dignose hablar;"
+      ],
+      "inicio_ms": 116980,
+      "fin_ms": 127980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "si tú no deseas el cielo perder,",
+        "tendrás que renacer."
+      ],
+      "inicio_ms": 127980,
+      "fin_ms": 139980
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "\"Tendrás que renacer,",
+        "tendrás que renacer;"
+      ],
+      "inicio_ms": 139980,
+      "fin_ms": 151080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "de cierto, de cierto te digo a ti:",
+        "Tendrás que renacer\"."
+      ],
+      "inicio_ms": 151080,
+      "fin_ms": 163680
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Hay quienes Jesús ha de resucitar,",
+        "los cuales querrás aquel día encontrar;"
+      ],
+      "inicio_ms": 163680,
+      "fin_ms": 174980
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "pues este mensaje hoy debes creer:",
+        "Tendrás que renacer."
+      ],
+      "inicio_ms": 174980,
+      "fin_ms": 190180
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "\"Tendrás que renacer,",
+        "tendrás que renacer;"
+      ],
+      "inicio_ms": 190180,
+      "fin_ms": 200880
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "de cierto, de cierto te digo a ti:",
+        "Tendrás que renacer\"."
+      ],
+      "inicio_ms": 200880,
+      "fin_ms": 215400
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 218540
+}

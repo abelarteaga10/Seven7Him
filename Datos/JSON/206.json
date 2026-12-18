@@ -1,0 +1,116 @@
+{
+  "numero": 206,
+  "titulo": "Padre, tu Palabra es mi delicia",
+  "audio": "himnos audio/206PadreTuPalabraEsMiDelicia.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Padre, tu Palabra es",
+        "mi delicia y mi solaz,",
+        "guía siempre aquí mis pies"
+      ],
+      "inicio_ms": 12780,
+      "fin_ms": 28580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y a mi pecho trae la paz.",
+        "Es tu santa Ley, Señor,",
+        "faro eterno, celestial,"
+      ],
+      "inicio_ms": 28580,
+      "fin_ms": 45380
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que en perenne resplandor",
+        "norte y guía es al mortal."
+      ],
+      "inicio_ms": 45380,
+      "fin_ms": 56880
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando obedecí tu voz",
+        "en tu gracia fuerza hallé,",
+        "y con firme pie, y veloz,"
+      ],
+      "inicio_ms": 56880,
+      "fin_ms": 72480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "por tus sendas caminé.",
+        "Tu verdad es mi sostén",
+        "contra duda y tentación,"
+      ],
+      "inicio_ms": 72480,
+      "fin_ms": 88980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y destila calma y bien",
+        "cuando asalta la aflicción."
+      ],
+      "inicio_ms": 88980,
+      "fin_ms": 101680
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Son tus dichos para mí",
+        "prendas fieles de salud.",
+        "Dame, pues, que te oiga a ti"
+      ],
+      "inicio_ms": 101680,
+      "fin_ms": 116280
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "con filial solicitud.",
+        "Es mi ciencia, mi saber,",
+        "tu divina voluntad;"
+      ],
+      "inicio_ms": 116280,
+      "fin_ms": 132780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y por siempre lo ha de ser",
+        "en la grande eternidad."
+      ],
+      "inicio_ms": 132780,
+      "fin_ms": 146700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 148689
+}

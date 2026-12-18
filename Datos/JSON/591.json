@@ -1,0 +1,147 @@
+{
+  "numero": 591,
+  "titulo": "Todo es bello en el hogar",
+  "audio": "himnos audio/591TodoEsBelloEnElHogar.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Todo es bello en el hogar cuando hay amor;",
+        "nada allí podrá dañar cuando hay amor."
+      ],
+      "inicio_ms": 10280,
+      "fin_ms": 28480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Paz y gozo se hallarán, fuerzas se restaurarán",
+        "y el Señor será el Guardián cuando hay amor."
+      ],
+      "inicio_ms": 28480,
+      "fin_ms": 47380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con amor, con amor,",
+        "todo es bello en derredor",
+        "cuando hay amor."
+      ],
+      "inicio_ms": 47380,
+      "fin_ms": 65580
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hasta en chozas hay placer cuando hay amor;",
+        "odio y mal no puede haber cuando hay amor."
+      ],
+      "inicio_ms": 65580,
+      "fin_ms": 83780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cada rosa en el jardín, los claveles y el jazmín",
+        "a mis males ponen fin cuando hay amor."
+      ],
+      "inicio_ms": 83780,
+      "fin_ms": 102080
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con amor, con amor,",
+        "todo es bello en derredor",
+        "cuando hay amor."
+      ],
+      "inicio_ms": 102080,
+      "fin_ms": 120680
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tiene el labio su canción cuando hay amor;",
+        "llega el cielo al corazón cuando hay amor."
+      ],
+      "inicio_ms": 120680,
+      "fin_ms": 138980
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "El riacho al murmurar y las aves al cantar",
+        "nos inspiran sin cesar cuando hay amor."
+      ],
+      "inicio_ms": 138980,
+      "fin_ms": 157680
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con amor, con amor,",
+        "todo es bello en derredor",
+        "cuando hay amor."
+      ],
+      "inicio_ms": 157680,
+      "fin_ms": 175880
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Mi Jesús, te ruego hoy más de ese amor.",
+        "Ya que tuyo siempre soy, dame ese amor."
+      ],
+      "inicio_ms": 175880,
+      "fin_ms": 194080
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Los que tienes en tu grey siempre andan en tu Ley",
+        "y te honran como Rey por tu gran amor."
+      ],
+      "inicio_ms": 194080,
+      "fin_ms": 215380
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con amor, con amor,",
+        "todo es bello en derredor",
+        "cuando hay amor."
+      ],
+      "inicio_ms": 215380,
+      "fin_ms": 234300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 236408
+}

@@ -1,0 +1,114 @@
+{
+  "numero": 448,
+  "titulo": "Salvador, mi bien eterno",
+  "audio": "himnos audio/448SalvadorMiBienEterno.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Salvador, mi bien eterno,",
+        "más que vida para mí,",
+        "en mi fatigosa senda"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "tenme siempre junto a ti;",
+        "junto a ti, junto a ti,",
+        "junto a ti, junto a ti;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en mi fatigosa senda",
+        "tenme siempre junto a ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No me afano por placeres,",
+        "ni renombre busco aquí;",
+        "vengan pruebas o desdenes,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "tenme siempre junto a ti;",
+        "junto a ti, junto a ti,",
+        "junto a ti, junto a ti;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "vengan pruebas o desdenes,",
+        "tenme siempre junto a ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En el valle de la muerte",
+        "no te alejes, sino allí,",
+        "tu presencia me aliente"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "tenme siempre junto a ti;",
+        "junto a ti, junto a ti,",
+        "junto a ti, junto a ti;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "tu presencia me aliente,",
+        "tenme siempre junto a ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

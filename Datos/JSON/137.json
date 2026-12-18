@@ -1,0 +1,143 @@
+{
+  "numero": 137,
+  "titulo": "De Jesús el nombre invoca",
+  "audio": "himnos audio/137DeJessElNombreInvoca.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "De Jesús el nombre invoca,",
+        "heredero del dolor,"
+      ],
+      "inicio_ms": 24480,
+      "fin_ms": 35880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "dulce hará tu amarga copa",
+        "con el néctar de su amor."
+      ],
+      "inicio_ms": 35880,
+      "fin_ms": 47780
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Suave luz, manantial",
+        "de esperanza, fe y amor;"
+      ],
+      "inicio_ms": 47780,
+      "fin_ms": 59080
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "sumo bien celestial",
+        "es Jesús, el Salvador."
+      ],
+      "inicio_ms": 59080,
+      "fin_ms": 71380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "De Jesús el nombre estima,",
+        "que te sirva de broquel;"
+      ],
+      "inicio_ms": 71380,
+      "fin_ms": 82780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "alma débil, combatida,",
+        "hallarás asilo en él."
+      ],
+      "inicio_ms": 82780,
+      "fin_ms": 94680
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Suave luz, manantial",
+        "de esperanza, fe y amor;"
+      ],
+      "inicio_ms": 94680,
+      "fin_ms": 104880
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "sumo bien celestial",
+        "es Jesús, el Salvador."
+      ],
+      "inicio_ms": 104880,
+      "fin_ms": 118280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "De Jesús el nombre ensalza,",
+        "cuyo sin igual poder"
+      ],
+      "inicio_ms": 118280,
+      "fin_ms": 129880
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "del sepulcro nos levanta,",
+        "renovando nuestro ser."
+      ],
+      "inicio_ms": 129880,
+      "fin_ms": 140480
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Suave luz, manantial",
+        "de esperanza, fe y amor;"
+      ],
+      "inicio_ms": 140480,
+      "fin_ms": 151980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "sumo bien celestial",
+        "es Jesús, el Salvador."
+      ],
+      "inicio_ms": 151980,
+      "fin_ms": 167400
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 169535
+}

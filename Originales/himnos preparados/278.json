@@ -1,0 +1,141 @@
+{
+  "numero": 278,
+  "titulo": "¿Puede el mundo ver a Jesús en mí?",
+  "audio": "himnos audio/278puedeVerElMundoAJessEnM.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Vivo hoy tan cerca de mi Jesús,",
+        "a pesar del mundo y su maldad,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "hasta el punto que en mí se pueda ver",
+        "un reflejo de su luz?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Puede el mundo ver a Jesús en mí?",
+        "¿Puede el mundo ver a Jesús en mí?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Me comporto como él? Sus pisadas ¿sigo aquí?",
+        "¿Puede el mundo ver a Jesús en mí?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Amo yo a mi prójimo cual Jesús,",
+        "no importa cuál sea su color?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Y mi mano extiendo para ayudar",
+        "al que lucha por ser fiel?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Puede el mundo ver a Jesús en mí?",
+        "¿Puede el mundo ver a Jesús en mí?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Me comporto como él? Sus pisadas ¿sigo aquí?",
+        "¿Puede el mundo ver a Jesús en mí?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Como un libro abierto mi vida es",
+        "y en él las gentes mis actos ven:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Si son buenos, los guiarán a él;",
+        "y si no, las perderán."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Puede el mundo ver a Jesús en mí?",
+        "¿Puede el mundo ver a Jesús en mí?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Me comporto como él? Sus pisadas ¿sigo aquí?",
+        "¿Puede el mundo ver a Jesús en mí?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

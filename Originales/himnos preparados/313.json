@@ -1,0 +1,97 @@
+{
+  "numero": 313,
+  "titulo": "La hora del Juicio",
+  "audio": "himnos audio/313LaHoraDelJuicio.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Solemne anuncio Dios nos da: del Juicio el tiempo ya llegó.",
+        "Nuestro destino sellará y cada caso el Juez verá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Su obra hará, concluirá el Juicio Investigador.",
+        "El Juez vendrá con gran poder y el pago a todos les dará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Aquel que vino a morir y darse por el pecador.",
+        "Al cielo luego ascendió y pronto al mundo volverá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Es nuestro fiel Intercesor en el Santuario celestial;",
+        "su sangre allí abogará, dando a sus hijos el perdón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Solemne hora llegará y los que aman al Señor,",
+        "ante su Juez habrán de estar; y el fallo entonces él dará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Oh, mi Jesús, confío en ti, a tu amor me aferro yo.",
+        "Mi nombre, tú, confiesa hoy, y mis pecados borra así."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Oh, mi Señor, que pueda hoy sentir cuán seria hora es;",
+        "Oh, lléname de tu amor, transfórmame con tu poder."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Confiando en ti, con gran valor, yo quiero en la lid vencer;",
+        "y un día estar contigo en Sion cantando a ti, mi Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

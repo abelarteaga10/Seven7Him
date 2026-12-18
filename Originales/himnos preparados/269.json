@@ -1,0 +1,141 @@
+{
+  "numero": 269,
+  "titulo": "Prefiero a mi Cristo",
+  "audio": "himnos audio/269PrefieroAMiCristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Prefiero a mi Cristo al vano oropel;",
+        "prefiero su gracia a riquezas sin fin."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A casas y tierras prefiérole a él;",
+        "será de mi alma fuerte paladín."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Antes que ser rey de cualquier nación",
+        "y en pecado gobernar,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "prefiero a mi Cristo, sublime don",
+        "cual el mundo no ha de dar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No quiero el aplauso del mundo falaz;",
+        "prefiero en las filas de Cristo servir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "La fama del mundo es liviana y fugaz;",
+        "prefiero por siempre a Jesús seguir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Antes que ser rey de cualquier nación",
+        "y en pecado gobernar,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "prefiero a mi Cristo, sublime don",
+        "cual el mundo no ha de dar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Más bello que el lirio en su níveo blancor,",
+        "mi Cristo es más dulce aún que la miel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Su paz a mi alma dará el Señor;",
+        "yo quiero que Cristo me conserve fiel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Antes que ser rey de cualquier nación",
+        "y en pecado gobernar,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "prefiero a mi Cristo, sublime don",
+        "cual el mundo no ha de dar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

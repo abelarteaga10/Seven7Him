@@ -1,0 +1,99 @@
+{
+  "numero": 47,
+  "titulo": "Por la mañana",
+  "audio": "himnos audio/047PorLaMaana.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Por la mañana, ¡oh Señor!,",
+        "elevo a ti mi voz;"
+      ],
+      "inicio_ms": 11480,
+      "fin_ms": 23080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "a tu buen nombre doy loor",
+        "con gratitud, mi Dios."
+      ],
+      "inicio_ms": 23080,
+      "fin_ms": 34380
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El sol brillante ya salió,",
+        "camino en su luz;"
+      ],
+      "inicio_ms": 34380,
+      "fin_ms": 46080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "del Salvador es símbolo,",
+        "del magno Rey, Jesús."
+      ],
+      "inicio_ms": 46080,
+      "fin_ms": 57280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Los cielos cuentan al que cree",
+        "la gloria del Señor;"
+      ],
+      "inicio_ms": 57280,
+      "fin_ms": 68980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "la llama avivan de la fe",
+        "y alientan el amor."
+      ],
+      "inicio_ms": 68980,
+      "fin_ms": 80280
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "En la mañana eterna, pues,",
+        "contigo cuando esté,"
+      ],
+      "inicio_ms": 80280,
+      "fin_ms": 91980
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "yo del Cordero y de Moisés",
+        "el himno entonaré."
+      ],
+      "inicio_ms": 91980,
+      "fin_ms": 106100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 108147
+}

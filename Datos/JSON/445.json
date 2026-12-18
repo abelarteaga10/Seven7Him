@@ -1,0 +1,187 @@
+{
+  "numero": 445,
+  "titulo": "Más de Jesús",
+  "audio": "himnos audio/445MsDeJess.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Más de Jesús deseo saber,",
+        "más de su gracia conocer,"
+      ],
+      "inicio_ms": 12880,
+      "fin_ms": 22580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "más de su salvación gozar,",
+        "más de su dulce amor gustar."
+      ],
+      "inicio_ms": 22580,
+      "fin_ms": 33480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Más quiero amarle,",
+        "más quiero honrarle,"
+      ],
+      "inicio_ms": 33480,
+      "fin_ms": 42980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "más de su salvación gozar,",
+        "más de su dulce amor gustar."
+      ],
+      "inicio_ms": 42980,
+      "fin_ms": 53880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Más de Jesús deseo oír,",
+        "más de su santa Ley cumplir,"
+      ],
+      "inicio_ms": 53880,
+      "fin_ms": 63280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "más de su voluntad saber,",
+        "más de su Espíritu tener."
+      ],
+      "inicio_ms": 63280,
+      "fin_ms": 78880
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Más quiero amarle,",
+        "más quiero honrarle,"
+      ],
+      "inicio_ms": 78880,
+      "fin_ms": 83780
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "más de su salvación gozar,",
+        "más de su dulce amor gustar."
+      ],
+      "inicio_ms": 83780,
+      "fin_ms": 94880
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Más de Jesús, más oración,",
+        "más cerca estar en comunión,"
+      ],
+      "inicio_ms": 94880,
+      "fin_ms": 104580
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "más su Palabra meditar,",
+        "más sus promesas alcanzar."
+      ],
+      "inicio_ms": 104580,
+      "fin_ms": 116680
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Más quiero amarle,",
+        "más quiero honrarle,"
+      ],
+      "inicio_ms": 116680,
+      "fin_ms": 124880
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "más de su salvación gozar,",
+        "más de su dulce amor gustar."
+      ],
+      "inicio_ms": 124880,
+      "fin_ms": 135980
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Más de Jesús allá veré,",
+        "más semejante a él seré,"
+      ],
+      "inicio_ms": 135980,
+      "fin_ms": 145680
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "más de su gloria he de gozar,",
+        "más su gran nombre he de alabar."
+      ],
+      "inicio_ms": 145680,
+      "fin_ms": 156380
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Más quiero amarle,",
+        "más quiero honrarle,"
+      ],
+      "inicio_ms": 156380,
+      "fin_ms": 166080
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "más de su salvación gozar,",
+        "más de su dulce amor gustar."
+      ],
+      "inicio_ms": 166080,
+      "fin_ms": 178700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 181917
+}

@@ -1,0 +1,145 @@
+{
+  "numero": 126,
+  "titulo": "Abrigadas y salvas en el redil",
+  "audio": "himnos audio/126AbrigadasYSalvasEnElRedil.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Abrigadas y salvas en el redil",
+        "las noventa y nueve están;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "pero allá en el bosque perdida va",
+        "una pobre rendida de afán,",
+        "por el monte escabroso y aterrador,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "muy lejos vagando del Pastor,",
+        "muy lejos vagando del Pastor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "\"¿Del rebaño no bastan, tierno Pastor,",
+        "las noventa y nueve aquí?\""
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mas responde el Pastor \"Una oveja hoy",
+        "descarriada va lejos de mí.",
+        "Y en la sierra escarpada ya voy a entrar,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "mi pobre oveja a rescatar,",
+        "mi pobre oveja a rescatar\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "No sabrá el mortal del río veloz",
+        "que el Pastor tuvo que cruzar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "ni cuán negra la noche fue en que él salió",
+        "su oveja perdida a buscar.",
+        "Sus gemidos y quejas podía oír;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "enferma estaba y por morir,",
+        "enferma estaba y por morir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Una grande algazara luego se oyó,",
+        "por doquier retumbando fue,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "a la célica puerta la voz llegó:",
+        "\"Alegraos, que mi oveja encontré\".",
+        "Y cantaban los ángeles en redor:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "“Lo suyo rescata el buen Pastor,",
+        "lo suyo rescata el buen Pastor”"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

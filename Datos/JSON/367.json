@@ -1,0 +1,33 @@
+{
+  "numero": 367,
+  "titulo": "Gracias, Dios",
+  "audio": "himnos audio/367GraciasDios.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Gracias, Dios, por la salvación;",
+        "gracias, Dios, por tu gran perdón."
+      ],
+      "inicio_ms": 7880,
+      "fin_ms": 22780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Gracias, Dios, por darme a mí",
+        "la vida eterna, oh ¡gloria a ti!"
+      ],
+      "inicio_ms": 22780,
+      "fin_ms": 37400
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 39497
+}

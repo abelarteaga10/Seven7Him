@@ -1,0 +1,101 @@
+{
+  "numero": 442,
+  "titulo": "¡Oh! ¡Maestro y Salvador!",
+  "audio": "himnos audio/442ohmaestroYSalvador.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh! ¡Maestro y Salvador!,",
+        "no me dejes desmayar;",
+        "en tu gracia y en tu amor"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "solo fío sin cesar,",
+        "solo fío sin cesar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Pobre y débil sé que soy,",
+        "lo confieso, mi Señor.",
+        "A tus pies rendido estoy,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "dame fuerzas y valor,",
+        "dame fuerzas y valor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dime tú lo que he de ser,",
+        "las palabras que he de hablar,",
+        "lo que siempre debo hacer,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "mientras voy hacia el hogar,",
+        "mientras voy hacia el hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Solo así feliz seré",
+        "en mi vida espiritual;",
+        "solo así morar podré"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "en la patria celestial,",
+        "en la patria celestial."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

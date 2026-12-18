@@ -1,0 +1,141 @@
+{
+  "numero": 480,
+  "titulo": "Digno eres, oh Señor",
+  "audio": "himnos audio/480DignoEresOhSeor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Digno eres, oh Señor; que te honre nuestro ser,",
+        "que te honre siempre nuestro ser."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Lleno eres de bondad, mi alma se alegra en ti,",
+        "mi alma canta y se alegra en ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "De este mundo líbrame;",
+        "lléname de fe y amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Haz que pueda serte fiel.",
+        "tómame, Señor mi Dios."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Poderoso Creador, vida plena y luz me das,",
+        "vida plena y clara luz me das."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y tu sangre me salvó, me redimes con amor,",
+        "me redimes con tu inmenso amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "De este mundo líbrame;",
+        "lléname de fe y amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Haz que pueda serte fiel.",
+        "tómame, Señor mi Dios."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Me contemplas con piedad, hoy me dices: \"Ven a mí\",",
+        "hoy me dices: \"Hijo ven a mí\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La maldad del pecador por tu amor olvidarás,",
+        "por tu amor y bondad olvidarás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "De este mundo líbrame;",
+        "lléname de fe y amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Haz que pueda serte fiel.",
+        "tómame, Señor mi Dios."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

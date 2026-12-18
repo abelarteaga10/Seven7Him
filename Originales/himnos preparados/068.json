@@ -1,0 +1,141 @@
+{
+  "numero": 68,
+  "titulo": "Todo lo que ha creado Dios",
+  "audio": "himnos audio/068TodoLoQueHaCreadoDios.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Todo lo que ha creado Dios",
+        "alce su voz para cantar: Aleluya, aleluya."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dorado y brillante sol,",
+        "y luna de plateada luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Alabadle, alabadle;",
+        "aleluya, aleluya, aleluya."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ligera brisa o vendaval,",
+        "nube que cruza el cielo azul: Alabadle, aleluya."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Rosado y bello amanecer,",
+        "tranquilo y calmo anochecer."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Alabadle, alabadle;",
+        "aleluya, aleluya, aleluya."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Rugiente y tempestuoso mar,",
+        "arroyo alegre al correr: Alabadle, aleluya."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Oh, fuego ardiente, abrazador,",
+        "que da calor a nuestro hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Alabadle, alabadle;",
+        "aleluya, aleluya, aleluya."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Todas las cosas, adorad",
+        "con humildad al Creador, alabadle, aleluya."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Todo lo que ha creado Dios",
+        "alabe al soberano Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Alabadle, alabadle;",
+        "aleluya, aleluya, aleluya."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "numero": 307,
+  "titulo": "Roca de la eternidad",
+  "audio": "himnos audio/307RocaDeLaEternidad.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Roca de la eternidad,",
+        "fuiste abierta para mí;",
+        "sé mi escondedero fiel;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "solo encuentro paz en ti,",
+        "rico, limpio manantial",
+        "en el cual lavado fui."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Aunque fuese siempre fiel,",
+        "aunque llore sin cesar,",
+        "del pecado no podré"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "justificación lograr;",
+        "solo en ti teniendo fe,",
+        "salvación podré gozar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mientras tenga que vivir",
+        "en el mundo de maldad;",
+        "cuando vaya a responder"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "en tu augusto tribunal,",
+        "sé mi escondedero fiel,",
+        "Roca de la eternidad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

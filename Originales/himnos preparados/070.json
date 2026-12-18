@@ -1,0 +1,33 @@
+{
+  "numero": 70,
+  "titulo": "¡Nuestro Dios reina!",
+  "audio": "himnos audio/070nuestroDiosReina.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuán bellos son los pies del que anuncia",
+        "las nuevas de salvación;",
+        "que trae paz y un mensaje animador:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Nuestro Dios reina hoy!",
+        "¡Nuestro Dios reina hoy!",
+        "¡Nuestro Dios reina hoy!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

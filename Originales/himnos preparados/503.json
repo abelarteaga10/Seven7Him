@@ -1,0 +1,97 @@
+{
+  "numero": 503,
+  "titulo": "Oh Dios, que deseas la vida",
+  "audio": "himnos audio/503OhDiosQueDeseasLaVida.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oh Dios, que deseas la vida y el bien",
+        "de todos tus hijos mortales;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Señor, fortalece a los que están",
+        "luchando con la muerte cruel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Haz fuertes sus manos y su corazón",
+        "en contra de la enfermedad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que puedan bregar por el bienestar",
+        "de toda la humanidad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Al sanar al enfermo y calmar el dolor,",
+        "impartan, Señor, tu amor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "prediquen tu gracia y tu poder,",
+        "que brinda salud eternal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Concédeles sabiduría y valor,",
+        "revélales tu voluntad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Que al consagrar sus vidas a ti,",
+        "compartan tu gozo al servir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

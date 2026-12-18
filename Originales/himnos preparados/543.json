@@ -1,0 +1,108 @@
+{
+  "numero": 543,
+  "titulo": "No te olvides nunca del día del Señor",
+  "audio": "himnos audio/543NoTeOlvidesNuncaDelDaDelSeor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "No te olvides nunca del día del Señor,",
+        "de toda la semana, sin duda, es el mejor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Nos da reposo santo, nos colma de solaz,",
+        "alumbra nuestra vida llenándola de paz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Santo sábado de paz, oh, bienvenido seas.",
+        "Tú eres sello de amor, de Dios gran bendición."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Guarda el día santo, adora al Señor",
+        "que dice a sus hijos: \"La senda al cielo soy\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si humildes hoy seguimos a nuestro Salvador,",
+        "la fuente de agua eterna daranos con amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Santo sábado de paz, oh, bienvenido seas.",
+        "Tú eres sello de amor, de Dios gran bendición."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Santas son tus horas y llenas de solaz;",
+        "en ellas alabamos con gozo a Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Oh Salvador amante, cuán bueno eres tú!",
+        "Con tu presencia llenas mi vida de tu luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Santo sábado de paz, oh, bienvenido seas.",
+        "Tú eres sello de amor, de Dios gran bendición."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

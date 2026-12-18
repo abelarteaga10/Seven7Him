@@ -1,0 +1,99 @@
+{
+  "numero": 237,
+  "titulo": "Jesús hoy espera entrar en tu ser",
+  "audio": "himnos audio/237JessHoyEsperaEntrarEnTuSer.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús hoy espera entrar en tu ser,",
+        "ábrele tu corazón."
+      ],
+      "inicio_ms": 16080,
+      "fin_ms": 31880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "No dejes que el mundo te aparte de él,",
+        "¿cuál será tu decisión?"
+      ],
+      "inicio_ms": 31880,
+      "fin_ms": 48680
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cada momento esperando está,",
+        "y ahora te llama otra vez."
+      ],
+      "inicio_ms": 48680,
+      "fin_ms": 64080
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Si le abres la puerta de tu corazón,",
+        "él será tu Salvador."
+      ],
+      "inicio_ms": 64080,
+      "fin_ms": 80680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si das este paso hacia Cristo el Señor,",
+        "tierno te recibirá."
+      ],
+      "inicio_ms": 80680,
+      "fin_ms": 96980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Acéptalo y deja la oscuridad;",
+        "él morará en tu ser."
+      ],
+      "inicio_ms": 96980,
+      "fin_ms": 113080
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cada momento esperando está,",
+        "y ahora te llama otra vez."
+      ],
+      "inicio_ms": 113080,
+      "fin_ms": 128580
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Si le abres la puerta de tu corazón,",
+        "él será tu Salvador."
+      ],
+      "inicio_ms": 128580,
+      "fin_ms": 147600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 150413
+}

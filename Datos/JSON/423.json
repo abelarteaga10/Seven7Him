@@ -1,0 +1,143 @@
+{
+  "numero": 423,
+  "titulo": "Pertenezco a mi Rey",
+  "audio": "himnos audio/423PertenezcoAMiRey.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Pertenezco a mi Rey, hijo soy de su amor,",
+        "y a sus regias moradas iré."
+      ],
+      "inicio_ms": 16980,
+      "fin_ms": 33380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sus delicias sin fin revelome el Señor,",
+        "y un lugar con sus hijos tendré."
+      ],
+      "inicio_ms": 33380,
+      "fin_ms": 49680
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Pertenezco a mi Rey, hijo soy de su amor,",
+        "a los suyos jamás olvidó."
+      ],
+      "inicio_ms": 49680,
+      "fin_ms": 66080
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En su regia mansión he de ver al Señor,",
+        "y a su lado, feliz, viviré."
+      ],
+      "inicio_ms": 66080,
+      "fin_ms": 82880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Pertenezco a mi Rey, y que me ama lo sé;",
+        "y a sus dones de amor celestial"
+      ],
+      "inicio_ms": 82880,
+      "fin_ms": 99380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "por doquiera que voy sin cesar hallaré",
+        "como prueba de amor sin igual."
+      ],
+      "inicio_ms": 99380,
+      "fin_ms": 116480
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Pertenezco a mi Rey, hijo soy de su amor,",
+        "a los suyos jamás olvidó."
+      ],
+      "inicio_ms": 116480,
+      "fin_ms": 132480
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En su regia mansión he de ver al Señor,",
+        "y a su lado, feliz, viviré."
+      ],
+      "inicio_ms": 132480,
+      "fin_ms": 149180
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Pertenezco a mi Rey, y no dudo jamás",
+        "que reunidos los suyos serán"
+      ],
+      "inicio_ms": 149180,
+      "fin_ms": 165780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "en la Sion celestial, que es morada de paz,",
+        "do pesares jamás se hallarán."
+      ],
+      "inicio_ms": 165780,
+      "fin_ms": 182380
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Pertenezco a mi Rey, hijo soy de su amor,",
+        "a los suyos jamás olvidó."
+      ],
+      "inicio_ms": 182380,
+      "fin_ms": 198780
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En su regia mansión he de ver al Señor,",
+        "y a su lado, feliz, viviré."
+      ],
+      "inicio_ms": 198780,
+      "fin_ms": 217400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 220264
+}

@@ -1,0 +1,99 @@
+{
+  "numero": 63,
+  "titulo": "Al Rey adorad",
+  "audio": "himnos audio/063AlReyAdorad.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Al Rey adorad, grandioso Señor,",
+        "y con gratitud cantad de su amor."
+      ],
+      "inicio_ms": 7980,
+      "fin_ms": 22380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Anciano de días, y gran Defensor,",
+        "de gloria vestido, te damos loor."
+      ],
+      "inicio_ms": 22380,
+      "fin_ms": 36780
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Load su amor, su gracia cantad;",
+        "vestido de luz y de majestad."
+      ],
+      "inicio_ms": 36780,
+      "fin_ms": 51180
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Su carro de fuego en las nubes mirad,",
+        "refulgen sus huellas en la tempestad."
+      ],
+      "inicio_ms": 51180,
+      "fin_ms": 66280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tu inmensa bondad, ¿quién puede contar?",
+        "El cielo azul la muestra sin par."
+      ],
+      "inicio_ms": 66280,
+      "fin_ms": 82380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En valles y en montes alumbra tu luz,",
+        "y con gran dulzura me cuidas, Jesús."
+      ],
+      "inicio_ms": 82380,
+      "fin_ms": 97480
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Muy frágiles son los hombres aquí,",
+        "mas por tu bondad confiamos en ti."
+      ],
+      "inicio_ms": 97480,
+      "fin_ms": 113180
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Tu misericordia aceptamos, Señor,",
+        "Creador nuestro, Amigo fiel y Redentor."
+      ],
+      "inicio_ms": 113180,
+      "fin_ms": 131200
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 133904
+}

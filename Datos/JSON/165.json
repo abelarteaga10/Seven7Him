@@ -1,0 +1,161 @@
+{
+  "numero": 165,
+  "titulo": "¡Vendrá el Señor!",
+  "audio": "himnos audio/165vendrElSeor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Vendrá el Señor!",
+        "Nadie sabe la hora;",
+        "del día anhelado",
+        "se ve la aurora."
+      ],
+      "inicio_ms": 24880,
+      "fin_ms": 41280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh, siervos de Dios!,",
+        "anunciad sin demora",
+        "que muy pronto vendrá."
+      ],
+      "inicio_ms": 41280,
+      "fin_ms": 56580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Él vendrá!",
+        "¡Esperad y velad,",
+        "pues él vendrá!",
+        "¡Aleluya! ¡Aleluya!;"
+      ],
+      "inicio_ms": 56580,
+      "fin_ms": 71980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En las nubes vendrá",
+        "con sus huestes gloriosas;",
+        "sí, muy pronto vendrá."
+      ],
+      "inicio_ms": 71980,
+      "fin_ms": 87380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En cielo y tierra",
+        "se anuncia el portento",
+        "de Cristo en su",
+        "glorioso advenimiento."
+      ],
+      "inicio_ms": 87380,
+      "fin_ms": 104380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Oh, pueblo de Dios!,",
+        "es solemne el momento,",
+        "pues muy pronto vendrá."
+      ],
+      "inicio_ms": 104380,
+      "fin_ms": 119380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Él vendrá!",
+        "¡Esperad y velad,",
+        "pues él vendrá!",
+        "¡Aleluya! ¡Aleluya!;"
+      ],
+      "inicio_ms": 119380,
+      "fin_ms": 134980
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En las nubes vendrá",
+        "con sus huestes gloriosas;",
+        "sí, muy pronto vendrá."
+      ],
+      "inicio_ms": 134980,
+      "fin_ms": 150380
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Velad y orad",
+        "con la vista alzada;",
+        "salid y luchad",
+        "con la santa espada;"
+      ],
+      "inicio_ms": 150380,
+      "fin_ms": 166480
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "id a trabajar",
+        "con la fe reanimada,",
+        "pues muy pronto vendrá."
+      ],
+      "inicio_ms": 166480,
+      "fin_ms": 181780
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Él vendrá!",
+        "¡Esperad y velad,",
+        "pues él vendrá!",
+        "¡Aleluya! ¡Aleluya!;"
+      ],
+      "inicio_ms": 181780,
+      "fin_ms": 197080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En las nubes vendrá",
+        "con sus huestes gloriosas;",
+        "sí, muy pronto vendrá."
+      ],
+      "inicio_ms": 197080,
+      "fin_ms": 214600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 217600
+}

@@ -1,0 +1,141 @@
+{
+  "numero": 229,
+  "titulo": "¿Has pensado lo que puede costar?",
+  "audio": "himnos audio/229hasPensadoLoQuePuedeCostar.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuando llegue el momento de tu decisión",
+        "no lo dejes por alto pasar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "si lo haces, estás en peligro mortal.",
+        "¿Has pensado lo que puede costar?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "El pecado te hace tu alma perder.",
+        "Aunque el mundo se postre a tus pies,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "puede ser que la puerta cerrándose esté.",
+        "¿Has pensado lo que puede costar?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "La inmortal dicha tú puedes sacrificar",
+        "por andar en la senda del mal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si al Espíritu ahogas, te puedes perder.",
+        "¿Has pensado lo que te ha de costar?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "El pecado te hace tu alma perder.",
+        "Aunque el mundo se postre a tus pies,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "puede ser que la puerta cerrándose esté.",
+        "¿Has pensado lo que puede costar?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Él te llama aún en su grande amor,",
+        "todavía te invita a entrar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¿No te dejas salvar? ¿No le dices: \"Ya voy,",
+        "he contado lo que puede costar\"?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "El pecado te hace tu alma perder.",
+        "Aunque el mundo se postre a tus pies,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "puede ser que la puerta cerrándose esté.",
+        "¿Has pensado lo que puede costar?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "numero": 544,
+  "titulo": "Hoy el sábado glorioso",
+  "audio": "himnos audio/544HoyElSbadoGlorioso.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hoy el sábado glorioso",
+        "nos invita a descansar."
+      ],
+      "inicio_ms": 11480,
+      "fin_ms": 21780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Qué tranquilo es el reposo,",
+        "tras el arduo trabajar!"
+      ],
+      "inicio_ms": 21780,
+      "fin_ms": 32980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Dios, que el día nos señala",
+        "con mil pruebas de su amor,"
+      ],
+      "inicio_ms": 32980,
+      "fin_ms": 43280
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "\"santo sábado\" lo llama:",
+        "es el día del Señor."
+      ],
+      "inicio_ms": 43280,
+      "fin_ms": 54680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Para el hombre fue apartado",
+        "en la misma creación;"
+      ],
+      "inicio_ms": 54680,
+      "fin_ms": 65180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "fue por Cristo sancionado",
+        "con su ejemplo y bendición."
+      ],
+      "inicio_ms": 65180,
+      "fin_ms": 78100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 79882
+}

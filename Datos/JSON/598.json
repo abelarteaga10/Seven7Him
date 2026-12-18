@@ -1,0 +1,110 @@
+{
+  "numero": 598,
+  "titulo": "Cristo, yo te seguiré",
+  "audio": "himnos audio/598CristoToTeSeguir.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo, yo te seguiré;",
+        "óigote llamándome;"
+      ],
+      "inicio_ms": 15280,
+      "fin_ms": 22280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "vengo a ti con fe y amor,",
+        "y a tu mansión, Señor."
+      ],
+      "inicio_ms": 22280,
+      "fin_ms": 29180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo te seguiré, yo te seguiré,",
+        "yo te seguiré, bendito Salvador."
+      ],
+      "inicio_ms": 29180,
+      "fin_ms": 43980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mis ojuelos no verán;",
+        "mis piecitos errarán;"
+      ],
+      "inicio_ms": 43980,
+      "fin_ms": 50980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "débil me hallo en el vaivén;",
+        "mas tú eres mi sostén."
+      ],
+      "inicio_ms": 50980,
+      "fin_ms": 61280
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo te seguiré, yo te seguiré,",
+        "yo te seguiré, bendito Salvador."
+      ],
+      "inicio_ms": 61280,
+      "fin_ms": 72780
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cuando solo y triste estoy",
+        "siempre a ti, Jesús, yo voy;"
+      ],
+      "inicio_ms": 72780,
+      "fin_ms": 79580
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y ¡qué gozo es para mí,",
+        "seguirte siempre a ti!"
+      ],
+      "inicio_ms": 79580,
+      "fin_ms": 86580
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo te seguiré, yo te seguiré,",
+        "yo te seguiré, bendito Salvador."
+      ],
+      "inicio_ms": 86580,
+      "fin_ms": 102500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 104647
+}

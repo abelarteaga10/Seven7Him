@@ -1,0 +1,99 @@
+{
+  "numero": 532,
+  "titulo": "Sagrado es el amor",
+  "audio": "himnos audio/532SagradoEsElAmor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sagrado es el amor",
+        "que nos ha unido aquí,"
+      ],
+      "inicio_ms": 14480,
+      "fin_ms": 25280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "a los que oímos del Señor",
+        "la voz que llama a sí."
+      ],
+      "inicio_ms": 25280,
+      "fin_ms": 39680
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "A nuestro buen Jesús",
+        "rogamos con fervor:"
+      ],
+      "inicio_ms": 39680,
+      "fin_ms": 50380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que alúmbrenos la misma luz,",
+        "nos una el mismo amor."
+      ],
+      "inicio_ms": 50380,
+      "fin_ms": 65280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Nos vamos a separar,",
+        "mas nuestra firme unión"
+      ],
+      "inicio_ms": 65280,
+      "fin_ms": 75680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "jamás podrase quebrantar",
+        "por la separación."
+      ],
+      "inicio_ms": 75680,
+      "fin_ms": 89080
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Nos hemos de encontrar",
+        "en celestial reunión;"
+      ],
+      "inicio_ms": 89080,
+      "fin_ms": 101280
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "que nadie haya de faltar",
+        "en la eterna Sion."
+      ],
+      "inicio_ms": 101280,
+      "fin_ms": 120000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 122410
+}

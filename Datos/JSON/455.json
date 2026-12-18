@@ -1,0 +1,77 @@
+{
+  "numero": 455,
+  "titulo": "Mi mano ten",
+  "audio": "himnos audio/455MiManoTen.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mi mano ten, Señor; me siento débil:",
+        "sin ti no puedo riesgos afrontar;"
+      ],
+      "inicio_ms": 19180,
+      "fin_ms": 36680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "tenla Señor; mi vida el gozo llene",
+        "de verme libre así de todo azar."
+      ],
+      "inicio_ms": 36680,
+      "fin_ms": 54880
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mi mano ten; permite que me animen",
+        "mi regocijo, mi esperanza en ti;"
+      ],
+      "inicio_ms": 54880,
+      "fin_ms": 71980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "tenla Señor, y compasivo impide",
+        "que caiga en mal cual una vez caí."
+      ],
+      "inicio_ms": 71980,
+      "fin_ms": 90580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mi mano ten; mi senda es tenebrosa",
+        "si no la alumbra tu radiante faz;"
+      ],
+      "inicio_ms": 90580,
+      "fin_ms": 108080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "por fe si alcanzo a percibir tu gloria,",
+        "¡cuán grande gozo!, ¡cuán profunda paz!"
+      ],
+      "inicio_ms": 108080,
+      "fin_ms": 128500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 131239
+}

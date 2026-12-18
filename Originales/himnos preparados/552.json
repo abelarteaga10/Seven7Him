@@ -1,0 +1,141 @@
+{
+  "numero": 552,
+  "titulo": "¡Oh!, cuánto necesita",
+  "audio": "himnos audio/552ohCuntoNecesita.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh!, cuánto necesita obreros el Señor,",
+        "que vayan presurosos al campo de labor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Alegre yo le digo, con todo mi valor:",
+        "Conmigo cuenta tú, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Voy, Señor; voy, Señor,",
+        "a trabajar alegre y con fervor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Sí, voy, Señor, voy, Señor;",
+        "conmigo cuenta tú, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ahora, en la batalla, ven, cíñeme, Señor;",
+        "tu célica armadura dé aliento, fe y valor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Para vencer las huestes del fiero tentador,",
+        "conmigo cuenta tú, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Voy, Señor; voy, Señor,",
+        "a trabajar alegre y con fervor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Sí, voy, Señor, voy, Señor;",
+        "conmigo cuenta tú, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La carga que soporta la pobre humanidad,",
+        "con todos mis esfuerzos yo debo aliviar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "para salvar las almas, doquier me toque estar,",
+        "conmigo cuenta tú, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Voy, Señor; voy, Señor,",
+        "a trabajar alegre y con fervor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Sí, voy, Señor, voy, Señor;",
+        "conmigo cuenta tú, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "numero": 570,
+  "titulo": "Voluntario del Señor",
+  "audio": "himnos audio/570VoluntarioDelSeor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Voluntario del Señor,",
+        "listo a servir,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "a llevar el evangelio",
+        "do me toque ir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Voluntad, voluntad,",
+        "Cristo me pidió.",
+        "Voluntad, voluntad,",
+        "eso ofrezco yo;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "para Cristo quiero ser",
+        "fiel trabajador,",
+        "misionero voluntario",
+        "para el Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En su viña quiero obrar",
+        "y ocupado estar,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "mientras intercede",
+        "Cristo presto a salvar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Voluntad, voluntad,",
+        "Cristo me pidió.",
+        "Voluntad, voluntad,",
+        "eso ofrezco yo;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "para Cristo quiero ser",
+        "fiel trabajador,",
+        "misionero voluntario",
+        "para el Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cuando venga el Señor,",
+        "él me premiará,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y su tierna voz:",
+        "\"Bien hecho siervo fiel\", dirá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Voluntad, voluntad,",
+        "Cristo me pidió.",
+        "Voluntad, voluntad,",
+        "eso ofrezco yo;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "para Cristo quiero ser",
+        "fiel trabajador,",
+        "misionero voluntario",
+        "para el Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

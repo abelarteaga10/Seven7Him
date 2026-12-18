@@ -1,0 +1,107 @@
+{
+  "numero": 116,
+  "titulo": "Cristo está a mi lado",
+  "audio": "himnos audio/116CristoEstAMiLado.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Muchas veces me pregunto:",
+        "¿Por qué él me ama a mí?",
+        "Tantas veces yo fallé,",
+        "sin embargo me ama."
+      ],
+      "inicio_ms": 10880,
+      "fin_ms": 40680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuando estoy desanimado",
+        "y cuando todo va mal,",
+        "Cristo viene a mi lado",
+        "y me da su paz."
+      ],
+      "inicio_ms": 40680,
+      "fin_ms": 66880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo está a mi lado;",
+        "nunca me dejará."
+      ],
+      "inicio_ms": 66880,
+      "fin_ms": 83180
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nadie puede amarme",
+        "como mi Jesús."
+      ],
+      "inicio_ms": 83180,
+      "fin_ms": 101380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cada día miro alrededor",
+        "y puedo contemplar",
+        "pruebas de un amor sin par",
+        "que nunca fallará."
+      ],
+      "inicio_ms": 101380,
+      "fin_ms": 127080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Su palabra me revela",
+        "milagros de gran poder;",
+        "y de todos el más grande",
+        "es su amor por mí."
+      ],
+      "inicio_ms": 127080,
+      "fin_ms": 153580
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo está a mi lado;",
+        "nunca me dejará."
+      ],
+      "inicio_ms": 153580,
+      "fin_ms": 171280
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nadie puede amarme",
+        "como mi Jesús."
+      ],
+      "inicio_ms": 171280,
+      "fin_ms": 192500
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 194351
+}

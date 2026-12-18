@@ -1,0 +1,99 @@
+{
+  "numero": 506,
+  "titulo": "¡De pie, de pie, cristianos!",
+  "audio": "himnos audio/506dePieDePieCristianos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡De pie, de pie, cristianos!, soldados de la cruz.",
+        "Seguid el estandarte de vuestro Rey, Jesús,"
+      ],
+      "inicio_ms": 20080,
+      "fin_ms": 40380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "pues victoriosamente sus huestes mandará,",
+        "y al fiero enemigo, pujante, vencerá."
+      ],
+      "inicio_ms": 40380,
+      "fin_ms": 61180
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡De pie, de pie, cristianos!, pues suena ya el clarín",
+        "llamando al conflicto al bravo paladín."
+      ],
+      "inicio_ms": 61180,
+      "fin_ms": 81380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Soldados obedientes, henchíos de valor,",
+        "portaos en la lucha con bríos y vigor."
+      ],
+      "inicio_ms": 81380,
+      "fin_ms": 102180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡De pie, de pie, cristianos!, en Dios la fuerza está;",
+        "el débil brazo humano bien pronto os faltará."
+      ],
+      "inicio_ms": 102180,
+      "fin_ms": 123180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tomando la armadura de Dios, con oración,",
+        "donde el deber os llame, id presto con tesón."
+      ],
+      "inicio_ms": 123180,
+      "fin_ms": 143180
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¡De pie, de pie, cristianos!, al fin el galardón;",
+        "si hoy la lucha es recia, mañana habrá canción."
+      ],
+      "inicio_ms": 143180,
+      "fin_ms": 163680
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Quien salga victorioso corona obtendrá,",
+        "y con el Rey de gloria por siempre vivirá."
+      ],
+      "inicio_ms": 163680,
+      "fin_ms": 186300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 188604
+}

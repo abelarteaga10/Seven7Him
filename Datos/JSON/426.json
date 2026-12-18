@@ -1,0 +1,110 @@
+{
+  "numero": 426,
+  "titulo": "Tengo paz",
+  "audio": "himnos audio/426TengoPaz.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Si paz como un río inunda mi ser,",
+        "o pruebas azotan mi fe;"
+      ],
+      "inicio_ms": 14380,
+      "fin_ms": 31680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "no importa mi suerte, seguro estaré,",
+        "pues mi alma está en paz con mi Dios."
+      ],
+      "inicio_ms": 31680,
+      "fin_ms": 58280
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tengo paz con mi Dios;",
+        "tengo paz, tengo paz con mi Dios."
+      ],
+      "inicio_ms": 58280,
+      "fin_ms": 84680
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mi mal ha ocultado su rostro de mí;",
+        "mas Cristo clavolo en la cruz;"
+      ],
+      "inicio_ms": 84680,
+      "fin_ms": 102980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "perdón alcancé, su amor me salvó.",
+        "¡Gloria a Dios, hoy mi alma está en paz!"
+      ],
+      "inicio_ms": 102980,
+      "fin_ms": 128880
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tengo paz con mi Dios;",
+        "tengo paz, tengo paz con mi Dios."
+      ],
+      "inicio_ms": 128880,
+      "fin_ms": 155380
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Señor, apresura el día final;",
+        "las nubes partirse veré."
+      ],
+      "inicio_ms": 155380,
+      "fin_ms": 171980
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Vendrá el Señor, la trompeta oiré.",
+        "¡Gloria a Dios, hoy mi alma está en paz!"
+      ],
+      "inicio_ms": 171980,
+      "fin_ms": 198280
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tengo paz con mi Dios;",
+        "tengo paz, tengo paz con mi Dios."
+      ],
+      "inicio_ms": 198280,
+      "fin_ms": 226800
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 229407
+}

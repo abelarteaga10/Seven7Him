@@ -1,0 +1,75 @@
+{
+  "numero": 156,
+  "titulo": "A Cristo coronad",
+  "audio": "himnos audio/156ACristoCoronad.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A Cristo coronad divino Salvador.",
+        "Sentado en alta majestad es digno de loor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Al Rey de gloria y paz loores tributad,",
+        "y bendecid al Inmortal por toda eternidad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "A Cristo coronad Señor de nuestro amor,",
+        "al Triunfante celebrad, glorioso Vencedor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Potente Rey de paz el triunfo consumó,",
+        "y por su muerte en la cruz su grande amor mostró."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "A Cristo coronad Señor de vida y luz;",
+        "con alabanzas proclamad los triunfos de la cruz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "A él, pues, adorad, Señor de salvación;",
+        "loor eterno tributad de todo corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

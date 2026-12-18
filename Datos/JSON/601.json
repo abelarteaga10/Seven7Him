@@ -1,0 +1,99 @@
+{
+  "numero": 601,
+  "titulo": "Cuando leo en la Biblia",
+  "audio": "himnos audio/601CuandoLeoLaBiblia.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuando leo en la Biblia cómo llama Jesús",
+        "y bendice a los niños con amor,"
+      ],
+      "inicio_ms": 13880,
+      "fin_ms": 27480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "yo también quisiera estar,",
+        "y con ellos descansar en los brazos del tierno Salvador."
+      ],
+      "inicio_ms": 27480,
+      "fin_ms": 40780
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ver quisiera sus manos sobre mí reposar,",
+        "cariñosos abrazos de él sentir;"
+      ],
+      "inicio_ms": 40780,
+      "fin_ms": 52780
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "su mirada disfrutar,",
+        "las palabras escuchar: \"A los niños dejad a mí venir\"."
+      ],
+      "inicio_ms": 52780,
+      "fin_ms": 65980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Cuántos hay que no saben de la bella mansión,",
+        "y no quieren a Cristo recibir!"
+      ],
+      "inicio_ms": 65980,
+      "fin_ms": 79380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Les quisiera yo mostrar",
+        "que para ellos hay lugar en el cielo, do los convida a ir."
+      ],
+      "inicio_ms": 79380,
+      "fin_ms": 91980
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Yo espero aquel día venturoso, sin fin,",
+        "el más grande, el más lúcido, el mejor,"
+      ],
+      "inicio_ms": 91980,
+      "fin_ms": 104780
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "cuando de toda nación,",
+        "niños mil sin distinción a los brazos acudan del Señor."
+      ],
+      "inicio_ms": 104780,
+      "fin_ms": 119600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 121574
+}

@@ -1,0 +1,141 @@
+{
+  "numero": 395,
+  "titulo": "¡Oh, cuán dulce es fiar en Cristo!",
+  "audio": "himnos audio/395ohCunDulceEsFiarEnCristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh, cuán dulce es fiar en Cristo",
+        "y entregarle todo a él,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "esperar en sus promesas,",
+        "y en sus sendas serle fiel!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cristo!, ¡Cristo!, ¡cuánto te amo!",
+        "Tu poder probaste en mi."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cristo!, ¡Cristo!, puro y santo,",
+        "siempre quiero fiar en ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Es muy dulce fiar en Cristo",
+        "y cumplir su voluntad,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "sin dudar de su palabra,",
+        "siempre andando en la verdad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cristo!, ¡Cristo!, ¡cuánto te amo!",
+        "Tu poder probaste en mi."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cristo!, ¡Cristo!, puro y santo,",
+        "siempre quiero fiar en ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Siempre quiero fiar en Cristo,",
+        "mi precioso Salvador,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "que en la vida y en la muerte",
+        "me sostiene con su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cristo!, ¡Cristo!, ¡cuánto te amo!",
+        "Tu poder probaste en mi."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cristo!, ¡Cristo!, puro y santo,",
+        "siempre quiero fiar en ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

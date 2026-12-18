@@ -1,0 +1,75 @@
+{
+  "numero": 46,
+  "titulo": "Hoy amanece",
+  "audio": "himnos audio/046HoyAmanece.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hoy amanece como al principio",
+        "del primigenio, glorioso, Edén."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Aves canoras alzan sus trinos",
+        "al que es la Fuente de todo bien."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tiembla el rocío sobre la fronda,",
+        "como antaño en la creación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Canto alabanzas al que otorga",
+        "con su Palabra la bendición."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Esta mañana es mi delicia,",
+        "es luz de gloria de mi Hacedor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "a quien alabo porque me brinda",
+        "un nuevo día y su tierno amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

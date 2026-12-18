@@ -1,0 +1,99 @@
+{
+  "numero": 227,
+  "titulo": "Preste oídos el humano",
+  "audio": "himnos audio/227PresteOdosAlHumano.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Preste oídos el humano a la voz del Salvador,",
+        "regocíjese el que siente el pecado abrumador."
+      ],
+      "inicio_ms": 12680,
+      "fin_ms": 33680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ya resuena el evangelio de la tierra en la ancha faz",
+        "y de gracia ofrece al hombre el perdón, consuelo y paz."
+      ],
+      "inicio_ms": 33680,
+      "fin_ms": 56580
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Vengan cuantos se acongojan por lograr con qué vivir,",
+        "y en su afán tan solo rinden servidumbre hasta morir."
+      ],
+      "inicio_ms": 56580,
+      "fin_ms": 79280
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hay vestido más precioso, blanco, puro y eternal;",
+        "es Jesús quien da a las almas ese manto celestial."
+      ],
+      "inicio_ms": 79280,
+      "fin_ms": 100980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Vengan todos los que sufran, los que sientan hambre y sed,",
+        "los que débiles se encuentren, de este mundo a la merced."
+      ],
+      "inicio_ms": 100980,
+      "fin_ms": 122780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En Jesús hay pronto auxilio, hay hartura y bienestar;",
+        "hay salud y fortaleza cual ninguno puede dar."
+      ],
+      "inicio_ms": 122780,
+      "fin_ms": 145580
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¿Por qué en rumbo siempre incierto vuestra vida recorréis?",
+        "A Jesús venid, mortales, que muy cerca le tenéis."
+      ],
+      "inicio_ms": 145580,
+      "fin_ms": 168180
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Él es vida en cielo y tierra, y la riqueza de su amor",
+        "os mejora la presente y os reserva otra mejor."
+      ],
+      "inicio_ms": 168180,
+      "fin_ms": 194000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 196545
+}

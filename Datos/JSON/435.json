@@ -1,0 +1,107 @@
+{
+  "numero": 435,
+  "titulo": "Dios sabe, Dios oye, Dios ve",
+  "audio": "himnos audio/435DiosOyeDiosSabeDiosVe.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Si hoy tú te sientes pequeño",
+        "dirige tu vista a Dios."
+      ],
+      "inicio_ms": 15780,
+      "fin_ms": 31880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "No dejes que sombras te envuelvan;",
+        "entrega tu vida a Dios."
+      ],
+      "inicio_ms": 31880,
+      "fin_ms": 48180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios sabe lo que hay en tu alma;",
+        "Dios oye tu plegaria ferviente;",
+        "Dios ve tu angustia y te calma;",
+        "Dios hace de ti un gigante."
+      ],
+      "inicio_ms": 48180,
+      "fin_ms": 77280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios sabe lo que hay en tu alma;",
+        "Dios oye tu plegaria ferviente;",
+        "Dios ve tu angustia y te calma;",
+        "Dios sabe, Dios oye, Dios ve."
+      ],
+      "inicio_ms": 77280,
+      "fin_ms": 105180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si todos tus sueños se pierden;",
+        "la vida se torna hostil;"
+      ],
+      "inicio_ms": 105180,
+      "fin_ms": 123980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "oh, nunca te des por vencido;",
+        "entrega tus planes a Dios."
+      ],
+      "inicio_ms": 123980,
+      "fin_ms": 139780
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios sabe lo que hay en tu alma;",
+        "Dios oye tu plegaria ferviente;",
+        "Dios ve tu angustia y te calma;",
+        "Dios hace de ti un gigante."
+      ],
+      "inicio_ms": 139780,
+      "fin_ms": 167480
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios sabe lo que hay en tu alma;",
+        "Dios oye tu plegaria ferviente;",
+        "Dios ve tu angustia y te calma;",
+        "Dios sabe, Dios oye, Dios ve."
+      ],
+      "inicio_ms": 167480,
+      "fin_ms": 200500
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 203233
+}

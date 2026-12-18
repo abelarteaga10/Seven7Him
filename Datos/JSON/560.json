@@ -1,0 +1,187 @@
+{
+  "numero": 560,
+  "titulo": "Cristo está buscando obreros",
+  "audio": "himnos audio/560CristoEstBuscandoObreros.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo está buscando obreros hoy",
+        "que quieran ir con él."
+      ],
+      "inicio_ms": 12280,
+      "fin_ms": 24280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Quién dirá: \"Señor, contigo voy,",
+        "yo quiero serte fiel\"?"
+      ],
+      "inicio_ms": 24280,
+      "fin_ms": 37380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh Señor!, es mucha tu labor,",
+        "y obreros faltan ya;"
+      ],
+      "inicio_ms": 37380,
+      "fin_ms": 47880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "danos luz, ardiente fe y valor,",
+        "y obreros siempre habrá."
+      ],
+      "inicio_ms": 47880,
+      "fin_ms": 60380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo quiere mensajeros hoy",
+        "que anuncien su verdad."
+      ],
+      "inicio_ms": 60380,
+      "fin_ms": 72280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Quién dirá: \"Señor, yo listo estoy,",
+        "haré tu voluntad\"?"
+      ],
+      "inicio_ms": 72280,
+      "fin_ms": 84080
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh Señor!, es mucha tu labor,",
+        "y obreros faltan ya;"
+      ],
+      "inicio_ms": 84080,
+      "fin_ms": 95880
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "danos luz, ardiente fe y valor,",
+        "y obreros siempre habrá."
+      ],
+      "inicio_ms": 95880,
+      "fin_ms": 108480
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Hay lugar si quieres trabajar",
+        "por Cristo en su labor."
+      ],
+      "inicio_ms": 108480,
+      "fin_ms": 120380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Puedes de su gloria al mundo hablar,",
+        "de su bondad y amor."
+      ],
+      "inicio_ms": 120380,
+      "fin_ms": 132080
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh Señor!, es mucha tu labor,",
+        "y obreros faltan ya;"
+      ],
+      "inicio_ms": 132080,
+      "fin_ms": 143980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "danos luz, ardiente fe y valor,",
+        "y obreros siempre habrá."
+      ],
+      "inicio_ms": 143980,
+      "fin_ms": 156480
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¿Vives ya salvado por Jesús?",
+        "¿Su amor conoces ya?"
+      ],
+      "inicio_ms": 156480,
+      "fin_ms": 168280
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¡Habla, pues, anuncia que en la luz",
+        "de Cristo vives ya!"
+      ],
+      "inicio_ms": 168280,
+      "fin_ms": 180080
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh Señor!, es mucha tu labor,",
+        "y obreros faltan ya;"
+      ],
+      "inicio_ms": 180080,
+      "fin_ms": 192080
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "danos luz, ardiente fe y valor,",
+        "y obreros siempre habrá."
+      ],
+      "inicio_ms": 192080,
+      "fin_ms": 205900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 208353
+}

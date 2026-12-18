@@ -1,0 +1,97 @@
+{
+  "numero": 49,
+  "titulo": "Cristo, ya la noche cierra",
+  "audio": "himnos audio/049CristoYaLaNocheCierra.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo, ya la noche cierra;",
+        "al turbado da solaz;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "nuestro error te confesamos;",
+        "da reposo, calma y paz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando el enemigo asalte",
+        "y ande en torno destrucción,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que tus ángeles, oh Padre,",
+        "den amparo y protección."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Aunque lóbrega la noche,",
+        "siempre vernos tú podrás;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "vigilante, sin cansarte,",
+        "a tu pueblo guardarás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Si la muerte nos alcanza",
+        "en el lecho nuestro aquí,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "que Jesús en su gran día",
+        "nos despierte en gloria allí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

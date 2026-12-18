@@ -1,0 +1,59 @@
+{
+  "numero": 370,
+  "titulo": "Por la excelsa majestad",
+  "audio": "himnos audio/370PorLaExcelsaMajestad.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Por la excelsa majestad de los cielos, tierra y mar;",
+        "por las alas de tu amor que nos cubren sin cesar;",
+        "te ofrecemos, oh Señor, alabanzas con fervor."
+      ],
+      "inicio_ms": 11480,
+      "fin_ms": 43180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Por la calma nocturnal, por la tibia luz del sol,",
+        "por el amplio cielo azul, por el árbol, por la flor;",
+        "te ofrecemos, oh Señor, alabanzas con fervor."
+      ],
+      "inicio_ms": 43180,
+      "fin_ms": 74680
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Por los lazos del amor que en familia y amistad",
+        "nos acercan hacia ti, nuestro Amigo siempre fiel;",
+        "te ofrecemos, oh Señor, alabanzas con fervor."
+      ],
+      "inicio_ms": 74680,
+      "fin_ms": 106280
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Por las dádivas sin par que en Cristo tú nos das:",
+        "en los cielos, gozo y luz, en la tierra, vida y paz;",
+        "te ofrecemos, oh Señor, alabanzas con fervor."
+      ],
+      "inicio_ms": 106280,
+      "fin_ms": 141800
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 144405
+}

@@ -1,0 +1,75 @@
+{
+  "numero": 548,
+  "titulo": "Mi corazón se llena de alegría",
+  "audio": "himnos audio/548MiCoraznSeLlenaDeAlegra.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mi corazón se llena de alegría",
+        "tu santo día, sábado, al llegar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "La creación entera en armonía",
+        "con su belleza eleva su cantar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En este mundo, el hombre ha olvidado",
+        "reconocer tu amor y tu poder."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Pero al guardar el Sábado sagrado",
+        "tu pueblo te honra al guardar tu Ley."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dios compasivo, tierno y poderoso,",
+        "quiero morar en tu eterno hogar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y cuando llegue el sábado, gozoso,",
+        "con los salvados te podré cantar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

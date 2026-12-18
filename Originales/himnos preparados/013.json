@@ -1,0 +1,97 @@
+{
+  "numero": 13,
+  "titulo": "Al Dios invisible",
+  "audio": "himnos audio/013AlDiosInvisible.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Al Dios invisible, al Rey inmortal,",
+        "que habita en la altura y en la santidad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Anciano de días, Señor sin igual,",
+        "rendimos honores con sinceridad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Sin prisa, ni pausa, constante y leal,",
+        "gobiernas el mundo con solicitud;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "tú muestras a todos justicia imparcial;",
+        "abundas en gracia, amor y virtud."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "De cada ser vivo tú eres autor;",
+        "sustentas la vida de todo mortal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Nosotros morimos, cual por al calor;",
+        "mas tú permaneces por siempre inmortal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Señor, te rodea infinito fulgor;",
+        "los ángeles cubren su rostro ante ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Nosotros con gran reverencia y fervor,",
+        "te damos sincera alabanza aquí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

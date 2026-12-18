@@ -1,0 +1,21 @@
+{
+  "numero": 35,
+  "titulo": "Oye, oh Señor",
+  "audio": "himnos audio/035OyeOhSeor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oye, oh Señor, nuestra oración;",
+        "tu faz inclina hoy, y danos tu paz.",
+        "Amén."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

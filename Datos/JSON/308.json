@@ -1,0 +1,143 @@
+{
+  "numero": 308,
+  "titulo": "Dios descendió",
+  "audio": "himnos audio/308DiosDescendi.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Día tan grande no puedo olvidar, día de gloria sin par;",
+        "cuando en tinieblas al verme andar, vino a salvarme el Señor."
+      ],
+      "inicio_ms": 10280,
+      "fin_ms": 30680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Gran compasión tuvo Cristo de mí, gozo y paz me otorgó;",
+        "sombras quitó, aliviando mi carga, la noche en día cambió."
+      ],
+      "inicio_ms": 30680,
+      "fin_ms": 49080
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios descendió y de gloria me llenó,",
+        "cuando Jesús por gracia me salvó;"
+      ],
+      "inicio_ms": 49080,
+      "fin_ms": 70080
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "fui ciego, me hizo ver y mi noche iluminó.",
+        "Dios descendió y de gloria me llenó."
+      ],
+      "inicio_ms": 70080,
+      "fin_ms": 91380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Del Santo Espíritu yo renací en la familia de Dios.",
+        "Justificado por Cristo el Señor, gozo la gran redención."
+      ],
+      "inicio_ms": 91380,
+      "fin_ms": 111480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo pagó con su sangre por mí, indigno y vil pecador;",
+        "me entregó su regalo de gracia y así él mi vida salvó."
+      ],
+      "inicio_ms": 111480,
+      "fin_ms": 131480
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios descendió y de gloria me llenó,",
+        "cuando Jesús por gracia me salvó;"
+      ],
+      "inicio_ms": 131480,
+      "fin_ms": 150980
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "fui ciego, me hizo ver y mi noche iluminó.",
+        "Dios descendió y de gloria me llenó."
+      ],
+      "inicio_ms": 150980,
+      "fin_ms": 172380
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tengo esperanza de gloria eternal, me regocijo en Jesús;",
+        "me ha preparado un bello lugar, en la mansión celestial."
+      ],
+      "inicio_ms": 172380,
+      "fin_ms": 192380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Siempre recuerdo con fe y gratitud, al contemplarlo en la cruz,",
+        "que sus heridas me dieron la vida, ¡Alabo al bendito Jesús!"
+      ],
+      "inicio_ms": 192380,
+      "fin_ms": 212180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios descendió y de gloria me llenó,",
+        "cuando Jesús por gracia me salvó;"
+      ],
+      "inicio_ms": 212180,
+      "fin_ms": 231980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "fui ciego, me hizo ver y mi noche iluminó.",
+        "Dios descendió y de gloria me llenó."
+      ],
+      "inicio_ms": 231980,
+      "fin_ms": 253200
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 255896
+}

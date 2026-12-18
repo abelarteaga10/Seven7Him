@@ -1,0 +1,104 @@
+{
+  "numero": 330,
+  "titulo": "Hay un feliz Edén",
+  "audio": "himnos audio/330HayUnFelzEdn.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hay un feliz Edén",
+        "lejos de aquí,"
+      ],
+      "inicio_ms": 21080,
+      "fin_ms": 27880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y gozará del bien",
+        "el justo allí.",
+        "Cantemos con fervor:"
+      ],
+      "inicio_ms": 27880,
+      "fin_ms": 37880
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "\"Digno eres, oh Señor,",
+        "de gloria y de honor; ¡loor a ti!\""
+      ],
+      "inicio_ms": 37880,
+      "fin_ms": 48980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Marchad a aquel lugar,",
+        "partid de aquí;",
+        "un bello y dulce hogar tendréis allí."
+      ],
+      "inicio_ms": 48980,
+      "fin_ms": 63480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Oh, cuán feliz seré",
+        "cuando a tu lado esté!",
+        "Bendito viviré morando en ti."
+      ],
+      "inicio_ms": 63480,
+      "fin_ms": 76980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Eterno resplandor",
+        "fulgura allí.",
+        "Eterno es el amor"
+      ],
+      "inicio_ms": 76980,
+      "fin_ms": 86880
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "de Dios por mí.",
+        "Corramos, pues, allá:",
+        "bello aquel hogar será,"
+      ],
+      "inicio_ms": 86880,
+      "fin_ms": 96780
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "por siempre habitará",
+        "el santo allí."
+      ],
+      "inicio_ms": 96780,
+      "fin_ms": 105900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 107520
+}

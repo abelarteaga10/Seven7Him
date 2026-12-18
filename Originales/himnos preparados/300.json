@@ -1,0 +1,141 @@
+{
+  "numero": 300,
+  "titulo": "Lejos de mi Padre Dios",
+  "audio": "himnos audio/300LejosDeMiPadreDios.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Lejos de mi Padre Dios,",
+        "por Jesús hallado,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "por su gracia y por su amor",
+        "solo fui salvado."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En Jesús, mi Señor, es mi gloria eterna;",
+        "él me amó y me salvó en su gracia tierna."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En Jesús, mi Salvador,",
+        "pongo mi confianza;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "toda mi necesidad",
+        "suple en abundancia."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En Jesús, mi Señor, es mi gloria eterna;",
+        "él me amó y me salvó en su gracia tierna."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cerca de mi buen Pastor",
+        "vivo cada día;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "toda gracia en ti, Señor,",
+        "halla el alma mía."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En Jesús, mi Señor, es mi gloria eterna;",
+        "él me amó y me salvó en su gracia tierna."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Guárdame, Señor Jesús,",
+        "para que no caiga;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "cual sarmiento de la vid,",
+        "vida de ti traiga."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En Jesús, mi Señor, es mi gloria eterna;",
+        "él me amó y me salvó en su gracia tierna."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

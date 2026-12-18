@@ -1,0 +1,105 @@
+{
+  "numero": 329,
+  "titulo": "En la célica morada",
+  "audio": "himnos audio/329EnLaClicaMorada.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En la célica morada",
+        "de las cumbres del Edén,",
+        "donde toda voz ensalza",
+        "al Autor de todo bien,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿el pesar recordaremos,",
+        "y la triste nublazón,",
+        "tantas luchas del Espíritu",
+        "con el débil corazón?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Sí, allí será gratísimo",
+        "conocer y alabar"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "al Pastor fiel y benéfico",
+        "que nos ayudó a llegar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Oración, deberes, penas,",
+        "vías que anduvimos ya,",
+        "poseyendo las riquezas",
+        "que Jesús nos guarda allá,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿la memoria retendremos",
+        "del pretérito dolor,",
+        "del camino largo, aspérrimo,",
+        "con sus luchas, su temor?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Sí, allí será gratísimo",
+        "conocer y alabar"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "al Pastor fiel y benéfico",
+        "que nos ayudó a llegar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

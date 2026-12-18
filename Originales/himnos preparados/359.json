@@ -1,0 +1,44 @@
+{
+  "numero": 359,
+  "titulo": "Regocijaos siempre",
+  "audio": "himnos audio/359RegocijaosSiempre.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Regocijaos siempre",
+        "en Jesús, nuestro Señor.",
+        "Regocijaos siempre"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en Jesús, nuestro Señor.",
+        "Gozaos, gozaos,",
+        "lo vuelvo a repetir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Gozaos, gozaos,",
+        "en Jesús, nuestro Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

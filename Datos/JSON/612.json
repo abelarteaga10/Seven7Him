@@ -1,0 +1,99 @@
+{
+  "numero": 612,
+  "titulo": "Jesús te necesita hoy",
+  "audio": "himnos audio/612JessTeNecesitaHoy.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús te necesita hoy, cristiana juventud;",
+        "tu fuerza solicita, tu celo y tu virtud."
+      ],
+      "inicio_ms": 10580,
+      "fin_ms": 20780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "La frente, pues, levanta y empuña con valor",
+        "la enseña sacrosanta de Cristo, tu Señor."
+      ],
+      "inicio_ms": 20780,
+      "fin_ms": 30180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Adelante, cristiana juventud;",
+        "adelante, vamos, vamos todos con valor."
+      ],
+      "inicio_ms": 30180,
+      "fin_ms": 40380
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Adelante, cristiana juventud;",
+        "adelante, jóvenes, ¡id a luchar!"
+      ],
+      "inicio_ms": 40380,
+      "fin_ms": 50280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "A noble lucha llama hoy Jesús tu Salvador;",
+        "levántate y proclama los dones de su amor."
+      ],
+      "inicio_ms": 50280,
+      "fin_ms": 60180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si siembra desalientos el malo con su voz,",
+        "oculta tus lamentos, que va contigo Dios."
+      ],
+      "inicio_ms": 60180,
+      "fin_ms": 70680
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Adelante, cristiana juventud;",
+        "adelante, vamos, vamos todos con valor."
+      ],
+      "inicio_ms": 70680,
+      "fin_ms": 80880
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Adelante, cristiana juventud;",
+        "adelante, jóvenes, ¡id a luchar!"
+      ],
+      "inicio_ms": 80880,
+      "fin_ms": 91000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 93884
+}

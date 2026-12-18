@@ -1,0 +1,99 @@
+{
+  "numero": 301,
+  "titulo": "Cristo es mi amante Salvador",
+  "audio": "himnos audio/301CristoEsMiAmanteSalvador.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo es mi amante Salvador, mi bien, mi paz, mi luz;",
+        "pues demostró su grande amor muriendo allá en la cruz."
+      ],
+      "inicio_ms": 10780,
+      "fin_ms": 32480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuando estoy triste encuentro en él consolador y amigo fiel;",
+        "consolador, amigo fiel es Jesús."
+      ],
+      "inicio_ms": 32480,
+      "fin_ms": 54380
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo es mi amante Salvador, su sangre me compró;",
+        "por sus heridas y dolor perfecta paz me dio."
+      ],
+      "inicio_ms": 54380,
+      "fin_ms": 75880
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Dicha inmortal con él tendré, y para siempre reinaré,",
+        "dicha inmortal allí tendré con Jesús."
+      ],
+      "inicio_ms": 75880,
+      "fin_ms": 98580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cristo es mi amante Salvador, mi eterno Redentor.",
+        "¡Jamás podré satisfacer la deuda de su amor!"
+      ],
+      "inicio_ms": 98580,
+      "fin_ms": 120280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Le seguiré, pues, en la luz, no temeré llevar su cruz,",
+        "no temeré llevar la cruz de Jesús."
+      ],
+      "inicio_ms": 120280,
+      "fin_ms": 142680
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cristo es mi amante Salvador. Por él salvado soy;",
+        "la Roca es de la eternidad en quien seguro estoy."
+      ],
+      "inicio_ms": 142680,
+      "fin_ms": 164380
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Gloria inmortal con él tendré, y para siempre reinaré,",
+        "gloria inmortal allí tendré con Jesús."
+      ],
+      "inicio_ms": 164380,
+      "fin_ms": 188000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 190224
+}

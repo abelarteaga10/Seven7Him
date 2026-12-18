@@ -1,0 +1,141 @@
+{
+  "numero": 398,
+  "titulo": "Cuando sopla airada la tempestad",
+  "audio": "himnos audio/398CuandoSoplaAiradaLaTempestad.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuando sopla airada la tempestad",
+        "y la barca en grave peligro está,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "no se puede andar con seguridad",
+        "sin tener el ancla que Dios nos da."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ancla tenemos que nos dará",
+        "apoyo firme en la tempestad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en la Roca eterna fija está;",
+        "solo allí tendremos seguridad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Arrecifes hay que marcando van",
+        "el sendero triste de muerte cruel,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "donde vidas mil naufragando están",
+        "sin tener un ancla ni timonel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ancla tenemos que nos dará",
+        "apoyo firme en la tempestad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en la Roca eterna fija está;",
+        "solo allí tendremos seguridad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En las negras ondas de la ansiedad,",
+        "cuando soplan vientos de destrucción,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "nuestra barca cruza la inmensidad,",
+        "del Señor llevando la protección."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ancla tenemos que nos dará",
+        "apoyo firme en la tempestad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en la Roca eterna fija está;",
+        "solo allí tendremos seguridad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

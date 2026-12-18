@@ -1,0 +1,185 @@
+{
+  "numero": 494,
+  "titulo": "Cerca un alma agobiada está",
+  "audio": "himnos audio/494CercaUnAlmaAgobiadaEst.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cerca un alma agobiada está,",
+        "ve y ayúdala hoy;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "hazle algún acto de pura amistad,",
+        "ve y ayúdala hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ve y ayúdale hoy.",
+        "No tardes, mas di: \"Ya voy\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al débil sé escudo y viste al desnudo.",
+        "¡Oh, ve y ayúdale hoy!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Ves a un vecino sin fuerza y valor?",
+        "Ve y ayúdale hoy;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "habla a su oído palabras de amor,",
+        "ve y ayúdale hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ve y ayúdale hoy.",
+        "No tardes, mas di: \"Ya voy\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al débil sé escudo y viste al desnudo.",
+        "¡Oh, ve y ayúdale hoy!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¿Otro confronta una cruel tentación?",
+        "Ve y ayúdale hoy;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "clama al Señor en ferviente oración,",
+        "ve y ayúdale hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ve y ayúdale hoy.",
+        "No tardes, mas di: \"Ya voy\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al débil sé escudo y viste al desnudo.",
+        "¡Oh, ve y ayúdale hoy!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Hay quien ya busca el camino del bien.",
+        "Ve y ayúdale hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Di con la Esposa y Espíritu: \"Ven\".",
+        "Ve y ayúdale hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ve y ayúdale hoy.",
+        "No tardes, mas di: \"Ya voy\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al débil sé escudo y viste al desnudo.",
+        "¡Oh, ve y ayúdale hoy!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

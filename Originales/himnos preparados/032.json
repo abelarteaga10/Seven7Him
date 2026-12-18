@@ -1,0 +1,31 @@
+{
+  "numero": 32,
+  "titulo": "Nos reunimos en tu santuario",
+  "audio": "himnos audio/032NosReunimosEnTuSantuario.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Nos reunimos en tu santuario,",
+        "donde santos ángeles te rinden su loor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Vamos a adorar tu gran nombre;",
+        "en la santidad de tu presencia te alabo, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

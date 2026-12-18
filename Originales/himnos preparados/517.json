@@ -1,0 +1,97 @@
+{
+  "numero": 517,
+  "titulo": "De pie, oh grey de Dios",
+  "audio": "himnos audio/517DePieOhGreyDeDios.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "De pie, oh grey de Dios,",
+        "luchemos contra el mal;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "pues Cristo ya venció y nos da",
+        "la vida eternal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Oh jóvenes, de pie,",
+        "marchemos sin flaquear;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "pues con Jesús por General",
+        "saldremos a triunfar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mujeres de la grey,",
+        "de pie brillemos hoy;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "el Salvador nos prometió:",
+        "\"Contigo siempre estoy\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "De pie para vencer,",
+        "oh siervos de su grey;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "ejemplo nos dejó el Señor,",
+        "luchemos por el Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

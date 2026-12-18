@@ -1,0 +1,187 @@
+{
+  "numero": 219,
+  "titulo": "Tan triste y tan lejos de Dios",
+  "audio": "himnos audio/219TanTristeYTanLejosDeDios.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tan triste y tan lejos de Dios me sentí",
+        "y sin el perdón de Jesús."
+      ],
+      "inicio_ms": 16680,
+      "fin_ms": 32480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mas cuando su voz amorosa oí",
+        "que dijo: \"Oh, ven a la luz\"."
+      ],
+      "inicio_ms": 32480,
+      "fin_ms": 48480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo todo dejé para andar en la luz,",
+        "no moro en tinieblas ya más;"
+      ],
+      "inicio_ms": 48480,
+      "fin_ms": 65280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "encuentro la paz en seguir a Jesús",
+        "y vivo en la luz de su faz."
+      ],
+      "inicio_ms": 65280,
+      "fin_ms": 81580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Qué amigo tan dulce es el tierno Jesús!",
+        "¡Tan lleno de paz y de amor!"
+      ],
+      "inicio_ms": 81580,
+      "fin_ms": 97480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "De todo este mundo es la fúlgida luz",
+        "el nombre del buen Salvador."
+      ],
+      "inicio_ms": 97480,
+      "fin_ms": 113680
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo todo dejé para andar en la luz,",
+        "no moro en tinieblas ya más;"
+      ],
+      "inicio_ms": 113680,
+      "fin_ms": 129580
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "encuentro la paz en seguir a Jesús",
+        "y vivo en la luz de su faz."
+      ],
+      "inicio_ms": 129580,
+      "fin_ms": 146680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "De mi alma el anhelo por siempre será",
+        "más cerca vivir de la cruz,"
+      ],
+      "inicio_ms": 146680,
+      "fin_ms": 163380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "do santo poder y pureza me da",
+        "la sangre de Cristo Jesús."
+      ],
+      "inicio_ms": 163380,
+      "fin_ms": 177180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo todo dejé para andar en la luz,",
+        "no moro en tinieblas ya más;"
+      ],
+      "inicio_ms": 177180,
+      "fin_ms": 195380
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "encuentro la paz en seguir a Jesús",
+        "y vivo en la luz de su faz."
+      ],
+      "inicio_ms": 195380,
+      "fin_ms": 211780
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¡Oh! ven a Jesús, infeliz pecador;",
+        "no vagues a ciegas ya más."
+      ],
+      "inicio_ms": 211780,
+      "fin_ms": 228380
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Sí, ven a Jesús, tu benigno Señor,",
+        "que en él salvación hallarás."
+      ],
+      "inicio_ms": 228380,
+      "fin_ms": 243680
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo todo dejé para andar en la luz,",
+        "no moro en tinieblas ya más;"
+      ],
+      "inicio_ms": 243680,
+      "fin_ms": 260480
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "encuentro la paz en seguir a Jesús",
+        "y vivo en la luz de su faz."
+      ],
+      "inicio_ms": 260480,
+      "fin_ms": 277900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 280294
+}

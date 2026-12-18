@@ -1,0 +1,75 @@
+{
+  "numero": 491,
+  "titulo": "Levántate, cristiano",
+  "audio": "himnos audio/491LevntateCristiano.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Levántate, cristiano, levántate y trabaja;",
+        "no dejes que tu vida se pase en la inacción."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "El que en el ocio vive a su Hacedor ultraja,",
+        "no lleva sus deberes, ni cumple su misión."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si quieres que la vida te ofrezca mil encantos,",
+        "si quieres que la dicha te inspire paz y amor,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "trabaja con ahínco, sin miedo ni quebrantos;",
+        "y un cielo de ventura verás en tu redor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Trabaja por el mundo, trabaja por el Cielo,",
+        "sembrando buenas obras, sembrando bendición."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Virtud es el trabajo, alivio y fiel consuelo;",
+        "y solo en él se encuentra la paz del corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "numero": 86,
+  "titulo": "A medianoche en Belén",
+  "audio": "himnos audio/086AMedianocheEnBeln.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A medianoche en Belén un canto sin igual",
+        "de dulces notas se oyó sublime y celestial:"
+      ],
+      "inicio_ms": 10480,
+      "fin_ms": 30580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "\"En las alturas gloria a Dios y al mundo salvación;",
+        "al hombre buena voluntad y paz al corazón\"."
+      ],
+      "inicio_ms": 30580,
+      "fin_ms": 50580
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El canto de los ángeles aún se oye sonar;",
+        "su eco dulce, arrobador, alivia mi pesar."
+      ],
+      "inicio_ms": 50580,
+      "fin_ms": 70980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Por sobre el mundo de maldad y el ruido terrenal,",
+        "se escucha hoy la tierna voz del canto angelical."
+      ],
+      "inicio_ms": 70980,
+      "fin_ms": 90980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Viajero que por la vida vas cansado y con temor,",
+        "que asciendes con dificultad la senda del dolor;"
+      ],
+      "inicio_ms": 90980,
+      "fin_ms": 110780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "detente y contempla ya la angélica visión;",
+        "si prestas atención, oirás la celestial canción."
+      ],
+      "inicio_ms": 110780,
+      "fin_ms": 133200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 135001
+}

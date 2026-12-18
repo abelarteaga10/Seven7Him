@@ -1,0 +1,114 @@
+{
+  "numero": 378,
+  "titulo": "¡Oh, qué amigo nos es Cristo!",
+  "audio": "himnos audio/378ohQuAmigoNosEsCristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh, qué amigo nos es Cristo!",
+        "Él sintió nuestra aflicción",
+        "y nos manda que llevemos"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "todo a Dios en oración.",
+        "¿Vive el hombre desprovisto",
+        "de consuelo y protección?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Es porque no tiene dicho",
+        "todo a Dios en oración."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Vives débil y cargado",
+        "de temor y tentación?",
+        "A Jesús, tu amigo eterno,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "cuenta todo en oración.",
+        "¿Te desprecian tus amigos?",
+        "Dilo a él en oración:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "en sus brazos cariñosos",
+        "paz tendrá tu corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Jesucristo es nuestro amigo;",
+        "de esto pruebas mil mostró",
+        "al sufrir el cruel castigo"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "que el culpable mereció.",
+        "Y su pueblo redimido",
+        "hallará seguridad"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "fiando en este amigo eterno",
+        "y esperando en su bondad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

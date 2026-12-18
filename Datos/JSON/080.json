@@ -1,0 +1,77 @@
+{
+  "numero": 80,
+  "titulo": "Venid, pastorcillos",
+  "audio": "himnos audio/080VenidPastorcillos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Venid, pastorcillos, venid a adorar",
+        "al Rey de los cielos nacido en Judá;"
+      ],
+      "inicio_ms": 8480,
+      "fin_ms": 22080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "sin ricas ofrendas podemos llegar,",
+        "que el Niño prefiere la fe y la bondad."
+      ],
+      "inicio_ms": 22080,
+      "fin_ms": 37580
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Un rústico techo abrigo le da,",
+        "por cuna un pesebre, por templo un portal;"
+      ],
+      "inicio_ms": 37580,
+      "fin_ms": 51380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "en lecho de pajas incógnito está",
+        "quien quiso a los astros su gloria prestar."
+      ],
+      "inicio_ms": 51380,
+      "fin_ms": 67680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Hermoso lucero le vino a anunciar,",
+        "y magos de oriente buscándole van;"
+      ],
+      "inicio_ms": 67680,
+      "fin_ms": 80880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "delante se postran del Rey de Judá;",
+        "de incienso, oro y mirra, tributo le dan."
+      ],
+      "inicio_ms": 80880,
+      "fin_ms": 98900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 101198
+}

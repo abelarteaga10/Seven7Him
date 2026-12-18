@@ -1,0 +1,143 @@
+{
+  "numero": 335,
+  "titulo": "Mi hogar celestial",
+  "audio": "himnos audio/335MiHogarCelestial.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hay en el cielo un dulce hogar,",
+        "donde prefiero yo morar;"
+      ],
+      "inicio_ms": 27780,
+      "fin_ms": 40380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús, mi Señor, me prepara allí",
+        "un hogar, un bellísimo hogar."
+      ],
+      "inicio_ms": 40380,
+      "fin_ms": 53780
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Bello hogar, dulce hogar,",
+        "donde anhelo estar."
+      ],
+      "inicio_ms": 53780,
+      "fin_ms": 66680
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Miro al fulgor de la patria de luz:",
+        "mi dulce hogar."
+      ],
+      "inicio_ms": 66680,
+      "fin_ms": 80380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Con mis amados me veré;",
+        "a Cristo allí coronaré;"
+      ],
+      "inicio_ms": 80380,
+      "fin_ms": 92880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "loor le daré por la eternidad",
+        "en mi hogar, mi bellísimo hogar."
+      ],
+      "inicio_ms": 92880,
+      "fin_ms": 106780
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Bello hogar, dulce hogar,",
+        "donde anhelo estar."
+      ],
+      "inicio_ms": 106780,
+      "fin_ms": 119680
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Miro al fulgor de la patria de luz:",
+        "mi dulce hogar."
+      ],
+      "inicio_ms": 119680,
+      "fin_ms": 133180
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La vida es breve, pronto iré",
+        "a estar con mi glorioso Rey;"
+      ],
+      "inicio_ms": 133180,
+      "fin_ms": 146280
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "con clara visión puedo contemplar",
+        "mi hogar, mi bellísimo hogar."
+      ],
+      "inicio_ms": 146280,
+      "fin_ms": 159880
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Bello hogar, dulce hogar,",
+        "donde anhelo estar."
+      ],
+      "inicio_ms": 159880,
+      "fin_ms": 172380
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Miro al fulgor de la patria de luz:",
+        "mi dulce hogar."
+      ],
+      "inicio_ms": 172380,
+      "fin_ms": 187000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 189127
+}

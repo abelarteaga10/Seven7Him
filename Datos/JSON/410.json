@@ -1,0 +1,187 @@
+{
+  "numero": 410,
+  "titulo": "Cuando te quiero",
+  "audio": "himnos audio/410CuandoTeQuiero.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuando te quiero, cerca tú estás;",
+        "de nada temo, buen Salvador;"
+      ],
+      "inicio_ms": 17380,
+      "fin_ms": 30580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "siempre bondadoso me sostendrás,",
+        "cuando te quiero más."
+      ],
+      "inicio_ms": 30580,
+      "fin_ms": 43180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cuando te quiero más,",
+        "cuando te quiero más,"
+      ],
+      "inicio_ms": 43180,
+      "fin_ms": 51880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cerca tú estás, mi buen Salvador,",
+        "cuando te quiero más."
+      ],
+      "inicio_ms": 51880,
+      "fin_ms": 61480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando te quiero, listo tú estás,",
+        "y abandonarme nunca podrás;"
+      ],
+      "inicio_ms": 61480,
+      "fin_ms": 74480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "paz por tristeza siempre me das,",
+        "cuando te quiero más."
+      ],
+      "inicio_ms": 74480,
+      "fin_ms": 87680
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cuando te quiero más,",
+        "cuando te quiero más,"
+      ],
+      "inicio_ms": 87680,
+      "fin_ms": 96280
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cerca tú estás, mi buen Salvador,",
+        "cuando te quiero más."
+      ],
+      "inicio_ms": 96280,
+      "fin_ms": 106380
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cuando te quiero, mi buen Jesús,",
+        "hora tras hora tú me guiarás;"
+      ],
+      "inicio_ms": 106380,
+      "fin_ms": 120280
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "tiernos cuidados tú me darás,",
+        "cuando te quiero más."
+      ],
+      "inicio_ms": 120280,
+      "fin_ms": 132580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cuando te quiero más,",
+        "cuando te quiero más,"
+      ],
+      "inicio_ms": 132580,
+      "fin_ms": 141480
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cerca tú estás, mi buen Salvador,",
+        "cuando te quiero más."
+      ],
+      "inicio_ms": 141480,
+      "fin_ms": 151280
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cuando te quiero, vienes, Jesús,",
+        "y tu presencia muy dulce es;"
+      ],
+      "inicio_ms": 151280,
+      "fin_ms": 164580
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "corren las aguas de salvación,",
+        "cuando te quiero más."
+      ],
+      "inicio_ms": 164580,
+      "fin_ms": 177780
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cuando te quiero más,",
+        "cuando te quiero más,"
+      ],
+      "inicio_ms": 177780,
+      "fin_ms": 186380
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cerca tú estás, mi buen Salvador,",
+        "cuando te quiero más."
+      ],
+      "inicio_ms": 186380,
+      "fin_ms": 198800
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 202083
+}

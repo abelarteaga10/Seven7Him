@@ -1,0 +1,75 @@
+{
+  "numero": 421,
+  "titulo": "Cariñoso Salvador",
+  "audio": "himnos audio/421CariosoSalvador.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cariñoso Salvador, huyo de la tempestad",
+        "a tu seno protector, fiándome de tu bondad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sálvame, Señor Jesús, de las olas, del turbión;",
+        "hasta el puerto de salud guía tú mi embarcación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Otro asilo aquí no hay, indefenso acudo a ti;",
+        "mi necesidad me trae, porque mi peligro vi."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Solamente en ti, Señor, hallo paz, consuelo y luz;",
+        "vengo lleno de temor a los pies de mi Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cristo, encuentro en ti poder, y no necesito más;",
+        "me levantas, al caer; débil, ánimo me das."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Al enfermo das salud, vista das al que no ve.",
+        "Con amor y gratitud tu bondad ensalzaré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "numero": 158,
+  "titulo": "Amanece ya la mañana de oro",
+  "audio": "himnos audio/158AmaneceYaLaMaanaDeOro.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Amanece ya la mañana de oro,",
+        "pronto el Rey vendrá;"
+      ],
+      "inicio_ms": 11280,
+      "fin_ms": 21980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y su pueblo a la mansión del cielo",
+        "Cristo llevará."
+      ],
+      "inicio_ms": 21980,
+      "fin_ms": 33580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Amanece ya la mañana de oro",
+        "tras la noche terrenal,"
+      ],
+      "inicio_ms": 33580,
+      "fin_ms": 44380
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cuando surgirá del sepulcro abierto",
+        "vida inmortal."
+      ],
+      "inicio_ms": 44380,
+      "fin_ms": 55880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En aquel gran día los separados",
+        "se encontrarán,"
+      ],
+      "inicio_ms": 55880,
+      "fin_ms": 67180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y las lágrimas de los afligidos",
+        "se enjugarán."
+      ],
+      "inicio_ms": 67180,
+      "fin_ms": 77080
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Amanece ya la mañana de oro",
+        "tras la noche terrenal,"
+      ],
+      "inicio_ms": 77080,
+      "fin_ms": 88880
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cuando surgirá del sepulcro abierto",
+        "vida inmortal."
+      ],
+      "inicio_ms": 88880,
+      "fin_ms": 100380
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Con sus ángeles de esplendente aspecto",
+        "Cristo, el Juez, vendrá,"
+      ],
+      "inicio_ms": 100380,
+      "fin_ms": 110980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "a llevar su iglesia a donde en gloria",
+        "siempre morará."
+      ],
+      "inicio_ms": 110980,
+      "fin_ms": 121480
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Amanece ya la mañana de oro",
+        "tras la noche terrenal,"
+      ],
+      "inicio_ms": 121480,
+      "fin_ms": 133780
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cuando surgirá del sepulcro abierto",
+        "vida inmortal."
+      ],
+      "inicio_ms": 133780,
+      "fin_ms": 144880
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cuando llegue a todos el evangelio",
+        "anunciando el fin,"
+      ],
+      "inicio_ms": 144880,
+      "fin_ms": 155580
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "cesará el tardar del Esposo entonces,",
+        "sonará el clarín."
+      ],
+      "inicio_ms": 155580,
+      "fin_ms": 166080
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Amanece ya la mañana de oro",
+        "tras la noche terrenal,"
+      ],
+      "inicio_ms": 166080,
+      "fin_ms": 177880
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cuando surgirá del sepulcro abierto",
+        "vida inmortal."
+      ],
+      "inicio_ms": 177880,
+      "fin_ms": 190900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 191948
+}

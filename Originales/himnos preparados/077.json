@@ -1,0 +1,55 @@
+{
+  "numero": 77,
+  "titulo": "Sea exaltado",
+  "audio": "himnos audio/077SeaExaltado.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sea exaltado el Señor, exaltado",
+        "en cielo y tierra."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sea exaltado, por siempre exaltado;",
+        "su nombre alabaré.",
+        "Dios sin igual,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "para siempre él reinará.",
+        "Su creación",
+        "se alegra en adorarlo."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sea exaltado el Señor",
+        "con mi vida también."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

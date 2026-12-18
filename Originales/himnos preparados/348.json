@@ -1,0 +1,97 @@
+{
+  "numero": 348,
+  "titulo": "Dicha grande",
+  "audio": "himnos audio/348DichaGrande.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dicha grande es la del hombre cuyas sendas rectas son,",
+        "lejos de los pecadores, lejos de la tentación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A los malos consejeros deja por temor al mal;",
+        "huye de la gente impía, burladora e inmoral."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Antes en la Ley divina cifra su mayor placer,",
+        "meditando día y noche en su divinal saber."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Este, como el árbol verde, bien regado, y en sazón,",
+        "frutos abundantes rinde, y hojas que perennes son."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cuanto emprende es prosperado, duradero le es el bien.",
+        "Muy diverso resultado sacan los que nada creen,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "pues se pierden como el tamo que el ciclón arrebató,",
+        "de pasiones remolino que a millones destruyó."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "En el juicio ningún malo, por lo tanto, se alzará.",
+        "Entre justos congregados, insensatos nunca habrá,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "porque Dios la vía mira por la cual los suyos van.",
+        "Otra es la de los impíos: a la nada volverán."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

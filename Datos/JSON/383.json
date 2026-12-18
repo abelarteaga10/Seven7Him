@@ -1,0 +1,77 @@
+{
+  "numero": 383,
+  "titulo": "Habla a tu Dios de mañana",
+  "audio": "himnos audio/383HablaATuDiosDeMaana.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Habla a tu Dios de mañana,",
+        "háblale al mediodía;"
+      ],
+      "inicio_ms": 10780,
+      "fin_ms": 19980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "habla a tu Dios en la noche,",
+        "y dale tu corazón."
+      ],
+      "inicio_ms": 19980,
+      "fin_ms": 32080
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Oye a tu Dios de mañana,",
+        "óyele al mediodía;"
+      ],
+      "inicio_ms": 32080,
+      "fin_ms": 42380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "oye a tu Dios en la noche,",
+        "y dale tu corazón."
+      ],
+      "inicio_ms": 42380,
+      "fin_ms": 53280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Venga el Señor de mañana,",
+        "venga en el mediodía;"
+      ],
+      "inicio_ms": 53280,
+      "fin_ms": 63580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "venga el Señor en la noche,",
+        "prepara tu corazón."
+      ],
+      "inicio_ms": 63580,
+      "fin_ms": 75600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 77479
+}

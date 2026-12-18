@@ -1,0 +1,146 @@
+{
+  "numero": 250,
+  "titulo": "Padre, a tus pies me postro",
+  "audio": "himnos audio/250PadreATusPiesMePostro.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Padre, a tus pies me postro;",
+        "rompe mis prisiones duras;"
+      ],
+      "inicio_ms": 31364,
+      "fin_ms": 40301
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "oh, responde mientras llamo;",
+        "pon tu Espíritu en mí."
+      ],
+      "inicio_ms": 40301,
+      "fin_ms": 48282
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Pon tu Espíritu en mi alma;",
+        "hazme lo que ser debiera;",
+        "hazme puro en todo,"
+      ],
+      "inicio_ms": 48282,
+      "fin_ms": 69323
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "libre del pecado;",
+        "pon tu Espíritu en mí."
+      ],
+      "inicio_ms": 69323,
+      "fin_ms": 79264
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mientras Cristo intercede,",
+        "mientras oro yo humilde,"
+      ],
+      "inicio_ms": 79264,
+      "fin_ms": 87920
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "lo que necesito dame;",
+        "pon tu Espíritu en mí."
+      ],
+      "inicio_ms": 87920,
+      "fin_ms": 95844
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Pon tu Espíritu en mi alma;",
+        "hazme lo que ser debiera;",
+        "hazme puro en todo,"
+      ],
+      "inicio_ms": 95844,
+      "fin_ms": 117673
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "libre del pecado;",
+        "pon tu Espíritu en mí."
+      ],
+      "inicio_ms": 117673,
+      "fin_ms": 125814
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "No deseo ofenderte,",
+        "viviré para agradarte"
+      ],
+      "inicio_ms": 125814,
+      "fin_ms": 134072
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y en el corazón guardarte;",
+        "pon tu Espíritu en mí."
+      ],
+      "inicio_ms": 134072,
+      "fin_ms": 142105
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Pon tu Espíritu en mi alma;",
+        "hazme lo que ser debiera;",
+        "hazme puro en todo,"
+      ],
+      "inicio_ms": 142105,
+      "fin_ms": 164843
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "libre del pecado;",
+        "pon tu Espíritu en mí."
+      ],
+      "inicio_ms": 164843,
+      "fin_ms": 170737
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 177319
+}

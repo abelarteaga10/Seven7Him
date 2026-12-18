@@ -1,0 +1,143 @@
+{
+  "numero": 507,
+  "titulo": "Tentado, no cedas",
+  "audio": "himnos audio/507TentadoNoCedas.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tentado, no cedas; ceder es pecar;",
+        "más fácil sería luchando triunfar."
+      ],
+      "inicio_ms": 9480,
+      "fin_ms": 27580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Valor!, pues, resuelto, domina tu mal;",
+        "Dios puede librarte de asalto mortal."
+      ],
+      "inicio_ms": 27580,
+      "fin_ms": 45480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En Jesús, pues, confía;",
+        "en sus brazos tu alma"
+      ],
+      "inicio_ms": 45480,
+      "fin_ms": 54280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "hallará dulce calma;",
+        "él te hará vencedor."
+      ],
+      "inicio_ms": 54280,
+      "fin_ms": 64280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Evita el pecado, procura agradar",
+        "a Dios, a quien debes por siempre ensalzar;"
+      ],
+      "inicio_ms": 64280,
+      "fin_ms": 82180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "no manche tus labios impúdica voz;",
+        "preserva tu vida de ofensas a Dios."
+      ],
+      "inicio_ms": 82180,
+      "fin_ms": 100280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En Jesús, pues, confía;",
+        "en sus brazos tu alma"
+      ],
+      "inicio_ms": 100280,
+      "fin_ms": 109080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "hallará dulce calma;",
+        "él te hará vencedor."
+      ],
+      "inicio_ms": 109080,
+      "fin_ms": 118980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Amante, benigno y enérgico sé;",
+        "en Cristo, tu amigo, pon toda tu fe;"
+      ],
+      "inicio_ms": 118980,
+      "fin_ms": 136880
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "rinde a Dios tu vida, ríndele tu ser;",
+        "corona te espera y vas a vencer."
+      ],
+      "inicio_ms": 136880,
+      "fin_ms": 155080
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En Jesús, pues, confía;",
+        "en sus brazos tu alma"
+      ],
+      "inicio_ms": 155080,
+      "fin_ms": 163880
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "hallará dulce calma;",
+        "él te hará vencedor."
+      ],
+      "inicio_ms": 163880,
+      "fin_ms": 175500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 178521
+}

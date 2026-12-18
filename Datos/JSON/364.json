@@ -1,0 +1,59 @@
+{
+  "numero": 364,
+  "titulo": "Jesús da paz",
+  "audio": "himnos audio/364JessDaPaz.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús da paz,",
+        "y derriba cualquier pared",
+        "de división; nos trae paz."
+      ],
+      "inicio_ms": 10780,
+      "fin_ms": 35680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Jesús da paz,",
+        "y derriba cualquier pared",
+        "de división; nos trae paz."
+      ],
+      "inicio_ms": 35680,
+      "fin_ms": 60480
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "A él entrega hoy",
+        "toda tu ansiedad;",
+        "te cuidará, paz te dará."
+      ],
+      "inicio_ms": 60480,
+      "fin_ms": 83080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "A él entrega hoy",
+        "toda tu ansiedad;",
+        "te cuidará, paz te dará."
+      ],
+      "inicio_ms": 83080,
+      "fin_ms": 110100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 113162
+}

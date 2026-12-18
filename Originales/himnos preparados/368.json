@@ -1,0 +1,103 @@
+{
+  "numero": 368,
+  "titulo": "Padre amado",
+  "audio": "himnos audio/368PadreAmado.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Yo te amo más que a todo;",
+        "si estoy débil, tú eres fuerte",
+        "y a mi lado estás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Te agradezco, Padre amado,",
+        "porque unes nuestras vidas",
+        "a tu corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Padre amado,",
+        "te agradezco por tus planes,",
+        "grandes sueños tienes para mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tú me guías por las sendas de esta vida,",
+        "a tu lado nada faltará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Yo te amo más que a todo;",
+        "si estoy débil, tu gran fuerza",
+        "nunca fallará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Por tu gracia, te imploro",
+        "que transformes hoy mi vida",
+        "con tu bendición."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Padre amado,",
+        "te agradezco por tus planes,",
+        "grandes sueños tienes para mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tú me guías por las sendas de esta vida,",
+        "a tu lado nada faltará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

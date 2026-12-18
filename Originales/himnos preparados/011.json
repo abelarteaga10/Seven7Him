@@ -1,0 +1,75 @@
+{
+  "numero": 11,
+  "titulo": "Alma, bendice al Señor",
+  "audio": "himnos audio/011AlmaBendiceAlSeor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Alma, bendice al Señor, Rey potente de gloria;",
+        "de sus mercedes esté viva en ti la memoria."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh, despertad! y con salterio entonad",
+        "himnos de honor y victoria."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Alma, bendice al Señor que a los cielos gobierna,",
+        "y te conduce paciente con mano paterna;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "te perdonó, de todo mal te libró,",
+        "porque su gracia es eterna."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Alma, bendice al Señor, de tu vida es la fuente",
+        "que te creó, y en salud te sostiene clemente;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "tu defensor en todo trance y dolor;",
+        "su diestra es omnipotente."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

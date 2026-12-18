@@ -1,0 +1,141 @@
+{
+  "numero": 427,
+  "titulo": "Lleva todo tu pesar a Cristo",
+  "audio": "himnos audio/427LlevaTodoTuPesarACristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Lleva todo tu pesar a Cristo,",
+        "el mejor amigo para ti;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "te consuela y siempre está cercano,",
+        "quiere bendecirte en tu vivir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Lleva tu pesar a Cristo;",
+        "él lo cargará y tus fuerzas repondrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Lleva tu pesar a Cristo;",
+        "en las pruebas él te sostendrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si la ingratitud te hiere el alma;",
+        "si amargura viene al corazón;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "mira que Jesús está a tu lado",
+        "y te da consuelo en la aflicción."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Lleva tu pesar a Cristo;",
+        "él lo cargará y tus fuerzas repondrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Lleva tu pesar a Cristo;",
+        "en las pruebas él te sostendrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cristo te comprende en tus dolores;",
+        "quiere tu alma enferma restaurar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Oh, confía en su amor inmenso;",
+        "solo él te puede aliviar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Lleva tu pesar a Cristo;",
+        "él lo cargará y tus fuerzas repondrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Lleva tu pesar a Cristo;",
+        "en las pruebas él te sostendrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

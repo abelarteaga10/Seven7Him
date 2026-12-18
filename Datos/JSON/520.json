@@ -1,0 +1,143 @@
+{
+  "numero": 520,
+  "titulo": "¡Adelante! manda el Señor",
+  "audio": "himnos audio/520adelanteMandaElSeor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo, nuestro Jefe, nos lleva a la lid;",
+        "nunca perderemos si él nos dice: Id."
+      ],
+      "inicio_ms": 18280,
+      "fin_ms": 26580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Aun su justa causa se suele ignorar,",
+        "mas yo fiel lo he de seguir."
+      ],
+      "inicio_ms": 26580,
+      "fin_ms": 35380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Adelante! Manda el Señor.",
+        "¡Adelante! Vamos sin temor."
+      ],
+      "inicio_ms": 35380,
+      "fin_ms": 43880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Adelante! Canta ya la grey;",
+        "la victoria es cierta con el Rey."
+      ],
+      "inicio_ms": 43880,
+      "fin_ms": 54080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Nuestro estandarte luce por doquier;",
+        "con poder y gloria siempre se ha de ver."
+      ],
+      "inicio_ms": 54080,
+      "fin_ms": 62180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo nuestro Jefe al mundo ya venció",
+        "y yo fiel lo he de seguir."
+      ],
+      "inicio_ms": 62180,
+      "fin_ms": 70780
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Adelante! Manda el Señor.",
+        "¡Adelante! Vamos sin temor."
+      ],
+      "inicio_ms": 70780,
+      "fin_ms": 79380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Adelante! Canta ya la grey;",
+        "la victoria es cierta con el Rey."
+      ],
+      "inicio_ms": 79380,
+      "fin_ms": 88880
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La furiosa lucha larga no será,",
+        "y a los vencedores nos congregará,"
+      ],
+      "inicio_ms": 88880,
+      "fin_ms": 96380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "donde entonaremos cántico triunfal;",
+        "fieles lo hemos de seguir."
+      ],
+      "inicio_ms": 96380,
+      "fin_ms": 106080
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Adelante! Manda el Señor.",
+        "¡Adelante! Vamos sin temor."
+      ],
+      "inicio_ms": 106080,
+      "fin_ms": 114680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Adelante! Canta ya la grey;",
+        "la victoria es cierta con el Rey."
+      ],
+      "inicio_ms": 114680,
+      "fin_ms": 126800
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 129306
+}

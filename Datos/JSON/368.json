@@ -1,0 +1,107 @@
+{
+  "numero": 368,
+  "titulo": "Padre amado",
+  "audio": "himnos audio/368PadreAmado.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [
+    "Coro inicial según TXT y grabación. Revisar repeticiones."
+  ],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Padre amado,",
+        "te agradezco por tus planes,",
+        "grandes sueños tienes para mí."
+      ],
+      "inicio_ms": 17980,
+      "fin_ms": 33580
+    },
+    {
+      "orden": 2,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tú me guías por las sendas de esta vida,",
+        "a tu lado nada faltará."
+      ],
+      "inicio_ms": 33580,
+      "fin_ms": 46580
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Yo te amo más que a todo;",
+        "si estoy débil, tú eres fuerte",
+        "y a mi lado estás."
+      ],
+      "inicio_ms": 46580,
+      "fin_ms": 65180
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Te agradezco, Padre amado,",
+        "porque unes nuestras vidas",
+        "a tu corazón."
+      ],
+      "inicio_ms": 65180,
+      "fin_ms": 84280
+    },
+    {
+      "orden": 5,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Padre amado,",
+        "te agradezco por tus planes,",
+        "grandes sueños tienes para mí."
+      ],
+      "inicio_ms": 84280,
+      "fin_ms": 99280
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tú me guías por las sendas de esta vida,",
+        "a tu lado nada faltará."
+      ],
+      "inicio_ms": 99280,
+      "fin_ms": 113780
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Yo te amo más que a todo;",
+        "si estoy débil, tu gran fuerza",
+        "nunca fallará."
+      ],
+      "inicio_ms": 113780,
+      "fin_ms": 130480
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Por tu gracia, te imploro",
+        "que transformes hoy mi vida",
+        "con tu bendición."
+      ],
+      "inicio_ms": 130480,
+      "fin_ms": 149900
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 157205
+}

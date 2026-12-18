@@ -1,0 +1,143 @@
+{
+  "numero": 211,
+  "titulo": "Fija tus ojos en Cristo",
+  "audio": "himnos audio/211FijaTusOjosEnCristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Te sientes cansado y turbado,",
+        "sin luz en la oscuridad."
+      ],
+      "inicio_ms": 24980,
+      "fin_ms": 41180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Contempla por fe al Maestro,",
+        "tendrás vida y libertad."
+      ],
+      "inicio_ms": 41180,
+      "fin_ms": 58380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Fija tus ojos en Cristo",
+        "tan lleno de gracia y amor,"
+      ],
+      "inicio_ms": 58380,
+      "fin_ms": 73780
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y lo terrenal sin valor será",
+        "a la luz del glorioso Señor."
+      ],
+      "inicio_ms": 73780,
+      "fin_ms": 91680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "De muerte a vida eterna",
+        "pasé al seguir a Jesús."
+      ],
+      "inicio_ms": 91680,
+      "fin_ms": 107680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Me libra de todo pecado",
+        "mediante su muerte en la cruz."
+      ],
+      "inicio_ms": 107680,
+      "fin_ms": 124980
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Fija tus ojos en Cristo",
+        "tan lleno de gracia y amor,"
+      ],
+      "inicio_ms": 124980,
+      "fin_ms": 140180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y lo terrenal sin valor será",
+        "a la luz del glorioso Señor."
+      ],
+      "inicio_ms": 140180,
+      "fin_ms": 156980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Jamás fallará su promesa;",
+        "con fe hazle tu petición."
+      ],
+      "inicio_ms": 156980,
+      "fin_ms": 173680
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Al mundo perdido anuncia",
+        "las nuevas de la salvación."
+      ],
+      "inicio_ms": 173680,
+      "fin_ms": 189980
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Fija tus ojos en Cristo",
+        "tan lleno de gracia y amor,"
+      ],
+      "inicio_ms": 189980,
+      "fin_ms": 205380
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y lo terrenal sin valor será",
+        "a la luz del glorioso Señor."
+      ],
+      "inicio_ms": 205380,
+      "fin_ms": 224100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 225855
+}

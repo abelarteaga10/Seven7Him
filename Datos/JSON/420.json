@@ -1,0 +1,147 @@
+{
+  "numero": 420,
+  "titulo": "Nunca desmayes",
+  "audio": "himnos audio/420NuncaDesmayes.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Nunca desmayes, que en el afán",
+        "Dios cuidará de ti;"
+      ],
+      "inicio_ms": 13580,
+      "fin_ms": 23080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "sus fuertes alas te cubrirán;",
+        "Dios cuidará de ti."
+      ],
+      "inicio_ms": 23080,
+      "fin_ms": 32780
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios cuidará de ti;",
+        "velando está su tierno amor;",
+        "sí, cuidará de ti, Dios cuidará de ti."
+      ],
+      "inicio_ms": 32780,
+      "fin_ms": 54380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En duras pruebas y en aflicción,",
+        "Dios cuidará de ti;"
+      ],
+      "inicio_ms": 54380,
+      "fin_ms": 63780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "en tus conflictos y en tentación,",
+        "Dios cuidará de ti."
+      ],
+      "inicio_ms": 63780,
+      "fin_ms": 73180
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios cuidará de ti;",
+        "velando está su tierno amor;",
+        "sí, cuidará de ti, Dios cuidará de ti."
+      ],
+      "inicio_ms": 73180,
+      "fin_ms": 94980
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "De sus riquezas te suplirá;",
+        "Dios cuidará de ti;"
+      ],
+      "inicio_ms": 94980,
+      "fin_ms": 104080
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "jamás sus bienes te negará;",
+        "Dios cuidará de ti."
+      ],
+      "inicio_ms": 104080,
+      "fin_ms": 113180
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios cuidará de ti;",
+        "velando está su tierno amor;",
+        "sí, cuidará de ti, Dios cuidará de ti."
+      ],
+      "inicio_ms": 113180,
+      "fin_ms": 134780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Si vienen pruebas o cruel dolor,",
+        "Dios cuidará de ti;"
+      ],
+      "inicio_ms": 134780,
+      "fin_ms": 144280
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "tus cargas pon sobre el Salvador;",
+        "Dios cuidará de ti."
+      ],
+      "inicio_ms": 144280,
+      "fin_ms": 155880
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios cuidará de ti;",
+        "velando está su tierno amor;",
+        "sí, cuidará de ti, Dios cuidará de ti."
+      ],
+      "inicio_ms": 155880,
+      "fin_ms": 181300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 182387
+}

@@ -1,0 +1,45 @@
+{
+  "numero": 9,
+  "titulo": "Alabemos al Señor",
+  "audio": "himnos audio/009AlabemosAlSeor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Alabemos al Señor;",
+        "demos gloria al Señor.",
+        "Aleluya, amén, aleluya, amén."
+      ],
+      "inicio_ms": 11280,
+      "fin_ms": 34380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Prediquemos de su amor;",
+        "anunciemos su perdón."
+      ],
+      "inicio_ms": 34380,
+      "fin_ms": 43880
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Aleluya, amén,",
+        "aleluya, amén."
+      ],
+      "inicio_ms": 43880,
+      "fin_ms": 56700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 58828
+}

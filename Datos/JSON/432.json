@@ -1,0 +1,143 @@
+{
+  "numero": 432,
+  "titulo": "Como el ciervo",
+  "audio": "himnos audio/432ComoElCiervo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Como el ciervo clama por las aguas,",
+        "mi alma anhela a Dios."
+      ],
+      "inicio_ms": 28280,
+      "fin_ms": 41180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Solo tú satisfaces mi ansiedad",
+        "llenándome de paz."
+      ],
+      "inicio_ms": 41180,
+      "fin_ms": 53480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Solo tú eres mi sostén,",
+        "¿a quién iré sino solo a ti?"
+      ],
+      "inicio_ms": 53480,
+      "fin_ms": 66880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo te rindo mi vida entera",
+        "para siempre a ti, Señor."
+      ],
+      "inicio_ms": 66880,
+      "fin_ms": 79380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo, tú eres mi amigo y mi hermano,",
+        "aunque eres Rey también."
+      ],
+      "inicio_ms": 79380,
+      "fin_ms": 93580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Yo te amo por sobre todo",
+        "y te alabo, mi Señor."
+      ],
+      "inicio_ms": 93580,
+      "fin_ms": 105980
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Solo tú eres mi sostén,",
+        "¿a quién iré sino solo a ti?"
+      ],
+      "inicio_ms": 105980,
+      "fin_ms": 120380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo te rindo mi vida entera",
+        "para siempre a ti, Señor."
+      ],
+      "inicio_ms": 120380,
+      "fin_ms": 133280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Más que al oro te anhelo a ti,",
+        "pues solo tú me podrás saciar."
+      ],
+      "inicio_ms": 133280,
+      "fin_ms": 145980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Solo tú eres mi alegría,",
+        "la razón de mi existir."
+      ],
+      "inicio_ms": 145980,
+      "fin_ms": 158780
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Solo tú eres mi sostén,",
+        "¿a quién iré sino solo a ti?"
+      ],
+      "inicio_ms": 158780,
+      "fin_ms": 172680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo te rindo mi vida entera",
+        "para siempre a ti, Señor."
+      ],
+      "inicio_ms": 172680,
+      "fin_ms": 188400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 191373
+}

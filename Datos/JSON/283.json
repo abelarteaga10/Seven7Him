@@ -1,0 +1,33 @@
+{
+  "numero": 283,
+  "titulo": "Ven, Señor Jesús",
+  "audio": "himnos audio/283VenSeorJess.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ven, Señor Jesús, dirige mi pensar;",
+        "ven, Señor Jesús, protege mi mirar;"
+      ],
+      "inicio_ms": 10980,
+      "fin_ms": 34580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "ven, Señor Jesús, modela mi hablar;",
+        "oh, ven, Señor Jesús, mi corazón te entrego."
+      ],
+      "inicio_ms": 34580,
+      "fin_ms": 64000
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 65881
+}

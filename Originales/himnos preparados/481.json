@@ -1,0 +1,108 @@
+{
+  "numero": 481,
+  "titulo": "Voy al cielo",
+  "audio": "himnos audio/481VoyAlCielo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Voy al cielo, soy peregrino,",
+        "a vivir eternamente con Jesús;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "pues él abrió ya amplio camino,",
+        "al expirar sobre amarga cruz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Voy al cielo, soy peregrino,",
+        "a vivir eternamente con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Duelo, muerte, amarga pena,",
+        "nunca, nunca más se encontrarán allá;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "preciosa vida, de gozo llena,",
+        "el alma mía disfrutará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Voy al cielo, soy peregrino,",
+        "a vivir eternamente con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Tierra santa, hermosa y pura!",
+        "entraré en ti, salvado por Jesús;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y gozaré siempre la ventura,",
+        "iluminado con santa luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Voy al cielo, soy peregrino,",
+        "a vivir eternamente con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

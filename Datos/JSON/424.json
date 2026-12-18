@@ -1,0 +1,146 @@
+{
+  "numero": 424,
+  "titulo": "¿Cómo podré estar triste?",
+  "audio": "himnos audio/424cmoPodrEstarTriste.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Cómo podré estar triste, cómo entre sombras ir,",
+        "cómo sentirme solo y en el dolor vivir?",
+        "Si Cristo es mi consuelo, mi amigo siempre fiel;"
+      ],
+      "inicio_ms": 18480,
+      "fin_ms": 49780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "si aun las aves tienen seguro asilo en él.",
+        "Si aun las aves tienen seguro asilo en él."
+      ],
+      "inicio_ms": 49780,
+      "fin_ms": 71680
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Feliz cantando, alegre,",
+        "yo vivo siempre aquí."
+      ],
+      "inicio_ms": 71680,
+      "fin_ms": 81380
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Si él cuida de las aves,",
+        "cuidará también de mí!"
+      ],
+      "inicio_ms": 81380,
+      "fin_ms": 92780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "\"Nunca te desalientes\", oigo al Señor decir;",
+        "y en su Palabra fiado hago al dolor huir.",
+        "A Cristo paso a paso yo sigo sin cesar;"
+      ],
+      "inicio_ms": 92780,
+      "fin_ms": 124280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y todas sus bondades me da sin limitar.",
+        "Y todas sus bondades me da sin limitar."
+      ],
+      "inicio_ms": 124280,
+      "fin_ms": 146980
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Feliz cantando, alegre,",
+        "yo vivo siempre aquí."
+      ],
+      "inicio_ms": 146980,
+      "fin_ms": 156380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Si él cuida de las aves,",
+        "cuidará también de mí!"
+      ],
+      "inicio_ms": 156380,
+      "fin_ms": 167280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Siempre que soy tentado o que en la sombra estoy,",
+        "más cerca de él camino, y protegido voy.",
+        "Si en mí la fe desmaya, y caigo en la ansiedad,"
+      ],
+      "inicio_ms": 167280,
+      "fin_ms": 199580
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Tan solo él me levanta, me da seguridad!",
+        "¡Tan solo él me levanta, me da seguridad!"
+      ],
+      "inicio_ms": 199580,
+      "fin_ms": 222080
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Feliz cantando, alegre,",
+        "yo vivo siempre aquí."
+      ],
+      "inicio_ms": 222080,
+      "fin_ms": 231680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Si él cuida de las aves,",
+        "cuidará también de mí!"
+      ],
+      "inicio_ms": 231680,
+      "fin_ms": 247400
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 249313
+}

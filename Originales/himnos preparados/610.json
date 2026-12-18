@@ -1,0 +1,185 @@
+{
+  "numero": 610,
+  "titulo": "Escuchamos tu llamada",
+  "audio": "himnos audio/610EscuchamosTuLlamada.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Escuchamos tu llamada,",
+        "respondemos con placer;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "una lealtad constante,",
+        "nuestro voto debe ser."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A ti, oh Jesús, damos todo nuestro ser,",
+        "pues la juventud redimiste para ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con talentos consagrados empeñados en servir,",
+        "la juventud del mundo, de Cristo ha de ser."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Dondequiera tú nos guíes,",
+        "vengan pruebas o desdén,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "seguiremos tu llamada;",
+        "solo da la orden: \"Ven\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A ti, oh Jesús, damos todo nuestro ser,",
+        "pues la juventud redimiste para ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con talentos consagrados empeñados en servir,",
+        "la juventud del mundo, de Cristo ha de ser."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tú nos diste aptitudes,",
+        "que debemos emplear;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "nuestro tiempo todo es tuyo,",
+        "te queremos ayudar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A ti, oh Jesús, damos todo nuestro ser,",
+        "pues la juventud redimiste para ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con talentos consagrados empeñados en servir,",
+        "la juventud del mundo, de Cristo ha de ser."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Danos una gran tarea;",
+        "la esperamos hoy, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Con placer la cumpliremos,",
+        "con arrojo y sin temor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A ti, oh Jesús, damos todo nuestro ser,",
+        "pues la juventud redimiste para ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con talentos consagrados empeñados en servir,",
+        "la juventud del mundo, de Cristo ha de ser."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

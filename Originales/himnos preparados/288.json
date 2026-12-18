@@ -1,0 +1,185 @@
+{
+  "numero": 288,
+  "titulo": "Al contemplarte, mi Salvador",
+  "audio": "himnos audio/288AlContemplarteMiSalvador.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Al contemplarte, mi Salvador,",
+        "y al meditar en tu gran amor,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "veo en mi vida mucho pecar.",
+        "Tómala, Cristo, quiero triunfar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cubre mi vida, Cristo Jesús.",
+        "Blanca cual nieve la hace tu luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tuya es mi vida, soy pecador,",
+        "pero en tu nombre soy vencedor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hondas heridas de transgresión",
+        "manchan mi vida sin tu perdón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cúbreme, Cristo, mora en mí,",
+        "vive tu vida, vívela en mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cubre mi vida, Cristo Jesús.",
+        "Blanca cual nieve la hace tu luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tuya es mi vida, soy pecador,",
+        "pero en tu nombre soy vencedor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dame la dicha de tu perdón,",
+        "dame tu manto de salvación;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cristo, lo acepto, dejo el pecar,",
+        "dame las fuerzas para triunfar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cubre mi vida, Cristo Jesús.",
+        "Blanca cual nieve la hace tu luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tuya es mi vida, soy pecador,",
+        "pero en tu nombre soy vencedor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Reconciliado por tu morir,",
+        "justificado por tu vivir,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "santificado por tu poder,",
+        "glorificado al verte volver."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cubre mi vida, Cristo Jesús.",
+        "Blanca cual nieve la hace tu luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tuya es mi vida, soy pecador,",
+        "pero en tu nombre soy vencedor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

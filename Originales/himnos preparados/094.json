@@ -1,0 +1,97 @@
+{
+  "numero": 94,
+  "titulo": "Sangró mi soberano Dios",
+  "audio": "himnos audio/094SangrMiSoberanoDios.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sangró mi soberano Dios,",
+        "murió mi Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Su vida quiso entregar",
+        "por mí, tan pecador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Y yo, contrito, al ver su cruz,",
+        "el rostro encubriré;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "con lágrimas de gratitud",
+        "mi alma inundaré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mas no con llanto pagaré",
+        "la deuda de su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mi ser entero yo te doy,",
+        "¡no puedo más, Señor!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¡Oh, Salvador, ayúdame;",
+        "que sea fiel a ti;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y cuando en gloria reines tú,",
+        "acuérdate de mí!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "numero": 347,
+  "titulo": "Con gozo canto al Señor",
+  "audio": "himnos audio/347ConGozoCantoAlSeor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Con gozo canto al Señor",
+        "desde que salvo soy,"
+      ],
+      "inicio_ms": 12280,
+      "fin_ms": 23680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "pues es mi Rey, mi Salvador,",
+        "desde que salvo soy."
+      ],
+      "inicio_ms": 23680,
+      "fin_ms": 35880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Desde que salvo soy, desde que salvo soy",
+        "solo en él me gloriaré; desde que salvo soy",
+        "en mi Redentor me gloriaré."
+      ],
+      "inicio_ms": 35880,
+      "fin_ms": 58680
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Yo amo a Dios por su bondad,",
+        "desde que salvo soy,"
+      ],
+      "inicio_ms": 58680,
+      "fin_ms": 69980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y quiero hacer su voluntad,",
+        "desde que salvo soy."
+      ],
+      "inicio_ms": 69980,
+      "fin_ms": 82680
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Desde que salvo soy, desde que salvo soy",
+        "solo en él me gloriaré; desde que salvo soy",
+        "en mi Redentor me gloriaré."
+      ],
+      "inicio_ms": 82680,
+      "fin_ms": 104680
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Un gozo tengo que es sin par",
+        "desde que salvo soy;"
+      ],
+      "inicio_ms": 104680,
+      "fin_ms": 116280
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "a Cristo alabo sin cesar",
+        "desde que salvo soy."
+      ],
+      "inicio_ms": 116280,
+      "fin_ms": 128380
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Desde que salvo soy, desde que salvo soy",
+        "solo en él me gloriaré; desde que salvo soy",
+        "en mi Redentor me gloriaré."
+      ],
+      "inicio_ms": 128380,
+      "fin_ms": 151080
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Yo tengo hogar, al cual iré,",
+        "desde que salvo soy;"
+      ],
+      "inicio_ms": 151080,
+      "fin_ms": 162580
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y allí seguro viviré,",
+        "desde que salvo soy."
+      ],
+      "inicio_ms": 162580,
+      "fin_ms": 174580
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Desde que salvo soy, desde que salvo soy",
+        "solo en él me gloriaré; desde que salvo soy",
+        "en mi Redentor me gloriaré."
+      ],
+      "inicio_ms": 174580,
+      "fin_ms": 199900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 202136
+}

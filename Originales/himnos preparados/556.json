@@ -1,0 +1,43 @@
+{
+  "numero": 556,
+  "titulo": "Yo quiero siempre brillar",
+  "audio": "himnos audio/556YoQuieroSiempreBrillar.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Yo quiero siempre brillar,",
+        "siempre por Cristo brillar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en un mundo sin luz,",
+        "quiero ser de Jesús.",
+        "Yo quiero siempre brillar,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "siempre por Cristo brillar;",
+        "hasta su venida en luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

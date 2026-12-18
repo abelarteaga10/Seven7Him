@@ -1,0 +1,143 @@
+{
+  "numero": 513,
+  "titulo": "Honra al hombre de valor",
+  "audio": "himnos audio/513HonraAlHombreDeValor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Honra al hombre de valor,",
+        "pronto a obedecer"
+      ],
+      "inicio_ms": 26480,
+      "fin_ms": 32680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "el mandato del Señor,",
+        "tal cual lo fue Daniel."
+      ],
+      "inicio_ms": 32680,
+      "fin_ms": 39280
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A Daniel imita;",
+        "dalo a conocer;"
+      ],
+      "inicio_ms": 39280,
+      "fin_ms": 45680
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "muéstrate resuelto y firme,",
+        "aunque solo estés."
+      ],
+      "inicio_ms": 45680,
+      "fin_ms": 52980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Muchos yacen sin valor,",
+        "que pudieran ser"
+      ],
+      "inicio_ms": 52980,
+      "fin_ms": 59080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "nobles héroes del Señor,",
+        "tal cual lo fue Daniel."
+      ],
+      "inicio_ms": 59080,
+      "fin_ms": 65580
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A Daniel imita;",
+        "dalo a conocer;"
+      ],
+      "inicio_ms": 65580,
+      "fin_ms": 72080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "muéstrate resuelto y firme,",
+        "aunque solo estés."
+      ],
+      "inicio_ms": 72080,
+      "fin_ms": 79080
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Lucha en nombre del Señor",
+        "sin desfallecer."
+      ],
+      "inicio_ms": 79080,
+      "fin_ms": 85780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Sé en la lucha vencedor,",
+        "tal cual lo fue Daniel."
+      ],
+      "inicio_ms": 85780,
+      "fin_ms": 92180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A Daniel imita;",
+        "dalo a conocer;"
+      ],
+      "inicio_ms": 92180,
+      "fin_ms": 98380
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "muéstrate resuelto y firme,",
+        "aunque solo estés."
+      ],
+      "inicio_ms": 98380,
+      "fin_ms": 107100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 109140
+}

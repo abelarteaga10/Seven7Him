@@ -1,0 +1,91 @@
+{
+  "numero": 586,
+  "titulo": "En memoria de mí",
+  "audio": "himnos audio/586EnMemoriaDeM.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En memoria de mí, esto haced:",
+        "hoy comed este pan, con unción."
+      ],
+      "inicio_ms": 13180,
+      "fin_ms": 42780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En memoria de mí, todos bebed",
+        "la copa de comunión."
+      ],
+      "inicio_ms": 42780,
+      "fin_ms": 68380
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En memoria de mí, bien haced;",
+        "al enfermo sanad con amor.",
+        "En memoria de mí, doquiera vais"
+      ],
+      "inicio_ms": 68380,
+      "fin_ms": 90280
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "llevad consolación, paz y perdón.",
+        "Nuevo pacto hago hoy,",
+        "mi sangre y cuerpo os doy;"
+      ],
+      "inicio_ms": 90280,
+      "fin_ms": 108680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "ofrenda preciosa de salvación",
+        "y perdón eternal."
+      ],
+      "inicio_ms": 108680,
+      "fin_ms": 127280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En memoria de mí, que os améis",
+        "como yo, con amor fraternal.",
+        "En memoria de mí, amad a Dios"
+      ],
+      "inicio_ms": 127280,
+      "fin_ms": 154080
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "de corazón, amad a Dios, a Dios.",
+        "En memoria de mí."
+      ],
+      "inicio_ms": 154080,
+      "fin_ms": 183000
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 185104
+}

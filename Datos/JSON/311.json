@@ -1,0 +1,143 @@
+{
+  "numero": 311,
+  "titulo": "Cuando junte Jesús las naciones",
+  "audio": "himnos audio/311CuandoJunteJessLasNaciones.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuando junte Jesús las naciones",
+        "que ante él han de comparecer;"
+      ],
+      "inicio_ms": 19380,
+      "fin_ms": 29580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Cómo hemos de estar en el juicio,",
+        "el fallo del Juez al saber?"
+      ],
+      "inicio_ms": 29580,
+      "fin_ms": 39880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Juntará todo el trigo en su troje,",
+        "mas el viento el tamo esparcirá."
+      ],
+      "inicio_ms": 39880,
+      "fin_ms": 49980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Cómo hemos de estar en el juicio",
+        "del gran día que pronto vendrá?"
+      ],
+      "inicio_ms": 49980,
+      "fin_ms": 60280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Del Señor las palabras oiremos:",
+        "\"Bien hecho, mi buen siervo fiel\"?"
+      ],
+      "inicio_ms": 60280,
+      "fin_ms": 70480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿O temblando de espanto, seremos",
+        "borrados del libro por él?"
+      ],
+      "inicio_ms": 70480,
+      "fin_ms": 80680
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Juntará todo el trigo en su troje,",
+        "mas el viento el tamo esparcirá."
+      ],
+      "inicio_ms": 80680,
+      "fin_ms": 90680
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Cómo hemos de estar en el juicio",
+        "del gran día que pronto vendrá?"
+      ],
+      "inicio_ms": 90680,
+      "fin_ms": 100780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mirará complacido a sus hijos,",
+        "su sello en sus frentes verá;"
+      ],
+      "inicio_ms": 100780,
+      "fin_ms": 110580
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "mientras ellos de hinojos le adoren,",
+        "coronas de luz les pondrá."
+      ],
+      "inicio_ms": 110580,
+      "fin_ms": 120980
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Juntará todo el trigo en su troje,",
+        "mas el viento el tamo esparcirá."
+      ],
+      "inicio_ms": 120980,
+      "fin_ms": 130980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Cómo hemos de estar en el juicio",
+        "del gran día que pronto vendrá?"
+      ],
+      "inicio_ms": 130980,
+      "fin_ms": 143300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 144718
+}

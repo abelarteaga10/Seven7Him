@@ -1,0 +1,146 @@
+{
+  "numero": 571,
+  "titulo": "La historia de Cristo contemos",
+  "audio": "himnos audio/571LaHistoriaDeCristoContemos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "La historia de Cristo contemos,",
+        "que dará al mundo la luz;",
+        "la paz y el perdón anunciemos,"
+      ],
+      "inicio_ms": 10580,
+      "fin_ms": 25780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "comprados en cruenta cruz,",
+        "comprados en cruenta cruz."
+      ],
+      "inicio_ms": 25780,
+      "fin_ms": 35180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Rescatonos de las tinieblas,",
+        "disipó nuestra oscuridad;"
+      ],
+      "inicio_ms": 35180,
+      "fin_ms": 44280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "él nos salvó, nuestra paz compró,",
+        "nos dio luz y libertad."
+      ],
+      "inicio_ms": 44280,
+      "fin_ms": 55180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "La historia de Cristo daremos",
+        "al mortal que ignora su amor;",
+        "nos dio Dios al Hijo, diremos,"
+      ],
+      "inicio_ms": 55180,
+      "fin_ms": 70080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "hallamos en él favor,",
+        "hallamos en él favor."
+      ],
+      "inicio_ms": 70080,
+      "fin_ms": 79580
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Rescatonos de las tinieblas,",
+        "disipó nuestra oscuridad;"
+      ],
+      "inicio_ms": 79580,
+      "fin_ms": 88680
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "él nos salvó, nuestra paz compró,",
+        "nos dio luz y libertad."
+      ],
+      "inicio_ms": 88680,
+      "fin_ms": 99580
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "A Jesús todos confesaremos,",
+        "con sincero y fiel corazón;",
+        "sus méritos invocaremos,"
+      ],
+      "inicio_ms": 99580,
+      "fin_ms": 114280
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y Dios nos dará el perdón,",
+        "y Dios nos dará el perdón."
+      ],
+      "inicio_ms": 114280,
+      "fin_ms": 123980
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Rescatonos de las tinieblas,",
+        "disipó nuestra oscuridad;"
+      ],
+      "inicio_ms": 123980,
+      "fin_ms": 133680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "él nos salvó, nuestra paz compró,",
+        "nos dio luz y libertad."
+      ],
+      "inicio_ms": 133680,
+      "fin_ms": 147300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 148584
+}

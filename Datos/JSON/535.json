@@ -1,0 +1,83 @@
+{
+  "numero": 535,
+  "titulo": "Las faenas terminadas",
+  "audio": "himnos audio/535LasFaenasTerminadas.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Las faenas terminadas,",
+        "con el nocturnal telón",
+        "que de los celestes atrios"
+      ],
+      "inicio_ms": 12280,
+      "fin_ms": 28580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "ya desciende en bendición,",
+        "viene el sábado glorioso,",
+        "de lo alto el rico don."
+      ],
+      "inicio_ms": 28580,
+      "fin_ms": 45980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Depongamos toda carga,",
+        "toda cuita, todo afán;",
+        "y pidamos ante el Padre,"
+      ],
+      "inicio_ms": 45980,
+      "fin_ms": 62280
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "do sus hijos hoy están,",
+        "en el sábado glorioso,",
+        "el divino y vivo pan."
+      ],
+      "inicio_ms": 62280,
+      "fin_ms": 79880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Padre, tu favor concede;",
+        "por la noche guárdanos;",
+        "que sintamos tu presencia;"
+      ],
+      "inicio_ms": 79880,
+      "fin_ms": 96380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "con la luz despiértanos",
+        "en el sábado bendito,",
+        "tu preciado día, oh Dios."
+      ],
+      "inicio_ms": 96380,
+      "fin_ms": 113200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 116140
+}

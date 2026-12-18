@@ -1,0 +1,143 @@
+{
+  "numero": 254,
+  "titulo": "Anhelo ser limpio",
+  "audio": "himnos audio/254AnheloSerLimpio.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Anhelo ser limpio y completo, Jesús;",
+        "que mores en mi alma en tu fúlgida luz."
+      ],
+      "inicio_ms": 16080,
+      "fin_ms": 30480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mis ídolos rompe, los que antes amé.",
+        "¡Oh!, lávame y blanco cual nieve seré."
+      ],
+      "inicio_ms": 30480,
+      "fin_ms": 45380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Que solo así ser limpio podré.",
+        "¡Oh!, lávame tú, y cual nieve seré."
+      ],
+      "inicio_ms": 45380,
+      "fin_ms": 61980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Oh, mírame desde tu trono de amor!",
+        "Haz mi sacrificio completo, Señor."
+      ],
+      "inicio_ms": 61980,
+      "fin_ms": 76280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Te quiero rendir cuanto soy, cuanto sé.",
+        "Pues lávame y blanco cual nieve seré."
+      ],
+      "inicio_ms": 76280,
+      "fin_ms": 91280
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Que solo así ser limpio podré.",
+        "¡Oh!, lávame tú, y cual nieve seré."
+      ],
+      "inicio_ms": 91280,
+      "fin_ms": 107980
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Jesús, te suplico, postrado a tus pies,",
+        "tu propia, perfecta justicia me des."
+      ],
+      "inicio_ms": 107980,
+      "fin_ms": 122280
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tu sangre expiatoria, la veo por fe.",
+        "¡Oh!, lávame y blanco cual nieve seré."
+      ],
+      "inicio_ms": 122280,
+      "fin_ms": 137280
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Que solo así ser limpio podré.",
+        "¡Oh!, lávame tú, y cual nieve seré."
+      ],
+      "inicio_ms": 137280,
+      "fin_ms": 154180
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Ve cómo paciente te espero aquí.",
+        "Un corazón nuevo pon dentro de mí."
+      ],
+      "inicio_ms": 154180,
+      "fin_ms": 168780
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Jamás rechazaste al que a ti fue.",
+        "Pues lávame y blanco cual nieve seré."
+      ],
+      "inicio_ms": 168780,
+      "fin_ms": 183780
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Que solo así ser limpio podré.",
+        "¡Oh!, lávame tú, y cual nieve seré."
+      ],
+      "inicio_ms": 183780,
+      "fin_ms": 200900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 203598
+}

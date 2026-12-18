@@ -1,0 +1,77 @@
+{
+  "numero": 523,
+  "titulo": "Los sabios dan su ciencia",
+  "audio": "himnos audio/523LosSabiosDanSuCiencia.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Los sabios dan su ciencia, los ricos plenitud,",
+        "algunos dan sus fuerzas y otros su salud."
+      ],
+      "inicio_ms": 11380,
+      "fin_ms": 31780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Nosotros no tenemos riquezas ni poder;",
+        "deseamos ofrendarle, ¿qué vamos a traer?"
+      ],
+      "inicio_ms": 31780,
+      "fin_ms": 53480
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El corazón amante, las alabanzas mil,",
+        "y ser perseverantes al ir en pos de él."
+      ],
+      "inicio_ms": 53480,
+      "fin_ms": 74080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Son estos los tesoros que damos al Señor,",
+        "sus hijos más humildes con todo nuestro amor."
+      ],
+      "inicio_ms": 74080,
+      "fin_ms": 96380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y todos los deberes que nos confiaron hoy",
+        "haremos con esfuerzo para agradar a Dios."
+      ],
+      "inicio_ms": 96380,
+      "fin_ms": 116080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Así son los tesoros que damos al gran Rey",
+        "los grandes y pequeños de su preciosa grey."
+      ],
+      "inicio_ms": 116080,
+      "fin_ms": 141200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 143308
+}

@@ -1,0 +1,141 @@
+{
+  "numero": 509,
+  "titulo": "¡Firmes! ¡Fuertes!",
+  "audio": "himnos audio/509firmesfuertes.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Siervos de Jesús, hombres de verdad,",
+        "guardas del deber, somos, sí;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "libres de maldad, ricos en bondad,",
+        "fieles en la lid seremos, sí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Firmes! ¡Fuertes! Alcen la bandera,",
+        "grande, noble emblema del deber."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Prontos! ¡Bravos! Pasen la consigna,",
+        "marchen todos, vamos a vencer."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuán hermosos son los que sin temor,",
+        "listos, al llamar del clarín,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "luchan con valor, sufren sin cesar;",
+        "guardas del deber hasta el fin."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Firmes! ¡Fuertes! Alcen la bandera,",
+        "grande, noble emblema del deber."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Prontos! ¡Bravos! Pasen la consigna,",
+        "marchen todos, vamos a vencer."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Nuestro Capitán es ya vencedor,",
+        "él nos redimió por su cruz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Guardas del deber, él nos da poder,",
+        "él nos guiará hasta la luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Firmes! ¡Fuertes! Alcen la bandera,",
+        "grande, noble emblema del deber."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Prontos! ¡Bravos! Pasen la consigna,",
+        "marchen todos, vamos a vencer."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

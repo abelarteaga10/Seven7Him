@@ -1,0 +1,153 @@
+{
+  "numero": 400,
+  "titulo": "Castillo fuerte es nuestro Dios",
+  "audio": "himnos audio/400CastilloFuerteEsNuestroDios.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Castillo fuerte es nuestro Dios;",
+        "defensa y buen escudo.",
+        "Con su poder nos librará"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en este trance agudo.",
+        "Con furia y con afán",
+        "acósanos Satán."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Por armas deja ver",
+        "astucia y gran poder;",
+        "cual él no hay en la tierra."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Luchar aquí sin el Señor,",
+        "cuán vano hubiera sido.",
+        "Mas por nosotros pugnará"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "de Dios el Escogido.",
+        "¿Sabéis quién es? Jesús,",
+        "el que venció en la cruz;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Señor de Sebaoth,",
+        "omnipotente Dios,",
+        "él triunfa en la batalla."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Aun cuando estén demonios mil",
+        "prontos a devorarnos,",
+        "no temeremos, porque Dios"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "vendrá a defendernos.",
+        "Que muestre su vigor",
+        "Satán, y su furor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "dañarnos no podrá,",
+        "pues condenado está",
+        "por la Palabra santa."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Sin destruir la dejará,",
+        "aunque mal de su grado:",
+        "es la Palabra del Señor"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "que lucha a nuestro lado.",
+        "Si llevan con furor",
+        "los bienes, vida, honor,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "no habremos de temer;",
+        "todo ha de perecer,",
+        "de Dios el reino queda."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "numero": 290,
+  "titulo": "Fuente de la vida eterna",
+  "audio": "himnos audio/290FuenteDeLaVidaEterna.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Fuente de la vida eterna y de toda bendición,",
+        "ensalzar tu gracia tierna debe todo corazón."
+      ],
+      "inicio_ms": 12580,
+      "fin_ms": 33280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tu piedad inagotable se deleita en perdonar;",
+        "solo tú eres adorable; gloria a ti debemos dar."
+      ],
+      "inicio_ms": 33280,
+      "fin_ms": 55580
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "De los cánticos celestes te quisiéramos cantar,",
+        "entonados por las huestes que viniste a rescatar."
+      ],
+      "inicio_ms": 55580,
+      "fin_ms": 76080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "De los cielos descendiste porque nos tuviste amor;",
+        "tierno te compadeciste y nos diste tu favor."
+      ],
+      "inicio_ms": 76080,
+      "fin_ms": 98880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Toma nuestros corazones, llénalos de tu verdad,",
+        "de tu Espíritu los dones, y de toda santidad."
+      ],
+      "inicio_ms": 98880,
+      "fin_ms": 120580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Guíanos en la obediencia, humildad, amor y fe;",
+        "nos ampare tu clemencia; Salvador, propicio sé."
+      ],
+      "inicio_ms": 120580,
+      "fin_ms": 144200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 145972
+}

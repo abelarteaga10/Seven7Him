@@ -1,0 +1,187 @@
+{
+  "numero": 107,
+  "titulo": "Canto el gran amor",
+  "audio": "himnos audio/107CantoElGranAmor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Canto el gran amor de Aquel",
+        "que primero a mí me amó,"
+      ],
+      "inicio_ms": 13180,
+      "fin_ms": 24380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "pues dejó la gloria allá",
+        "y en el Gólgota murió."
+      ],
+      "inicio_ms": 24380,
+      "fin_ms": 34580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tal amor ensalzaré,",
+        "alabando al que murió"
+      ],
+      "inicio_ms": 34580,
+      "fin_ms": 45280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "inmolado para que",
+        "vida eterna tenga yo."
+      ],
+      "inicio_ms": 45280,
+      "fin_ms": 57880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Antes que llorara yo,",
+        "ya por mí lloraba él;"
+      ],
+      "inicio_ms": 57880,
+      "fin_ms": 66580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y antes que supiera orar,",
+        "él por mí gustó la hiel."
+      ],
+      "inicio_ms": 66580,
+      "fin_ms": 78680
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tal amor ensalzaré,",
+        "alabando al que murió"
+      ],
+      "inicio_ms": 78680,
+      "fin_ms": 89180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "inmolado para que",
+        "vida eterna tenga yo."
+      ],
+      "inicio_ms": 89180,
+      "fin_ms": 101480
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Este mundo nunca vio",
+        "tan profundo y santo amor,"
+      ],
+      "inicio_ms": 101480,
+      "fin_ms": 112480
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "que del mal me rescató",
+        "aliviando mi dolor."
+      ],
+      "inicio_ms": 112480,
+      "fin_ms": 122680
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tal amor ensalzaré,",
+        "alabando al que murió"
+      ],
+      "inicio_ms": 122680,
+      "fin_ms": 133280
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "inmolado para que",
+        "vida eterna tenga yo."
+      ],
+      "inicio_ms": 133280,
+      "fin_ms": 145280
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Nada bueno se halla en mí.",
+        "¿Cómo puedes tanto amar?"
+      ],
+      "inicio_ms": 145280,
+      "fin_ms": 155880
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Yo, Señor, me rindo a ti;",
+        "hazme, pues, mi amor mostrar."
+      ],
+      "inicio_ms": 155880,
+      "fin_ms": 166680
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tal amor ensalzaré,",
+        "alabando al que murió"
+      ],
+      "inicio_ms": 166680,
+      "fin_ms": 177280
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "inmolado para que",
+        "vida eterna tenga yo."
+      ],
+      "inicio_ms": 177280,
+      "fin_ms": 190900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 193254
+}

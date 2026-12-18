@@ -1,0 +1,81 @@
+{
+  "numero": 495,
+  "titulo": "Mi deber",
+  "audio": "himnos audio/495MiDeber.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Amar a alguien con más intenso amor,",
+        "y hoy guiar al que errante va;",
+        "orar con noble pensamiento a Dios"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y un dulce sonreír,",
+        "hasta el atardecer,",
+        "es mi deber."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Buscar verdad cual ciego busca luz;",
+        "hacer mejor desde el amanecer;",
+        "cuidar mi corazón para Jesús;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y a su divina voz,",
+        "si llama, responder,",
+        "es mi deber."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Luego, al comparecer ante él allí,",
+        "cuando acabada aquí mi obra esté,",
+        "le rendiré homenaje a sus pies,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "dentro de la ciudad,",
+        "donde él coronará",
+        "mi gran deber."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

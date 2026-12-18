@@ -1,0 +1,99 @@
+{
+  "numero": 430,
+  "titulo": "Solo no estoy",
+  "audio": "himnos audio/430SoloNoEstoy.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Solo no estoy, pues Cristo me acompaña",
+        "por todas partes donde quiera voy."
+      ],
+      "inicio_ms": 16380,
+      "fin_ms": 30580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mi corazón se alegra con su gracia:",
+        "a cuantos quieran él les da su amor."
+      ],
+      "inicio_ms": 30580,
+      "fin_ms": 46780
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Solo no estoy, Jesús está a mi lado;",
+        "en él hallé amigo sin igual."
+      ],
+      "inicio_ms": 46780,
+      "fin_ms": 58280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "De tal amigo apoyo y guía tengo;",
+        "solo no estoy, Jesús conmigo está."
+      ],
+      "inicio_ms": 58280,
+      "fin_ms": 71980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Solo no estoy, incluso en la tormenta,",
+        "cuando me acosan vientos de aflicción."
+      ],
+      "inicio_ms": 71980,
+      "fin_ms": 87380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Seguro estoy pues sé que va conmigo",
+        "y en sus brazos él me llevará."
+      ],
+      "inicio_ms": 87380,
+      "fin_ms": 102480
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Solo no estoy, Jesús está a mi lado;",
+        "en él hallé amigo sin igual."
+      ],
+      "inicio_ms": 102480,
+      "fin_ms": 114380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "De tal amigo apoyo y guía tengo;",
+        "solo no estoy, Jesús conmigo está."
+      ],
+      "inicio_ms": 114380,
+      "fin_ms": 139000
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 147801
+}

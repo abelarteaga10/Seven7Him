@@ -1,0 +1,113 @@
+{
+  "numero": 16,
+  "titulo": "A nuestro Padre Dios",
+  "audio": "himnos audio/016ANuestroPadreDios.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A nuestro Padre Dios",
+        "alcemos nuestra voz."
+      ],
+      "inicio_ms": 11180,
+      "fin_ms": 21280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Gloria a él!",
+        "Tal fue su amor que dio",
+        "al Hijo que murió,"
+      ],
+      "inicio_ms": 21280,
+      "fin_ms": 36380
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en quien confío yo.",
+        "¡Gloria a él!"
+      ],
+      "inicio_ms": 36380,
+      "fin_ms": 47080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "A nuestro Salvador",
+        "demos con fe loor."
+      ],
+      "inicio_ms": 47080,
+      "fin_ms": 56980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Gloria a él!",
+        "Su sangre derramó;",
+        "con ella me lavó;"
+      ],
+      "inicio_ms": 56980,
+      "fin_ms": 71880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y el cielo me abrió.",
+        "¡Gloria a él!"
+      ],
+      "inicio_ms": 71880,
+      "fin_ms": 82580
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Espíritu de Dios,",
+        "elevo a ti mi voz."
+      ],
+      "inicio_ms": 82580,
+      "fin_ms": 92680
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Gloria a ti!",
+        "Con celestial fulgor",
+        "me muestras el amor"
+      ],
+      "inicio_ms": 92680,
+      "fin_ms": 107480
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "de Cristo, mi Señor.",
+        "¡Gloria a ti!"
+      ],
+      "inicio_ms": 107480,
+      "fin_ms": 119800
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 122305
+}

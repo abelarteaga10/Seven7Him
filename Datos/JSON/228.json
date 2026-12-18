@@ -1,0 +1,35 @@
+{
+  "numero": 228,
+  "titulo": "Me buscaréis y me hallaréis",
+  "audio": "himnos audio/228MeBuscarisYMeHallaris.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Me buscaréis y me hallaréis,",
+        "porque me buscaréis",
+        "de todo vuestro corazón."
+      ],
+      "inicio_ms": 19780,
+      "fin_ms": 47480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Me buscaréis y me hallaréis,",
+        "porque me buscaréis",
+        "de todo corazón."
+      ],
+      "inicio_ms": 47480,
+      "fin_ms": 69100
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 70217
+}

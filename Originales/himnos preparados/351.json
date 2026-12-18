@@ -1,0 +1,75 @@
+{
+  "numero": 351,
+  "titulo": "Yo tengo gozo",
+  "audio": "himnos audio/351YoTengoGozo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Yo tengo gozo, gozo, en mi corazón;",
+        "en mi corazón, en mi corazón;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "yo tenso gozo, gozo en mi corazón.",
+        "¡Gloria sea a nuestro Dios!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Yo tengo gozo, paz y alegría en mi corazón;",
+        "en mi corazón, en mi corazón;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "yo tenso gozo, paz y alegría en mi corazón.",
+        "¡Gloria sea a nuestro Dios!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Yo tengo a Cristo, a Cristo en mi corazón;",
+        "en mi corazón; en mi corazón;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "yo tengo a Cristo, a Cristo en mi corazón.",
+        "¡Gloria sea a nuestro Dios!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

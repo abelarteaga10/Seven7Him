@@ -1,0 +1,75 @@
+{
+  "numero": 66,
+  "titulo": "¿Sabes cuántos?",
+  "audio": "himnos audio/066sabesCuntos.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Sabes cuántos claros astros dan al cielo su fulgor?",
+        "¿Sabes cuántas nubes bellas van del mundo alrededor?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Solo Dios los ha contado y ninguno le ha faltado.",
+        "Entre todos ¿cuántos son? Entre todos ¿cuántos son?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Sabes cuántas mariposas jugueteando al sol están?",
+        "¿Sabes cuántos pececitos en el agua saltos dan?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Dios a todos ha creado, de la vida el gozo ha dado,",
+        "para disfrutar su don, para disfrutar su don."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¿Sabes cuántos tiernos niños con el sol despertarán?",
+        "¿Sabes cuántas son las madres que su sueño velarán?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dios, que a todos ha otorgado su placer y buen agrado,",
+        "te conoce y te ama a ti, te conoce y te ama a ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "numero": 174,
+  "titulo": "Mira los hitos",
+  "audio": "himnos audio/174MiraLosHitos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mira los hitos de la humanidad,",
+        "mira los hitos, su continuidad."
+      ],
+      "inicio_ms": 12480,
+      "fin_ms": 22780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuatro imperios han pasado ya,",
+        "y desde ahora mira el porvenir."
+      ],
+      "inicio_ms": 22780,
+      "fin_ms": 32980
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mira los hitos, proféticas señales,",
+        "del gran mensaje dado a Daniel."
+      ],
+      "inicio_ms": 32980,
+      "fin_ms": 43180
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mira los hitos, proféticas señales,",
+        "de aquel profeta fiel."
+      ],
+      "inicio_ms": 43180,
+      "fin_ms": 55680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "De Babilonia gran reinado vio,",
+        "luego el persa su lugar quitó."
+      ],
+      "inicio_ms": 55680,
+      "fin_ms": 65880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Después, los griegos, Roma imperial",
+        "y las naciones de la actualidad."
+      ],
+      "inicio_ms": 65880,
+      "fin_ms": 76280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mira los hitos, proféticas señales,",
+        "del gran mensaje dado a Daniel."
+      ],
+      "inicio_ms": 76280,
+      "fin_ms": 86580
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mira los hitos, proféticas señales,",
+        "de aquel profeta fiel."
+      ],
+      "inicio_ms": 86580,
+      "fin_ms": 98980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La Roca eterna desmenuzará",
+        "todos los reinos de la humanidad."
+      ],
+      "inicio_ms": 98980,
+      "fin_ms": 109180
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y Jesucristo establecerá",
+        "su reino eterno, nuestra heredad."
+      ],
+      "inicio_ms": 109180,
+      "fin_ms": 119580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mira los hitos, proféticas señales,",
+        "del gran mensaje dado a Daniel."
+      ],
+      "inicio_ms": 119580,
+      "fin_ms": 129680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mira los hitos, proféticas señales,",
+        "de aquel profeta fiel."
+      ],
+      "inicio_ms": 129680,
+      "fin_ms": 145700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 148219
+}

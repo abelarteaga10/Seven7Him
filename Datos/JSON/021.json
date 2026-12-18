@@ -1,0 +1,45 @@
+{
+  "numero": 21,
+  "titulo": "Gloria sea al Padre",
+  "audio": "himnos audio/021GloriaSeaElPadre.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Gloria sea al Padre",
+        "y al Hijo Dios"
+      ],
+      "inicio_ms": 10980,
+      "fin_ms": 20480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y al Santo Espíritu.",
+        "Como eran al principio,",
+        "son hoy y serán por siempre."
+      ],
+      "inicio_ms": 20480,
+      "fin_ms": 39580
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Gloria sin fin!",
+        "Amén, amén."
+      ],
+      "inicio_ms": 39580,
+      "fin_ms": 52000
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 54753
+}

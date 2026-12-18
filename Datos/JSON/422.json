@@ -1,0 +1,99 @@
+{
+  "numero": 422,
+  "titulo": "Nada puede ya faltarme",
+  "audio": "himnos audio/422NadaPuedeYaFaltarme.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Nada puede ya faltarme, porque Dios mis pasos guía",
+        "a la tierra saludable, en divinos frutos rica."
+      ],
+      "inicio_ms": 12380,
+      "fin_ms": 32580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dulce néctar de reposo son sus aguas cristalinas;",
+        "ellas dan salud al alma y la llenan de delicias."
+      ],
+      "inicio_ms": 32580,
+      "fin_ms": 52980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Por la senda me conduce confortando el alma mía,",
+        "por amor a su gran nombre, fuente viva de justicia."
+      ],
+      "inicio_ms": 52980,
+      "fin_ms": 71780
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando el tenebroso valle cruce de la muerte fría,",
+        "no tendré temor alguno siendo Dios el que me guía."
+      ],
+      "inicio_ms": 71780,
+      "fin_ms": 92380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Con su vara y su cayado me dará consuelo y vida,",
+        "y ante los que me persiguen mesa me pondrá, surtida."
+      ],
+      "inicio_ms": 92380,
+      "fin_ms": 111680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Con el bálsamo divino da alivio a toda herida,",
+        "y rebosa ya la copa que me colma de alegría."
+      ],
+      "inicio_ms": 111680,
+      "fin_ms": 131680
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "La misericordia santa seguirá la senda mía,",
+        "y de Dios en las mansiones moraré por largos días."
+      ],
+      "inicio_ms": 131680,
+      "fin_ms": 151080
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Nada puede ya faltarme porque Dios mis pasos guía;",
+        "él es mi Pastor amante, con ternura, fiel me cuida."
+      ],
+      "inicio_ms": 151080,
+      "fin_ms": 173500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 175804
+}

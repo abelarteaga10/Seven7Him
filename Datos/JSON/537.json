@@ -1,0 +1,103 @@
+{
+  "numero": 537,
+  "titulo": "Sábado santo",
+  "audio": "himnos audio/537SbadoSanto.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sábado santo de Jehová",
+        "es este día de solaz.",
+        "En él adoro al Hacedor,"
+      ],
+      "inicio_ms": 16280,
+      "fin_ms": 39580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y halla mi alma así la paz,",
+        "y halla mi alma así la paz."
+      ],
+      "inicio_ms": 39580,
+      "fin_ms": 55980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Todas sus horas santas son;",
+        "nunca las vivo para mí,",
+        "y nada vil perturba así"
+      ],
+      "inicio_ms": 55980,
+      "fin_ms": 78580
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "mi comunión feliz con Dios,",
+        "mi comunión feliz con Dios."
+      ],
+      "inicio_ms": 78580,
+      "fin_ms": 94880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Esta delicia semanal",
+        "es anticipo aquí de Sion;",
+        "me acerca al trono celestial"
+      ],
+      "inicio_ms": 94880,
+      "fin_ms": 119780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "al alentar mi devoción,",
+        "al alentar mi devoción."
+      ],
+      "inicio_ms": 119780,
+      "fin_ms": 134380
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Todo pesar olvido hoy;",
+        "dejo también mi cruel afán.",
+        "Del sábado es autor Jesús:"
+      ],
+      "inicio_ms": 134380,
+      "fin_ms": 156680
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "ríndole entonces culto a él,",
+        "ríndole entonces culto a él."
+      ],
+      "inicio_ms": 156680,
+      "fin_ms": 182900
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 186253
+}

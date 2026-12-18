@@ -1,0 +1,187 @@
+{
+  "numero": 494,
+  "titulo": "Cerca un alma agobiada está",
+  "audio": "himnos audio/494CercaUnAlmaAgobiadaEst.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cerca un alma agobiada está,",
+        "ve y ayúdala hoy;"
+      ],
+      "inicio_ms": 16080,
+      "fin_ms": 25480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "hazle algún acto de pura amistad,",
+        "ve y ayúdala hoy."
+      ],
+      "inicio_ms": 25480,
+      "fin_ms": 34180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ve y ayúdale hoy.",
+        "No tardes, mas di: \"Ya voy\"."
+      ],
+      "inicio_ms": 34180,
+      "fin_ms": 41280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al débil sé escudo y viste al desnudo.",
+        "¡Oh, ve y ayúdale hoy!"
+      ],
+      "inicio_ms": 41280,
+      "fin_ms": 53680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Ves a un vecino sin fuerza y valor?",
+        "Ve y ayúdale hoy;"
+      ],
+      "inicio_ms": 53680,
+      "fin_ms": 62780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "habla a su oído palabras de amor,",
+        "ve y ayúdale hoy."
+      ],
+      "inicio_ms": 62780,
+      "fin_ms": 71580
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ve y ayúdale hoy.",
+        "No tardes, mas di: \"Ya voy\"."
+      ],
+      "inicio_ms": 71580,
+      "fin_ms": 80080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al débil sé escudo y viste al desnudo.",
+        "¡Oh, ve y ayúdale hoy!"
+      ],
+      "inicio_ms": 80080,
+      "fin_ms": 90680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¿Otro confronta una cruel tentación?",
+        "Ve y ayúdale hoy;"
+      ],
+      "inicio_ms": 90680,
+      "fin_ms": 99780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "clama al Señor en ferviente oración,",
+        "ve y ayúdale hoy."
+      ],
+      "inicio_ms": 99780,
+      "fin_ms": 108580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ve y ayúdale hoy.",
+        "No tardes, mas di: \"Ya voy\"."
+      ],
+      "inicio_ms": 108580,
+      "fin_ms": 117280
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al débil sé escudo y viste al desnudo.",
+        "¡Oh, ve y ayúdale hoy!"
+      ],
+      "inicio_ms": 117280,
+      "fin_ms": 127880
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Hay quien ya busca el camino del bien.",
+        "Ve y ayúdale hoy."
+      ],
+      "inicio_ms": 127880,
+      "fin_ms": 136780
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Di con la Esposa y Espíritu: \"Ven\".",
+        "Ve y ayúdale hoy."
+      ],
+      "inicio_ms": 136780,
+      "fin_ms": 146780
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ve y ayúdale hoy.",
+        "No tardes, mas di: \"Ya voy\"."
+      ],
+      "inicio_ms": 146780,
+      "fin_ms": 154280
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al débil sé escudo y viste al desnudo.",
+        "¡Oh, ve y ayúdale hoy!"
+      ],
+      "inicio_ms": 154280,
+      "fin_ms": 169400
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 171416
+}

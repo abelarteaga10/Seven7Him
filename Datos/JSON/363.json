@@ -1,0 +1,187 @@
+{
+  "numero": 363,
+  "titulo": "Hay un canto nuevo en mi ser",
+  "audio": "himnos audio/363HayUnCantoNuevoEnMiSer.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hay un canto nuevo en mi ser,",
+        "es la voz de mi Jesús;"
+      ],
+      "inicio_ms": 10380,
+      "fin_ms": 20580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que me infunde dulce paz y amor,",
+        "al andar yo en su luz."
+      ],
+      "inicio_ms": 20580,
+      "fin_ms": 29480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, Cristo, Cristo,",
+        "nombre sin igual;"
+      ],
+      "inicio_ms": 29480,
+      "fin_ms": 40980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "llene siempre mi alma",
+        "esa nota celestial."
+      ],
+      "inicio_ms": 40980,
+      "fin_ms": 51080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Él me da su gracia celestial,",
+        "al cumplir su voluntad;"
+      ],
+      "inicio_ms": 51080,
+      "fin_ms": 61280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "de su trono fluyen cual raudal,",
+        "las riquezas de bondad."
+      ],
+      "inicio_ms": 61280,
+      "fin_ms": 71380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, Cristo, Cristo,",
+        "nombre sin igual;"
+      ],
+      "inicio_ms": 71380,
+      "fin_ms": 81580
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "llene siempre mi alma",
+        "esa nota celestial."
+      ],
+      "inicio_ms": 81580,
+      "fin_ms": 91680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Muchas pruebas debo soportar",
+        "pero Cristo me guiará;"
+      ],
+      "inicio_ms": 91680,
+      "fin_ms": 101880
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y a mí por fe me toca andar,",
+        "su amor me sostendrá."
+      ],
+      "inicio_ms": 101880,
+      "fin_ms": 112580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, Cristo, Cristo,",
+        "nombre sin igual;"
+      ],
+      "inicio_ms": 112580,
+      "fin_ms": 122180
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "llene siempre mi alma",
+        "esa nota celestial."
+      ],
+      "inicio_ms": 122180,
+      "fin_ms": 132280
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cristo en las nubes volverá,",
+        "a llevarme al hogar;"
+      ],
+      "inicio_ms": 132280,
+      "fin_ms": 142380
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "para siempre mi alma gozará,",
+        "porque en Cristo supe fiar."
+      ],
+      "inicio_ms": 142380,
+      "fin_ms": 152680
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, Cristo, Cristo,",
+        "nombre sin igual;"
+      ],
+      "inicio_ms": 152680,
+      "fin_ms": 162780
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "llene siempre mi alma",
+        "esa nota celestial."
+      ],
+      "inicio_ms": 162780,
+      "fin_ms": 173600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 176065
+}

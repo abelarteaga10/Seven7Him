@@ -1,0 +1,143 @@
+{
+  "numero": 566,
+  "titulo": "Centinelas del Maestro",
+  "audio": "himnos audio/566CentinelasDelMaestro.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Centinelas del Maestro,",
+        "por doquiera pregonad"
+      ],
+      "inicio_ms": 20580,
+      "fin_ms": 32980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "de la cruz las buenas nuevas,",
+        "de Jesús y su bondad."
+      ],
+      "inicio_ms": 32980,
+      "fin_ms": 42880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Centinelas del Maestro,",
+        "la trompeta haced oír;"
+      ],
+      "inicio_ms": 42880,
+      "fin_ms": 58380
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y que el hombre que la escuche,",
+        "vida pueda recibir."
+      ],
+      "inicio_ms": 58380,
+      "fin_ms": 72480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Por la cima de los montes",
+        "por los valles, por el mar,"
+      ],
+      "inicio_ms": 72480,
+      "fin_ms": 85380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "por doquier el evangelio",
+        "hoy os toca proclamar."
+      ],
+      "inicio_ms": 85380,
+      "fin_ms": 98180
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Centinelas del Maestro,",
+        "la trompeta haced oír;"
+      ],
+      "inicio_ms": 98180,
+      "fin_ms": 110780
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y que el hombre que la escuche,",
+        "vida pueda recibir."
+      ],
+      "inicio_ms": 110780,
+      "fin_ms": 124880
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "A los antros del pecado,",
+        "dondequiera haya aflicción,"
+      ],
+      "inicio_ms": 124880,
+      "fin_ms": 135180
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "id con las alegres nuevas",
+        "de la plena redención."
+      ],
+      "inicio_ms": 135180,
+      "fin_ms": 146980
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Centinelas del Maestro,",
+        "la trompeta haced oír;"
+      ],
+      "inicio_ms": 146980,
+      "fin_ms": 155480
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y que el hombre que la escuche,",
+        "vida pueda recibir."
+      ],
+      "inicio_ms": 155480,
+      "fin_ms": 168000
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 170109
+}

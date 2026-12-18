@@ -1,0 +1,75 @@
+{
+  "numero": 146,
+  "titulo": "Ni en la tierra",
+  "audio": "himnos audio/146NiEnLaTierra.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ni en la tierra ni en el cielo",
+        "nombre hay como el de Jesús;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "sobre todo siempre reina,",
+        "él es solo eterna luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Es Jesús mi gran sustento,",
+        "Pan divino y celestial;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "de mis dichas y mi gozo,",
+        "es el rico manantial."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Infinita es su ternura.",
+        "¿Quién la puede agotar?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Con los ángeles, hoy quiero",
+        "su grandeza pregonar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

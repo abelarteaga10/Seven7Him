@@ -1,0 +1,187 @@
+{
+  "numero": 162,
+  "titulo": "En presencia estar de Cristo",
+  "audio": "himnos audio/162EnPresenciaEstarDeCristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En presencia estar de Cristo,",
+        "ver su rostro, ¿qué será,"
+      ],
+      "inicio_ms": 29180,
+      "fin_ms": 41780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "cuando al fin, en pleno gozo,",
+        "mi alma le contemplará?"
+      ],
+      "inicio_ms": 41780,
+      "fin_ms": 54380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cara a cara espero verle",
+        "cuando venga en gloria y luz;"
+      ],
+      "inicio_ms": 54380,
+      "fin_ms": 67080
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cara a cara allá en el cielo",
+        "he de ver a mi Jesús."
+      ],
+      "inicio_ms": 67080,
+      "fin_ms": 84280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Solo tras oscuro velo",
+        "hoy lo puedo aquí mirar,"
+      ],
+      "inicio_ms": 84280,
+      "fin_ms": 97080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "pero pronto viene el día",
+        "que su gloria ha de mostrar."
+      ],
+      "inicio_ms": 97080,
+      "fin_ms": 109680
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cara a cara espero verle",
+        "cuando venga en gloria y luz;"
+      ],
+      "inicio_ms": 109680,
+      "fin_ms": 122280
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cara a cara allá en el cielo",
+        "he de ver a mi Jesús."
+      ],
+      "inicio_ms": 122280,
+      "fin_ms": 139580
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Cuánto gozo habrá con Cristo",
+        "cuando no haya más dolor,"
+      ],
+      "inicio_ms": 139580,
+      "fin_ms": 152380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "cuando cesen los peligros",
+        "al abrigo de su amor!"
+      ],
+      "inicio_ms": 152380,
+      "fin_ms": 165580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cara a cara espero verle",
+        "cuando venga en gloria y luz;"
+      ],
+      "inicio_ms": 165580,
+      "fin_ms": 177580
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cara a cara allá en el cielo",
+        "he de ver a mi Jesús."
+      ],
+      "inicio_ms": 177580,
+      "fin_ms": 195680
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cara a cara, ¡cuán glorioso",
+        "ha de ser así vivir,"
+      ],
+      "inicio_ms": 195680,
+      "fin_ms": 207580
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "ver el rostro de quien quiso",
+        "nuestras almas redimir!"
+      ],
+      "inicio_ms": 207580,
+      "fin_ms": 220280
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cara a cara espero verle",
+        "cuando venga en gloria y luz;"
+      ],
+      "inicio_ms": 220280,
+      "fin_ms": 232980
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cara a cara allá en el cielo",
+        "he de ver a mi Jesús."
+      ],
+      "inicio_ms": 232980,
+      "fin_ms": 253200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 255582
+}

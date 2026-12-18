@@ -1,0 +1,77 @@
+{
+  "numero": 28,
+  "titulo": "Tu pueblo jubiloso",
+  "audio": "himnos audio/028TuPuebloJubiloso.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tu pueblo jubiloso se acerca a ti, Señor,",
+        "y con triunfantes voces hoy canta tu loor;"
+      ],
+      "inicio_ms": 24880,
+      "fin_ms": 47680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "por todas tus bondades que das en plenitud,",
+        "tu pueblo humildemente te expresa gratitud."
+      ],
+      "inicio_ms": 47680,
+      "fin_ms": 71980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Aunque el humano nunca te pueda aquí palpar,",
+        "tú siempre con los tuyos has prometido estar;"
+      ],
+      "inicio_ms": 71980,
+      "fin_ms": 93980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "los cielos te revelan, Rey nuestro y Creador,",
+        "sentimos tu presencia en nuestro ser, Señor."
+      ],
+      "inicio_ms": 93980,
+      "fin_ms": 117480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Oh, Cristo!, te adoramos, te damos nuestro amor;",
+        "¡oh!, llena nuestras vidas de fuerza, fe y valor;"
+      ],
+      "inicio_ms": 117480,
+      "fin_ms": 140380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "impártanos tu gracia la vida celestial;",
+        "que siempre te rindamos adoración leal."
+      ],
+      "inicio_ms": 140380,
+      "fin_ms": 168000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 171259
+}

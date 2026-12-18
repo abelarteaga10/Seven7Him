@@ -1,0 +1,113 @@
+{
+  "numero": 310,
+  "titulo": "Cristo, centro de mi vida",
+  "audio": "himnos audio/310CristoCentroDeMiVida.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo, centro de mi vida,",
+        "Salvador en aflicción;"
+      ],
+      "inicio_ms": 31726,
+      "fin_ms": 38306
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "nadie viene a ti en vano,",
+        "tu paciencia es sin fin."
+      ],
+      "inicio_ms": 38306,
+      "fin_ms": 45079
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Del abismo líbrame,",
+        "a tu lado quiero estar",
+        "y por la eternidad alabarte sin cesar."
+      ],
+      "inicio_ms": 45079,
+      "fin_ms": 68601
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo, Redentor eterno,",
+        "limpia nuestro corazón;"
+      ],
+      "inicio_ms": 68601,
+      "fin_ms": 74617
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que podamos perdonarnos,",
+        "las ofensas olvidar."
+      ],
+      "inicio_ms": 74617,
+      "fin_ms": 80254
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Del abismo líbrame,",
+        "a tu lado quiero estar",
+        "y por la eternidad alabarte sin cesar."
+      ],
+      "inicio_ms": 80254,
+      "fin_ms": 104801
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cristo, sobre todo reinas,",
+        "eternal es tu poder."
+      ],
+      "inicio_ms": 104801,
+      "fin_ms": 111404
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Infinita es tu gracia",
+        "para todo pecador."
+      ],
+      "inicio_ms": 111404,
+      "fin_ms": 117023
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Del abismo líbrame,",
+        "a tu lado quiero estar",
+        "y por la eternidad alabarte sin cesar."
+      ],
+      "inicio_ms": 117023,
+      "fin_ms": 138737
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 141531
+}

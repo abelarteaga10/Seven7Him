@@ -1,0 +1,143 @@
+{
+  "numero": 562,
+  "titulo": "Esparcid la luz de Cristo",
+  "audio": "himnos audio/562EsparcidLaLuzDeCristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Esparcid la luz de Cristo",
+        "en la densa oscuridad."
+      ],
+      "inicio_ms": 10380,
+      "fin_ms": 18680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Alumbrad a quien no ha visto",
+        "más que el mundo de maldad."
+      ],
+      "inicio_ms": 18680,
+      "fin_ms": 27480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Esparcid la luz de Cristo,",
+        "dad las nuevas de la cruz,"
+      ],
+      "inicio_ms": 27480,
+      "fin_ms": 37280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "pues hay muchos que no han visto",
+        "todavía al buen Jesús."
+      ],
+      "inicio_ms": 37280,
+      "fin_ms": 46280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Alumbradles el sendero",
+        "de la eterna salvación,"
+      ],
+      "inicio_ms": 46280,
+      "fin_ms": 55280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y que acepten del Cordero",
+        "la promesa de expiación."
+      ],
+      "inicio_ms": 55280,
+      "fin_ms": 64380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Esparcid la luz de Cristo,",
+        "dad las nuevas de la cruz,"
+      ],
+      "inicio_ms": 64380,
+      "fin_ms": 74180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "pues hay muchos que no han visto",
+        "todavía al buen Jesús."
+      ],
+      "inicio_ms": 74180,
+      "fin_ms": 83180
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Como un barco zozobrante",
+        "en las ondas de la mar,"
+      ],
+      "inicio_ms": 83180,
+      "fin_ms": 92780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "nuestro mundo tambaleante",
+        "va muy pronto a naufragar."
+      ],
+      "inicio_ms": 92780,
+      "fin_ms": 101180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Esparcid la luz de Cristo,",
+        "dad las nuevas de la cruz,"
+      ],
+      "inicio_ms": 101180,
+      "fin_ms": 110880
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "pues hay muchos que no han visto",
+        "todavía al buen Jesús."
+      ],
+      "inicio_ms": 110880,
+      "fin_ms": 122200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 124343
+}

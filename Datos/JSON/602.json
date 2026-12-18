@@ -1,0 +1,155 @@
+{
+  "numero": 602,
+  "titulo": "Es el amor divino",
+  "audio": "himnos audio/602EsElAmorDivino.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Es el amor divino",
+        "mi gozo y mi placer,"
+      ],
+      "inicio_ms": 20280,
+      "fin_ms": 27880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "allana mi camino",
+        "y me hace obedecer."
+      ],
+      "inicio_ms": 27880,
+      "fin_ms": 35880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios es amor,",
+        "soy su pequeñuelo;",
+        "quiero ser santo",
+        "como es él."
+      ],
+      "inicio_ms": 35880,
+      "fin_ms": 50280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es el amor divino",
+        "mi gozo y mi placer,",
+        "allana mi camino",
+        "y me hace obedecer."
+      ],
+      "inicio_ms": 50280,
+      "fin_ms": 67180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Del triste mundo lleno",
+        "de muerte y dolor,"
+      ],
+      "inicio_ms": 67180,
+      "fin_ms": 74980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "quisiera yo llevar a Dios",
+        "un pobre pecador."
+      ],
+      "inicio_ms": 74980,
+      "fin_ms": 82880
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios es amor,",
+        "soy su pequeñuelo;",
+        "quiero ser santo",
+        "como es él."
+      ],
+      "inicio_ms": 82880,
+      "fin_ms": 97880
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es el amor divino",
+        "mi gozo y mi placer,",
+        "allana mi camino",
+        "y me hace obedecer."
+      ],
+      "inicio_ms": 97880,
+      "fin_ms": 116280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y cuando vaya al cielo",
+        "con Cristo, mi Señor,"
+      ],
+      "inicio_ms": 116280,
+      "fin_ms": 123480
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "allí por siempre cantaré",
+        "de Dios y de su amor."
+      ],
+      "inicio_ms": 123480,
+      "fin_ms": 131580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios es amor,",
+        "soy su pequeñuelo;",
+        "quiero ser santo",
+        "como es él."
+      ],
+      "inicio_ms": 131580,
+      "fin_ms": 146080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es el amor divino",
+        "mi gozo y mi placer,",
+        "allana mi camino",
+        "y me hace obedecer."
+      ],
+      "inicio_ms": 146080,
+      "fin_ms": 168600
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 170162
+}

@@ -1,0 +1,141 @@
+{
+  "numero": 551,
+  "titulo": "Embajador soy de mi Rey",
+  "audio": "himnos audio/551EmbajadorSoyDeMiRey.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Soy peregrino aquí; no hallo do morar;",
+        "en áurea playa está mi muy lejano hogar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "yo soy embajador del reino allende el mar;",
+        "embajador soy de mi Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mensaje traigo que anunciar,",
+        "que aun ángeles quisieran dar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "\"Reconciliaos hoy\", es la divina voz,",
+        "\"reconciliaos hoy con Dios\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mi Rey implora a los de senda mundanal",
+        "que se arrepientan del pecado tan fatal;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que presten atención al ruego celestial;",
+        "embajador soy de mi Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mensaje traigo que anunciar,",
+        "que aun ángeles quisieran dar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "\"Reconciliaos hoy\", es la divina voz,",
+        "\"reconciliaos hoy con Dios\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Más bello es mi hogar que el valle de Sarón;",
+        "hay plena paz y amor en toda su extensión;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y porque allí tengáis eterna posesión,",
+        "embajador soy de mi Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mensaje traigo que anunciar,",
+        "que aun ángeles quisieran dar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "\"Reconciliaos hoy\", es la divina voz,",
+        "\"reconciliaos hoy con Dios\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

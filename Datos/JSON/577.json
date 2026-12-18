@@ -1,0 +1,149 @@
+{
+  "numero": 577,
+  "titulo": "Yo quiero trabajar",
+  "audio": "himnos audio/577YoQuieroTrabajar.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Yo quiero trabajar por el Señor,",
+        "creyendo en su Palabra y en su amor;",
+        "quiero, sí, cantar y orar,"
+      ],
+      "inicio_ms": 11480,
+      "fin_ms": 24480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y ocupado siempre estar",
+        "en la viña del Señor."
+      ],
+      "inicio_ms": 24480,
+      "fin_ms": 32580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Trabajar y orar",
+        "en la viña, en la viña del Señor;",
+        "sí, mi anhelo es orar,"
+      ],
+      "inicio_ms": 32580,
+      "fin_ms": 44280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y ocupado siempre estar",
+        "en la viña del Señor."
+      ],
+      "inicio_ms": 44280,
+      "fin_ms": 55380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Yo quiero cada día trabajar,",
+        "y esclavos del pecado libertar,",
+        "llevarlos a Jesús,"
+      ],
+      "inicio_ms": 55380,
+      "fin_ms": 68480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "nuestro guía, nuestra luz,",
+        "en la viña del Señor."
+      ],
+      "inicio_ms": 68480,
+      "fin_ms": 76280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Trabajar y orar",
+        "en la viña, en la viña del Señor;",
+        "sí, mi anhelo es orar,"
+      ],
+      "inicio_ms": 76280,
+      "fin_ms": 89680
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y ocupado siempre estar",
+        "en la viña del Señor."
+      ],
+      "inicio_ms": 89680,
+      "fin_ms": 99280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Yo quiero ser obrero de valor,",
+        "confiando en el poder del Salvador.",
+        "Quien quiera trabajar"
+      ],
+      "inicio_ms": 99280,
+      "fin_ms": 112580
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "hallará también lugar",
+        "en la viña del Señor."
+      ],
+      "inicio_ms": 112580,
+      "fin_ms": 120580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Trabajar y orar",
+        "en la viña, en la viña del Señor;",
+        "sí, mi anhelo es orar,"
+      ],
+      "inicio_ms": 120580,
+      "fin_ms": 134280
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y ocupado siempre estar",
+        "en la viña del Señor."
+      ],
+      "inicio_ms": 134280,
+      "fin_ms": 145200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 149995
+}

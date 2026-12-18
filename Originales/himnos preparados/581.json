@@ -1,0 +1,75 @@
+{
+  "numero": 581,
+  "titulo": "El Pan de vida soy",
+  "audio": "himnos audio/581ElPanDeVidaSoy.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "\"El Pan de vida soy\", dice el Señor;",
+        "\"ven, alma hambrienta, ahora al Salvador;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "hambre jamás tendrá quien viene a mí,",
+        "sed nunca sentirá quien cree en mí\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Vertiste tú por mí, buen Salvador,",
+        "tu sangre, en prueba de tu santo amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo, hazme recordar tu gran dolor;",
+        "aprecie yo tu amor y salvación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Hazme vivir, Señor, cerca de ti;",
+        "la deuda de tu amor la siento en mí;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "te entrego a ti mi ser, mi corazón.",
+        "¡Loor a ti, Señor, y bendición!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "numero": 321,
+  "titulo": "Allá sobre montes",
+  "audio": "himnos audio/321AllSobreMontes.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Allá sobre montes, en feliz país,",
+        "la ciudad divina reposando está,"
+      ],
+      "inicio_ms": 16380,
+      "fin_ms": 28680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Nuestros pies, aquí cansados, subirán:",
+        "la mansión eterna divisamos ya."
+      ],
+      "inicio_ms": 28680,
+      "fin_ms": 41680
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Vamos al hogar! ¡Vamos al hogar!",
+        "¡Ved, sus torres brillan con gran esplendor!",
+        "¡Ved la gloria cómo emana del Señor!"
+      ],
+      "inicio_ms": 41680,
+      "fin_ms": 62880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Estaremos juntos por la eternidad",
+        "con los ángeles, cantando en la Ciudad.",
+        "¡Vamos al hogar!"
+      ],
+      "inicio_ms": 62880,
+      "fin_ms": 80680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Los antiguos profetas nos hablaron ya",
+        "de las calles de oro de esa gran ciudad."
+      ],
+      "inicio_ms": 80680,
+      "fin_ms": 93180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Por la fe hoy la podemos contemplar,",
+        "con sus muros de oro y jaspe, sin igual."
+      ],
+      "inicio_ms": 93180,
+      "fin_ms": 105280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Vamos al hogar! ¡Vamos al hogar!",
+        "¡Ved, sus torres brillan con gran esplendor!",
+        "¡Ved la gloria cómo emana del Señor!"
+      ],
+      "inicio_ms": 105280,
+      "fin_ms": 127280
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Estaremos juntos por la eternidad",
+        "con los ángeles, cantando en la Ciudad.",
+        "¡Vamos al hogar!"
+      ],
+      "inicio_ms": 127280,
+      "fin_ms": 145280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Hermano, hermana, ¿estarás allá,",
+        "en aquella tierra do pesar no habrá?"
+      ],
+      "inicio_ms": 145280,
+      "fin_ms": 156280
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "El mensaje santo hoy acepta fiel,",
+        "y al venir el Salvador te llamará."
+      ],
+      "inicio_ms": 156280,
+      "fin_ms": 169780
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Vamos al hogar! ¡Vamos al hogar!",
+        "¡Ved, sus torres brillan con gran esplendor!",
+        "¡Ved la gloria cómo emana del Señor!"
+      ],
+      "inicio_ms": 169780,
+      "fin_ms": 191880
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Estaremos juntos por la eternidad",
+        "con los ángeles, cantando en la Ciudad.",
+        "¡Vamos al hogar!"
+      ],
+      "inicio_ms": 191880,
+      "fin_ms": 211700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 213786
+}

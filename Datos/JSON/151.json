@@ -1,0 +1,77 @@
+{
+  "numero": 151,
+  "titulo": "Por eso lo amo",
+  "audio": "himnos audio/151PorEsoLoAmo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "El que me amó vino una vez",
+        "a nuestro mundo a padecer;"
+      ],
+      "inicio_ms": 7380,
+      "fin_ms": 15480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "sobre la cruz me rescató",
+        "y su amistad me demostró."
+      ],
+      "inicio_ms": 15480,
+      "fin_ms": 24080
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por eso lo amo, por eso lo espero,",
+        "por eso me entrego a mi Señor."
+      ],
+      "inicio_ms": 24080,
+      "fin_ms": 38480
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El que me amó vendrá otra vez;",
+        "todos los ojos lo han de ver,"
+      ],
+      "inicio_ms": 38480,
+      "fin_ms": 46080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "todas las voces se alzarán",
+        "y a Jesús aclamarán."
+      ],
+      "inicio_ms": 46080,
+      "fin_ms": 54780
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por eso lo amo, por eso lo espero,",
+        "por eso me entrego a mi Señor."
+      ],
+      "inicio_ms": 54780,
+      "fin_ms": 70700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 72150
+}

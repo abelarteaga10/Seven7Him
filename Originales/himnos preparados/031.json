@@ -1,0 +1,44 @@
+{
+  "numero": 31,
+  "titulo": "¡Oh, Señor! al orar",
+  "audio": "himnos audio/031ohSeorAlOrar.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh, Señor! al orar,",
+        "mis problemas quiero entregar,",
+        "a tu Trono de gracia llegar"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y tu bendición alcanzar.",
+        "Hoy mi vida transforma, Señor;",
+        "que mi mente entienda tu amor,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y al postrarme humilde ante ti,",
+        "¡oh, Señor, escucha mi oración!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "numero": 498,
+  "titulo": "Puedes demostrar con tus manos",
+  "audio": "himnos audio/498PuedesDemostrarConTusManos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Puedes demostrar",
+        "con tus manos el amor de Cristo;",
+        "¿lo harás?"
+      ],
+      "inicio_ms": 14476,
+      "fin_ms": 29066
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Verdadero amor",
+        "es ayudar a los desamparados;",
+        "¿amarás?"
+      ],
+      "inicio_ms": 29066,
+      "fin_ms": 46806
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tú y yo debemos ser",
+        "un ejemplo fiel.",
+        "Tú y yo tenemos a Dios"
+      ],
+      "inicio_ms": 46806,
+      "fin_ms": 58771
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "en el corazón.",
+        "¿Qué harás?"
+      ],
+      "inicio_ms": 58771,
+      "fin_ms": 64659
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Puedes demostrar",
+        "con tus manos el amor de Cristo;",
+        "¿lo harás?"
+      ],
+      "inicio_ms": 64659,
+      "fin_ms": 81274
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 5,
+      "lineas": [
+        "Verdadero amor",
+        "es ayudar a los desamparados;"
+      ],
+      "inicio_ms": 81274,
+      "fin_ms": 90872
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 5,
+      "lineas": [
+        "¿amarás?",
+        "¿Qué harás?"
+      ],
+      "inicio_ms": 90872,
+      "fin_ms": 100038
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 102400
+}

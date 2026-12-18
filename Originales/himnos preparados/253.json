@@ -1,0 +1,185 @@
+{
+  "numero": 253,
+  "titulo": "Tuyo soy, Jesús",
+  "audio": "himnos audio/253TuyoSoyJess.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tuyo soy, Jesús, pues oí tu voz",
+        "que en amor llamome a mí;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "mas anhelo en alas de fe subir,",
+        "y más cerca estar de ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Aún más cerca, cerca de tu cruz,",
+        "llévame, oh Salvador;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "aún más cerca, cerca, cerca de la luz",
+        "viva yo, ¡oh buen Pastor!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "A seguirte a ti me consagro hoy,",
+        "motivado por tu amor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y mi espíritu, alma y cuerpo doy",
+        "por servirte, mi Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Aún más cerca, cerca de tu cruz,",
+        "llévame, oh Salvador;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "aún más cerca, cerca, cerca de la luz",
+        "viva yo, ¡oh buen Pastor!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Oh, cuán pura y santa delicia es",
+        "de tu comunión gozar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "conversar contigo y tu dulce voz",
+        "cada día escuchar!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Aún más cerca, cerca de tu cruz,",
+        "llévame, oh Salvador;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "aún más cerca, cerca, cerca de la luz",
+        "viva yo, ¡oh buen Pastor!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "De tu gran amor no comprenderé",
+        "cuál es la profundidad,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "hasta que contigo Jesús, esté",
+        "en gloriosa eternidad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Aún más cerca, cerca de tu cruz,",
+        "llévame, oh Salvador;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "aún más cerca, cerca, cerca de la luz",
+        "viva yo, ¡oh buen Pastor!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

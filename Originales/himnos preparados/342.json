@@ -1,0 +1,105 @@
+{
+  "numero": 342,
+  "titulo": "Después del río",
+  "audio": "himnos audio/342DespusDelRo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "He oído de una tierra hermosa y soñada,",
+        "un lugar en donde la alegría es total;",
+        "con mis ojos la diviso no muy distante,",
+        "mis oídos ya escuchando música están."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cansadora es la vida aquí de este lado,",
+        "y mis brazos casi ya no pueden remar;",
+        "agotados y heridos por tantos días;",
+        "necesito encontrar el Puerto de amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Después del río existe un lugar para mí,",
+        "después del río existe paz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Después del río habrá felicidad sin fin,",
+        "con mi Jesús voy a morar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "He soñado con aquellas bellas moradas,",
+        "que ninguno ha visto en este mundo jamás;",
+        "de belleza que no puede ser comparada,",
+        "pues la gloria del Señor se encuentra allí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mucho más hermoso que el sol al ponerse,",
+        "o el reflejo del rocío en una flor,",
+        "es aquel encuentro para los redimidos;",
+        "pues valió la pena aquí luchar y vencer."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Después del río existe un lugar para mí,",
+        "después del río existe paz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Después del río habrá felicidad sin fin,",
+        "con mi Jesús voy a morar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

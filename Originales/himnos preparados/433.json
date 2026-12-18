@@ -1,0 +1,79 @@
+{
+  "numero": 433,
+  "titulo": "Conmigo marcha un ángel",
+  "audio": "himnos audio/433ConmigoMarchaUnngel.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "La ruta es larga y cruenta, es difícil ver el fin;",
+        "pero mi alma entona un canto pues conmigo un ángel va.",
+        "La noche es negra y turbia, no la alumbra débil luz;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "pero mi alma entona un canto pues conmigo un ángel va.",
+        "Me cuida de la tentación, me cuida por su amor.",
+        "Si oro, también ora él; va siempre junto a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Me olvidan mis amigos y muy solo puedo estar;",
+        "pero mi alma entona un canto pues conmigo un ángel va."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si nubes me rodean y una carga he de llevar,",
+        "con valor y fe prosigo pues conmigo un ángel va.",
+        "Un día la tristeza puede mi alma inundar,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "pero seguiré confiando que a mi lado el ángel va.",
+        "Conmigo a la montaña va, conmigo sobre el mar.",
+        "No hay miedo ni ningún temor; va el ángel junto a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El fin ha de llegar y mi Salvador vendrá; y mis ojos han de abrirse,",
+        "y a mi ángel yo veré que hoy junto a mí está."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

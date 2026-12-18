@@ -1,0 +1,153 @@
+{
+  "numero": 438,
+  "titulo": "Mira hacia Dios",
+  "audio": "himnos audio/438MiraHaciaDios.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Alegre y dulce es el vivir,",
+        "o también puede triste ser;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "si quieres ánimo sentir,",
+        "solo esto habrás de hacer:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mira hacia Dios;",
+        "Roca inmutable te será.",
+        "Mira hacia Dios;",
+        "él no te faltará jamás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mira hacia Dios,",
+        "y oscuridad no temerás.",
+        "Confianza y fe tendrás,",
+        "mirando a Dios."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si oscuras nubes ves llegar,",
+        "si algún amigo te es infiel;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "cuando comienzas a dudar,",
+        "solo esto habrás de hacer:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mira hacia Dios;",
+        "Roca inmutable te será.",
+        "Mira hacia Dios;",
+        "él no te faltará jamás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mira hacia Dios,",
+        "y oscuridad no temerás.",
+        "Confianza y fe tendrás,",
+        "mirando a Dios."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cuando no anhelas la oración,",
+        "y ves tu fe desfallecer;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "si vagas lejos del Señor,",
+        "solo esto habrás de hacer:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mira hacia Dios;",
+        "Roca inmutable te será.",
+        "Mira hacia Dios;",
+        "él no te faltará jamás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mira hacia Dios,",
+        "y oscuridad no temerás.",
+        "Confianza y fe tendrás,",
+        "mirando a Dios."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

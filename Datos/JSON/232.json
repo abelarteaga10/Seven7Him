@@ -1,0 +1,33 @@
+{
+  "numero": 232,
+  "titulo": "Entrégate en oración",
+  "audio": "himnos audio/232EntrgateEnOracin.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Puedes hoy con Cristo a solas conversar,",
+        "él te espera con sincero amor;"
+      ],
+      "inicio_ms": 11780,
+      "fin_ms": 28980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "todas tus lágrimas puede consolar.",
+        "Entrégate en oración."
+      ],
+      "inicio_ms": 28980,
+      "fin_ms": 47900
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 49842
+}

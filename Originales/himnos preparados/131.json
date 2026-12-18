@@ -1,0 +1,97 @@
+{
+  "numero": 131,
+  "titulo": "Bendito es el nombre de Jesús",
+  "audio": "himnos audio/131BenditoEsElNombreDeJess.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Bendito es el nombre de Jesús,",
+        "a cuantos le confiesan con amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús es Rey por la eternidad,",
+        "¡Aleluya! ¡Aleluya!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tú eres Señor, Castillo y Roca fiel;",
+        "el Capitán que lucha contra el mal;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "bendita Luz en la oscuridad,",
+        "¡Aleluya! ¡Aleluya!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Que con valor peleen por Jesús",
+        "los santos que aman a su Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dios les dará, por gracia, galardón,",
+        "¡Aleluya! ¡Aleluya!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "De mar a mar y en la Santa Ciudad,",
+        "el canto pronto habrá de resonar"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "al Creador, bendito Redentor:",
+        "¡Aleluya! ¡Aleluya!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

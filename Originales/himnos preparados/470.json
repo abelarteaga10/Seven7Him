@@ -1,0 +1,33 @@
+{
+  "numero": 470,
+  "titulo": "Guíame, Dios",
+  "audio": "himnos audio/470GuameDios.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Guíame, Dios,",
+        "guía en tu justicia;",
+        "tu senda allana frente a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Pues solo tú, Dios,",
+        "solo tú, Dios,",
+        "me haces vivir confiado."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

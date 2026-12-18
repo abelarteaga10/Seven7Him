@@ -1,0 +1,116 @@
+{
+  "numero": 99,
+  "titulo": "Jamás podrá alguien separarnos",
+  "audio": "himnos audio/099JamsPodrAlguienSepararnos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jamás podrá alguien separarnos",
+        "de Cristo nuestro Redentor",
+        "ni cosa alguna arrebatarnos"
+      ],
+      "inicio_ms": 13180,
+      "fin_ms": 34880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "el gozo de su tierno amor:",
+        "ni luchas, pruebas o dolores,",
+        "ni amenazas o aflicción;"
+      ],
+      "inicio_ms": 34880,
+      "fin_ms": 54280
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "ni aun este mundo y sus honores,",
+        "su pompa, gloria y tentación."
+      ],
+      "inicio_ms": 54280,
+      "fin_ms": 67480
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Con furia loca lo azotaron,",
+        "y así humillaron al Señor,",
+        "y sin piedad atravesaron"
+      ],
+      "inicio_ms": 67480,
+      "fin_ms": 84780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "las manos de mi Salvador.",
+        "A esos pies que lo llevaron",
+        "a dar salud y a bendecir,"
+      ],
+      "inicio_ms": 84780,
+      "fin_ms": 104480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "horribles clavos traspasaron,",
+        "la suerte humana al compartir."
+      ],
+      "inicio_ms": 104480,
+      "fin_ms": 122280
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Qué horror que por mi vil pecado",
+        "el Salvador así sufrió,",
+        "que por mis culpas fue azotado"
+      ],
+      "inicio_ms": 122280,
+      "fin_ms": 139480
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y burlas crueles recibió.",
+        "¿Ingratos hemos de alejarnos",
+        "de Aquel que tanto nos amó,"
+      ],
+      "inicio_ms": 139480,
+      "fin_ms": 160180
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y con anhelo de salvarnos",
+        "su propia vida entregó?"
+      ],
+      "inicio_ms": 160180,
+      "fin_ms": 181400
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 187559
+}

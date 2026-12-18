@@ -1,0 +1,141 @@
+{
+  "numero": 111,
+  "titulo": "Como Jesús no hay otro amigo",
+  "audio": "himnos audio/111ComoJessNoHayOtroAmigo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Como Jesús no hay otro amigo,",
+        "ni uno hay, ni uno hay;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que lleve nuestro dolor consigo,",
+        "ni uno hay, ni uno hay."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nuestras luchas conoce todas;",
+        "nos guiará hasta el mismo fin."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Como Jesús no hay otro amigo;",
+        "ni uno hay, ni uno hay."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No hay amigo tan noble y digno,",
+        "ni uno hay, ni uno hay;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que es a la vez justo y benigno,",
+        "ni uno hay, ni uno hay."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nuestras luchas conoce todas;",
+        "nos guiará hasta el mismo fin."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Como Jesús no hay otro amigo;",
+        "ni uno hay, ni uno hay."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¿Hay santo que haya desamparado?",
+        "Ni uno hay, ni uno hay."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¿O pecador que haya rechazado?",
+        "Ni uno hay, ni uno hay."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nuestras luchas conoce todas;",
+        "nos guiará hasta el mismo fin."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Como Jesús no hay otro amigo;",
+        "ni uno hay, ni uno hay."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "numero": 475,
+  "titulo": "El camino es escabroso",
+  "audio": "himnos audio/475ElCaminoEsEscabroso.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "El camino es escabroso, y los pies sangrantes van.",
+        "¿Cuánto dista Canaán? ¿Cuánto dista Canaán?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Por su amparo suspiramos cada día más y más.",
+        "¿Cuánto aún, cuánto dista Canaán?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Muy cansados, tan cansados,",
+        "muy cansados de vagar",
+        "por el desierto estamos ya."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Muy cansados, tan cansados.",
+        "¿Cuánto aún, cuánto dista Canaán?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Por el árido desierto es penoso el caminar.",
+        "¿Dista mucho Canaán? ¿Dista mucho Canaán?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En la arena están las huellas de los que pasaron ya.",
+        "¿Cuánto aún, cuánto dista Canaán?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Muy cansados, tan cansados,",
+        "muy cansados de vagar",
+        "por el desierto estamos ya."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Muy cansados, tan cansados.",
+        "¿Cuánto aún, cuánto dista Canaán?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Oh, cuán dulce el descanso ha de ser en nuestro hogar!",
+        "¡Ya se acerca Canaán! ¡Ya se acerca Canaán,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "donde todas nuestras penas ya no volverán jamás!",
+        "¡Cerca ya, ya se acerca Canaán!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Muy cansados, tan cansados,",
+        "muy cansados de vagar",
+        "por el desierto estamos ya."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Muy cansados, tan cansados.",
+        "¿Cuánto aún, cuánto dista Canaán?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

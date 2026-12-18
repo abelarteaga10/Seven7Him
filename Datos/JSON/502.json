@@ -1,0 +1,143 @@
+{
+  "numero": 502,
+  "titulo": "Brilla en el sitio donde estés",
+  "audio": "himnos audio/502BrillaEnElSitioDondeEsts.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Nunca esperes el momento de una gran acción,",
+        "ni que pueda lejos ir tu luz;"
+      ],
+      "inicio_ms": 10580,
+      "fin_ms": 20880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "tus pequeños actos pueden ser de bendición,",
+        "brilla en el sitio donde estés."
+      ],
+      "inicio_ms": 20880,
+      "fin_ms": 31680
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Brilla en el sitio donde estés,",
+        "brilla en el sitio donde estés."
+      ],
+      "inicio_ms": 31680,
+      "fin_ms": 41680
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Puedes con tu luz algún perdido rescatar,",
+        "brilla en el sitio donde estés."
+      ],
+      "inicio_ms": 41680,
+      "fin_ms": 52580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Puedes en tu cielo alguna nube disipar,",
+        "haz a un lado tu egoísmo cruel."
+      ],
+      "inicio_ms": 52580,
+      "fin_ms": 62680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Aunque solo un corazón pudieres consolar,",
+        "brilla en el sitio donde estés."
+      ],
+      "inicio_ms": 62680,
+      "fin_ms": 73780
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Brilla en el sitio donde estés,",
+        "brilla en el sitio donde estés."
+      ],
+      "inicio_ms": 73780,
+      "fin_ms": 83380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Puedes con tu luz algún perdido rescatar,",
+        "brilla en el sitio donde estés."
+      ],
+      "inicio_ms": 83380,
+      "fin_ms": 94280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Puede tu talento alguna cosa descubrir",
+        "do tu luz podrá resplandecer."
+      ],
+      "inicio_ms": 94280,
+      "fin_ms": 104380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "De tu mano el Pan de vida puede aquí venir,",
+        "brilla en el sitio donde estés."
+      ],
+      "inicio_ms": 104380,
+      "fin_ms": 115180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Brilla en el sitio donde estés,",
+        "brilla en el sitio donde estés."
+      ],
+      "inicio_ms": 115180,
+      "fin_ms": 125180
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Puedes con tu luz algún perdido rescatar,",
+        "brilla en el sitio donde estés."
+      ],
+      "inicio_ms": 125180,
+      "fin_ms": 136400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 138606
+}

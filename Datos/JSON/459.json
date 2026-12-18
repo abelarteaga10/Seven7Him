@@ -1,0 +1,143 @@
+{
+  "numero": 459,
+  "titulo": "Háblame más de Cristo",
+  "audio": "himnos audio/459HblameMsDeCristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Quiero escuchar de aquel grande amor",
+        "que en el Calvario Dios nos mostró;"
+      ],
+      "inicio_ms": 12980,
+      "fin_ms": 25180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "quiero escuchar del buen Salvador,",
+        "¡háblame más de Cristo!"
+      ],
+      "inicio_ms": 25180,
+      "fin_ms": 37080
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Quiero escuchar la historia fiel",
+        "de mi Jesús, mi Salvador;"
+      ],
+      "inicio_ms": 37080,
+      "fin_ms": 49680
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "quiero vivir tan solo por él,",
+        "¡háblame más de Cristo!"
+      ],
+      "inicio_ms": 49680,
+      "fin_ms": 61880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando me asalte la tentación",
+        "y aviesas redes tienda a mi pie;"
+      ],
+      "inicio_ms": 61880,
+      "fin_ms": 74180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "quiero tener en él protección,",
+        "¡háblame más de Cristo!"
+      ],
+      "inicio_ms": 74180,
+      "fin_ms": 85980
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Quiero escuchar la historia fiel",
+        "de mi Jesús, mi Salvador;"
+      ],
+      "inicio_ms": 85980,
+      "fin_ms": 98080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "quiero vivir tan solo por él,",
+        "¡háblame más de Cristo!"
+      ],
+      "inicio_ms": 98080,
+      "fin_ms": 110880
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cuando en la lucha falte la fe",
+        "y el alma sienta desfallecer;"
+      ],
+      "inicio_ms": 110880,
+      "fin_ms": 122980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "quiero saber que ayuda tendré,",
+        "¡háblame más de Cristo!"
+      ],
+      "inicio_ms": 122980,
+      "fin_ms": 134880
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Quiero escuchar la historia fiel",
+        "de mi Jesús, mi Salvador;"
+      ],
+      "inicio_ms": 134880,
+      "fin_ms": 147980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "quiero vivir tan solo por él,",
+        "¡háblame más de Cristo!"
+      ],
+      "inicio_ms": 147980,
+      "fin_ms": 162300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 164676
+}

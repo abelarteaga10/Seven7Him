@@ -1,0 +1,97 @@
+{
+  "numero": 203,
+  "titulo": "Santo Espíritu llena mi vida",
+  "audio": "himnos audio/203SantoEsprituLlenaMiVida.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Santo Espíritu llena mi vida,",
+        "pues por Cristo yo quiero brillar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Santo Espíritu llena mi vida,",
+        "úsame las almas a salvar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Alabanzas, alabanzas,",
+        "alabanzas doy a Cristo el Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Alabanzas, alabanzas,",
+        "alabanzas doy al Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Quiero dar tu mensaje a otros",
+        "hasta que Cristo vuelva otra vez."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Quiero dar tu mensaje a otros,",
+        "úsame las almas a salvar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Alabanzas, alabanzas,",
+        "alabanzas doy a Cristo el Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Alabanzas, alabanzas,",
+        "alabanzas doy al Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

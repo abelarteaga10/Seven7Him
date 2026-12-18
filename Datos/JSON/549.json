@@ -1,0 +1,99 @@
+{
+  "numero": 549,
+  "titulo": "Ya el fin se acerca",
+  "audio": "himnos audio/549YaElFinSeAcerca.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ya el fin se acerca de tu día santo",
+        "benigno acepta la oración, Señor,"
+      ],
+      "inicio_ms": 22380,
+      "fin_ms": 43580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que te ofrecemos en humilde canto",
+        "cual sacrifico de agradable olor."
+      ],
+      "inicio_ms": 43580,
+      "fin_ms": 65480
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Por las mercedes a tu amor debidas",
+        "por el descanso y plácido solaz,"
+      ],
+      "inicio_ms": 65480,
+      "fin_ms": 86880
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "mil gracias sean solo a ti rendidas",
+        "Rey de los reyes, Príncipe de paz."
+      ],
+      "inicio_ms": 86880,
+      "fin_ms": 108980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Haz que del mundo la escabrosa senda",
+        "correr podamos con seguro pie;"
+      ],
+      "inicio_ms": 108980,
+      "fin_ms": 130480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y en los conflictos que la duda tienda,",
+        "tu luz alumbre nuestra débil fe."
+      ],
+      "inicio_ms": 130480,
+      "fin_ms": 152380
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Este descanso de sagrada holgura",
+        "es de las almas celestial festín;"
+      ],
+      "inicio_ms": 152380,
+      "fin_ms": 173780
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "nos anticipa la sin par ventura",
+        "de aquel reposo que será sin fin."
+      ],
+      "inicio_ms": 173780,
+      "fin_ms": 198100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 200673
+}

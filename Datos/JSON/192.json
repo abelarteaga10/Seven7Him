@@ -1,0 +1,46 @@
+{
+  "numero": 192,
+  "titulo": "Llena mi ser",
+  "audio": "himnos audio/192LlenaMiSer.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Santo Espíritu de Dios,",
+        "llena tú mi ser.",
+        "Santo Espíritu de Dios,"
+      ],
+      "inicio_ms": 12880,
+      "fin_ms": 32580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "dame tu poder.",
+        "Toma mi ser",
+        "para amoldarlo."
+      ],
+      "inicio_ms": 32580,
+      "fin_ms": 50080
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Santo Espíritu de Dios,",
+        "llena tú mi ser."
+      ],
+      "inicio_ms": 50080,
+      "fin_ms": 64200
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 66403
+}

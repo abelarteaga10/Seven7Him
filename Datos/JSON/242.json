@@ -1,0 +1,187 @@
+{
+  "numero": 242,
+  "titulo": "Una es, Señor, mi petición",
+  "audio": "himnos audio/242UnaEsSeorMiPeticin.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Una es, Señor, mi petición,",
+        "pues en mi senda infiel erré:"
+      ],
+      "inicio_ms": 6680,
+      "fin_ms": 17580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "sea por agua o en crisol,",
+        "¡oh, límpiame!, ¡oh, límpiame!"
+      ],
+      "inicio_ms": 17580,
+      "fin_ms": 30580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, límpiame de mi maldad",
+        "en tu crisol, si he menester!"
+      ],
+      "inicio_ms": 30580,
+      "fin_ms": 38480
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No importa el medio, oh Señor,",
+        "¡oh, límpiame!, ¡oh, límpiame!"
+      ],
+      "inicio_ms": 38480,
+      "fin_ms": 50180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si al alma das más luz, Señor,",
+        "agradecido cantaré;"
+      ],
+      "inicio_ms": 50180,
+      "fin_ms": 61180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "pero de un puro corazón",
+        "más gozaré, más gozaré."
+      ],
+      "inicio_ms": 61180,
+      "fin_ms": 71280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, límpiame de mi maldad",
+        "en tu crisol, si he menester!"
+      ],
+      "inicio_ms": 71280,
+      "fin_ms": 81680
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No importa el medio, oh Señor,",
+        "¡oh, límpiame!, ¡oh, límpiame!"
+      ],
+      "inicio_ms": 81680,
+      "fin_ms": 93280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Solo en el limpio corazón",
+        "podrá tu faz resplandecer"
+      ],
+      "inicio_ms": 93280,
+      "fin_ms": 104080
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y ser completa la visión",
+        "de tu poder, de tu poder."
+      ],
+      "inicio_ms": 104080,
+      "fin_ms": 114480
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, límpiame de mi maldad",
+        "en tu crisol, si he menester!"
+      ],
+      "inicio_ms": 114480,
+      "fin_ms": 124980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No importa el medio, oh Señor,",
+        "¡oh, límpiame!, ¡oh, límpiame!"
+      ],
+      "inicio_ms": 124980,
+      "fin_ms": 136780
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Quiero mi senda enderezar,",
+        "libre del mal ser quiero hoy;"
+      ],
+      "inicio_ms": 136780,
+      "fin_ms": 147480
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "pero sin ti vano es luchar,",
+        "indigno soy, indigno soy."
+      ],
+      "inicio_ms": 147480,
+      "fin_ms": 157880
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, límpiame de mi maldad",
+        "en tu crisol, si he menester!"
+      ],
+      "inicio_ms": 157880,
+      "fin_ms": 168280
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No importa el medio, oh Señor,",
+        "¡oh, límpiame!, ¡oh, límpiame!"
+      ],
+      "inicio_ms": 168280,
+      "fin_ms": 182400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 185208
+}

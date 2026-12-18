@@ -1,0 +1,143 @@
+{
+  "numero": 57,
+  "titulo": "Mi Dios me ama",
+  "audio": "himnos audio/057MiDiosMeAma.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mi Dios me ama, él me ha salvado;",
+        "mi Dios me ama, él me ama a mí."
+      ],
+      "inicio_ms": 11580,
+      "fin_ms": 22380
+    },
+    {
+      "orden": 2,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Y lo repito:",
+        "Mi Dios me ama,"
+      ],
+      "inicio_ms": 22380,
+      "fin_ms": 27980
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "mi Dios me ama,",
+        "él me ama a mí."
+      ],
+      "inicio_ms": 27980,
+      "fin_ms": 34880
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cautivo estuve en el pecado;",
+        "cautivo estuve, sin Salvador."
+      ],
+      "inicio_ms": 34880,
+      "fin_ms": 45480
+    },
+    {
+      "orden": 5,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Y lo repito:",
+        "Mi Dios me ama,"
+      ],
+      "inicio_ms": 45480,
+      "fin_ms": 50880
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "mi Dios me ama,",
+        "él me ama a mí."
+      ],
+      "inicio_ms": 50880,
+      "fin_ms": 57680
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Envió a Cristo para librarme;",
+        "envió a Cristo y me libró."
+      ],
+      "inicio_ms": 57680,
+      "fin_ms": 68280
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Y lo repito:",
+        "Mi Dios me ama,"
+      ],
+      "inicio_ms": 68280,
+      "fin_ms": 73780
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "mi Dios me ama,",
+        "él me ama a mí."
+      ],
+      "inicio_ms": 73780,
+      "fin_ms": 79880
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Me ha invitado por su Palabra;",
+        "me ha invitado con tierno amor."
+      ],
+      "inicio_ms": 79880,
+      "fin_ms": 91080
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Y lo repito:",
+        "Mi Dios me ama,"
+      ],
+      "inicio_ms": 91080,
+      "fin_ms": 96680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "mi Dios me ama,",
+        "él me ama a mí."
+      ],
+      "inicio_ms": 96680,
+      "fin_ms": 104600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 107363
+}

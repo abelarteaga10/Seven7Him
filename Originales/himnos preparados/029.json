@@ -1,0 +1,75 @@
+{
+  "numero": 29,
+  "titulo": "Del culto el tiempo llega",
+  "audio": "himnos audio/029DelCultoElTiempoLlega.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Del culto el tiempo llega, comienza la oración,",
+        "el alma a Dios se entrega, ¡silencio y atención!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Si al santo Dios la mente queremos elevar,",
+        "silencio reverente habremos de guardar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mil coros celestiales a Dios cantando están.",
+        "Con ellos los mortales sus voces unirán."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Alcemos pues el alma en santa devoción,",
+        "gozando en dulce calma de Dios la comunión."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La Biblia bendecida, de Dios revelación,",
+        "a meditar convida en nuestra condición."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Silencio!, que ha llegado del culto la ocasión;",
+        "Dios se halla a nuestro lado, ¡silencio y devoción!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "numero": 315,
+  "titulo": "El Juicio empezó",
+  "audio": "himnos audio/315ElJuicioEmpez.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "El Juicio empezó, los libros se abrieron,",
+        "¿cómo estaremos ante Dios?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Todos los actos, cada palabra",
+        "y pensamiento a luz saldrán."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Cómo estaremos ante el Juez?",
+        "¿Cómo estaremos ante el Juez?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Faltos hallados o perdonados?",
+        "Cristo ofrece limpiarnos hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El Juicio empezó con los que descansan,",
+        "luego a los vivos tocará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Por el registro que hay en los cielos",
+        "toda sentencia se dictará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Cómo estaremos ante el Juez?",
+        "¿Cómo estaremos ante el Juez?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Faltos hallados o perdonados?",
+        "Cristo ofrece limpiarnos hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Oh!, ¿cómo estaremos cuando los libros",
+        "muestren pecados sin limpiar,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y cada caso quede sellado",
+        "sin que haya otra apelación?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Cómo estaremos ante el Juez?",
+        "¿Cómo estaremos ante el Juez?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Faltos hallados o perdonados?",
+        "Cristo ofrece limpiarnos hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

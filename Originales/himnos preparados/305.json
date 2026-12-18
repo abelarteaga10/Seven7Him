@@ -1,0 +1,108 @@
+{
+  "numero": 305,
+  "titulo": "Maravillosa su gracia es",
+  "audio": "himnos audio/305MaravillosaSuGraciaEs.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Maravillosa su gracia es,",
+        "gracia que excede nuestro pecar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En el Calvario se derramó:",
+        "allí su sangre Jesús vertió."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Gracia, gracia, gracia que limpia y da perdón.",
+        "Gracia, gracia, gracia más grande que mi pecar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Grande es mi culpa, es como el mar",
+        "que me amenaza con perdición."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Pero mayor gracia Cristo da,",
+        "arrepentido voy a la cruz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Gracia, gracia, gracia que limpia y da perdón.",
+        "Gracia, gracia, gracia más grande que mi pecar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Gracia infinita y eternal,",
+        "siempre gratuita para el que cree."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tú, que anhelas ver a tu Dios,",
+        "su gracia ahora ¿recibirás?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Gracia, gracia, gracia que limpia y da perdón.",
+        "Gracia, gracia, gracia más grande que mi pecar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

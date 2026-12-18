@@ -1,0 +1,97 @@
+{
+  "numero": 267,
+  "titulo": "A la cruz de Cristo voy",
+  "audio": "himnos audio/267ALaCruzDeCristoVoy.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A la cruz de Cristo voy.",
+        "Débil, pobre y ciego soy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mis riquezas nada son.",
+        "Necesito salvación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo, a ti mi todo doy.",
+        "Tiempo, amigos, cuanto soy,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "cuerpo y mente, tuyos son,",
+        "en eterna posesión."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tu promesa es mi salud.",
+        "En tu sangre hallé virtud."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Pecador me siento hoy,",
+        "pero en Cristo salvo soy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Yo confío en ti, Señor,",
+        "mi bendito Salvador,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y me postro ante tu cruz.",
+        "¡Salva, oh sálvame, Jesús!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "numero": 413,
+  "titulo": "Si la carga es pesada",
+  "audio": "himnos audio/413SiLaCargaEsPesada.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Si la carga es pesada,",
+        "mirad a Dios;"
+      ],
+      "inicio_ms": 15180,
+      "fin_ms": 25380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "si vuestra alma está cansada,",
+        "mirad a Dios."
+      ],
+      "inicio_ms": 25380,
+      "fin_ms": 37880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Levantad la vista al cielo,",
+        "mirad a Dios;"
+      ],
+      "inicio_ms": 37880,
+      "fin_ms": 55480
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "si vuestra alma está cansada,",
+        "mirad a Dios."
+      ],
+      "inicio_ms": 55480,
+      "fin_ms": 67680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El deber os llama, hermanos,",
+        "mirad a Dios;"
+      ],
+      "inicio_ms": 67680,
+      "fin_ms": 79180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "pues dejad placeres vanos,",
+        "mirad a Dios."
+      ],
+      "inicio_ms": 79180,
+      "fin_ms": 91280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Levantad la vista al cielo,",
+        "mirad a Dios;"
+      ],
+      "inicio_ms": 91280,
+      "fin_ms": 108580
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "si vuestra alma está cansada,",
+        "mirad a Dios."
+      ],
+      "inicio_ms": 108580,
+      "fin_ms": 120680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cuando el mal parece fuerte,",
+        "mirad a Dios;"
+      ],
+      "inicio_ms": 120680,
+      "fin_ms": 131880
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "si os espanta aún la muerte,",
+        "mirad a Dios."
+      ],
+      "inicio_ms": 131880,
+      "fin_ms": 144780
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Levantad la vista al cielo,",
+        "mirad a Dios;"
+      ],
+      "inicio_ms": 144780,
+      "fin_ms": 163980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "si vuestra alma está cansada,",
+        "mirad a Dios."
+      ],
+      "inicio_ms": 163980,
+      "fin_ms": 174900
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 181499
+}

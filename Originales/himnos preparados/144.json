@@ -1,0 +1,43 @@
+{
+  "numero": 144,
+  "titulo": "Mi Salvador",
+  "audio": "himnos audio/144MiSalvador.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Mi Salvador, Jesucristo!",
+        "¿Quién hay igual a ti?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Mi Salvador, Jesucristo!",
+        "Más que todo eres para mí.",
+        "¡Mi Salvador, Jesucristo! ¡Cuánto te amo yo!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Todo a ti consagro,",
+        "Cristo Jesús, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

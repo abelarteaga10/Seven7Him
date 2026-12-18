@@ -1,0 +1,185 @@
+{
+  "numero": 406,
+  "titulo": "Jesús es mi luz",
+  "audio": "himnos audio/406JessEsMiLuz.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús es mi luz, jamás temeré;",
+        "de día y de noche en luz andaré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En horas de llanto, de luto y dolor,",
+        "consuelo y gozo me infunde el Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús es mi luz, mi todo, mi bien;",
+        "de día y de noche él es mi sostén."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús es mi luz, mi todo, mi bien;",
+        "de día y de noche él es mi sostén."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Jesús es mi luz; si en males estoy,",
+        "al Padre benigno seguro yo voy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Allí está Cristo, mi fiel Mediador;",
+        "sus méritos siempre pondrá a mi favor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús es mi luz, mi todo, mi bien;",
+        "de día y de noche él es mi sostén."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús es mi luz, mi todo, mi bien;",
+        "de día y de noche él es mi sostén."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Jesús es mi luz, mi amparo y broquel;",
+        "victoria obtendré; me mantiene muy fiel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Si débil estoy en mi ayuda vendrá;",
+        "su brazo potente mi andar sostendrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús es mi luz, mi todo, mi bien;",
+        "de día y de noche él es mi sostén."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús es mi luz, mi todo, mi bien;",
+        "de día y de noche él es mi sostén."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Jesús es mi luz, mi todo, mi bien;",
+        "le doy alma y cuerpo y mi mente también."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Entono al Cordero alegre loor;",
+        "con todos sus santos le rindo honor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús es mi luz, mi todo, mi bien;",
+        "de día y de noche él es mi sostén."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús es mi luz, mi todo, mi bien;",
+        "de día y de noche él es mi sostén."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

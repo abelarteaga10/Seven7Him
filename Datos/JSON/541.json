@@ -1,0 +1,80 @@
+{
+  "numero": 541,
+  "titulo": "Señor, reposamos",
+  "audio": "himnos audio/541SeorReposamos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Señor, reposamos en tu santo día,",
+        "cumpliendo el mandato legado por ti.",
+        "Reposo buscamos, Dios nuestro, en tu seno;"
+      ],
+      "inicio_ms": 21080,
+      "fin_ms": 49980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que así ordenaste en el Sinaí,",
+        "que así ordenaste en el Sinaí."
+      ],
+      "inicio_ms": 49980,
+      "fin_ms": 71480
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tus hijos se acercan, oh Dios, a tu trono",
+        "en santa, ferviente, sincera oración,",
+        "pidiéndote escuches su humilde plegaria,"
+      ],
+      "inicio_ms": 71480,
+      "fin_ms": 99680
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y gocen por siempre de tu protección,",
+        "y gocen por siempre de tu protección."
+      ],
+      "inicio_ms": 99680,
+      "fin_ms": 121780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Alienta a tus hijos, que obtengan victoria,",
+        "que puedan fielmente tus leyes cumplir;",
+        "y cuando vinieres, Señor, en tu gloria,"
+      ],
+      "inicio_ms": 121780,
+      "fin_ms": 150180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "que puedan por siempre contigo vivir,",
+        "que puedan por siempre contigo vivir."
+      ],
+      "inicio_ms": 150180,
+      "fin_ms": 172000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 174289
+}

@@ -1,0 +1,99 @@
+{
+  "numero": 241,
+  "titulo": "Perdón te ruego, mi Señor y Dios",
+  "audio": "himnos audio/241PerdnTeRuegoMiSeorYDios.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Si fui motivo de dolor, oh Cristo,",
+        "si por mi causa el débil tropezó;"
+      ],
+      "inicio_ms": 18080,
+      "fin_ms": 35980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "si en tus pisadas caminar no quise,",
+        "perdón te ruego, mi Señor y Dios."
+      ],
+      "inicio_ms": 35980,
+      "fin_ms": 53680
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Escucha, oh Dios, mi confesión humilde",
+        "y líbrame de tentación sutil."
+      ],
+      "inicio_ms": 53680,
+      "fin_ms": 71980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Preserva siempre mi alma en tu rebaño.",
+        "Perdón te ruego, mi Señor y Dios."
+      ],
+      "inicio_ms": 71980,
+      "fin_ms": 88580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si vana y fútil mi palabra ha sido,",
+        "si al que sufría en su dolor dejé;"
+      ],
+      "inicio_ms": 88580,
+      "fin_ms": 107980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "si egoísta fui en mis motivos,",
+        "perdón te ruego, mi Señor y Dios."
+      ],
+      "inicio_ms": 107980,
+      "fin_ms": 126180
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Escucha, oh Dios, mi confesión humilde",
+        "y líbrame de tentación sutil."
+      ],
+      "inicio_ms": 126180,
+      "fin_ms": 144080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Preserva siempre mi alma en tu rebaño.",
+        "Perdón te ruego, mi Señor y Dios."
+      ],
+      "inicio_ms": 144080,
+      "fin_ms": 164700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 168072
+}

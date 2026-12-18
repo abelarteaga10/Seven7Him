@@ -1,0 +1,83 @@
+{
+  "numero": 343,
+  "titulo": "Quiero llegar a ser parte del cielo",
+  "audio": "himnos audio/343QuieroLlegarASerParteDelCielo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Quiero llegar a ser parte del cielo",
+        "y estar preparado aquel día glorioso,",
+        "cantando con los salvados"
+      ],
+      "inicio_ms": 12880,
+      "fin_ms": 41580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y extenderle los brazos a mi Señor.",
+        "Yo quiero estar cuando aparezca en las nubes",
+        "y extenderle los brazos a mi Señor."
+      ],
+      "inicio_ms": 41580,
+      "fin_ms": 70180
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No habrá más muerte ni dolor",
+        "en el hogar celestial;",
+        "Cristo, con su amor,"
+      ],
+      "inicio_ms": 70180,
+      "fin_ms": 96580
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "el llanto borrará.",
+        "Cerca está el día del Señor.",
+        "¡Oh! ¡Qué gozo será estar allí!"
+      ],
+      "inicio_ms": 96580,
+      "fin_ms": 125080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Quiero llegar a ser parte del cielo",
+        "y estar preparado aquel día glorioso,",
+        "cantando con los salvados"
+      ],
+      "inicio_ms": 125080,
+      "fin_ms": 151980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y extenderle los brazos a mi Señor.",
+        "Yo quiero estar cuando aparezca en las nubes",
+        "y extenderle los brazos a mi Señor."
+      ],
+      "inicio_ms": 151980,
+      "fin_ms": 186200
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 189283
+}

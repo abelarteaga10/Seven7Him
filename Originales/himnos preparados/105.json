@@ -1,0 +1,97 @@
+{
+  "numero": 105,
+  "titulo": "Cristo ha resucitado",
+  "audio": "himnos audio/105CristoHaResucitado.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo ha resucitado, ¡aleluya!,",
+        "ya la muerte ha vencido, ¡aleluya!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Con poder y con virtud, ¡aleluya!,",
+        "cautivó la esclavitud. ¡Aleluya!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hasta el polvo se humilló, ¡aleluya!,",
+        "vencedor se levantó, ¡aleluya!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hoy cantamos en verdad, ¡aleluya!,",
+        "su gloriosa majestad. ¡Aleluya!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "A la muerte se entregó, ¡aleluya!,",
+        "el que así nos redimió, ¡aleluya!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Hoy en gloria celestial, ¡aleluya!,",
+        "reina en vida triunfal. ¡Aleluya!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cristo, nuestro Salvador, ¡aleluya!,",
+        "de la muerte vencedor, ¡aleluya!,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "todos te hemos de cantar, ¡aleluya!,",
+        "alabanzas sin cesar. ¡Aleluya!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

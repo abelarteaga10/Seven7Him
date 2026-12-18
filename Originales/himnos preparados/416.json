@@ -1,0 +1,105 @@
+{
+  "numero": 416,
+  "titulo": "¡Oh!, tenga yo la ardiente fe",
+  "audio": "himnos audio/416ohTengaYoLaArdienteFe.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh!, tenga yo la ardiente fe",
+        "que ante enemigos mil",
+        "no temblará ni aun cuando esté,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "ni aun cuando esté",
+        "en la miseria vil,",
+        "en la miseria vil."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tal fe, que no se quejará",
+        "ni bajo corrección,",
+        "en hora amarga afirmará,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "afirmará",
+        "en Dios el corazón,",
+        "en Dios el corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Refulge más si hay tempestad",
+        "rugiendo en derredor,",
+        "y cruzará la oscuridad,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "la oscuridad",
+        "sin dudas ni temor,",
+        "sin dudas ni temor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Oh, dame a mí, Señor, tal fe,",
+        "y, venga bien o mal,",
+        "estando aquí gustar podré,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "gustar podré",
+        "la dicha celestial,",
+        "la dicha celestial."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

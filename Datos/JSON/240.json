@@ -1,0 +1,187 @@
+{
+  "numero": 240,
+  "titulo": "Te ruego, oh Dios",
+  "audio": "himnos audio/240TeRuegoOhDios.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Te ruego, oh Dios: ¡Escúchame a mí!,",
+        "¡ven, gran Libertador!,"
+      ],
+      "inicio_ms": 11980,
+      "fin_ms": 22580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "pues agobiado, anhelo ir a ti.",
+        "¡ven, gran Libertador!"
+      ],
+      "inicio_ms": 22580,
+      "fin_ms": 33380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por áridas montañas yo vagué,",
+        "muy lejos de mi buen Pastor."
+      ],
+      "inicio_ms": 33380,
+      "fin_ms": 45180
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, sálvame y llévame al redil,",
+        "ven, gran Libertador!"
+      ],
+      "inicio_ms": 45180,
+      "fin_ms": 57180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No puedo abrigo en noche oscura hallar,",
+        "¡ven, gran Libertador!,"
+      ],
+      "inicio_ms": 57180,
+      "fin_ms": 67980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "mas luz y vida tú me puedes dar,",
+        "¡ven, gran Libertador!"
+      ],
+      "inicio_ms": 67980,
+      "fin_ms": 78680
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por áridas montañas yo vagué,",
+        "muy lejos de mi buen Pastor."
+      ],
+      "inicio_ms": 78680,
+      "fin_ms": 90380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, sálvame y llévame al redil,",
+        "ven, gran Libertador!"
+      ],
+      "inicio_ms": 90380,
+      "fin_ms": 102580
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Atormentado, sin descanso y paz,",
+        "¡ven, gran Libertador!,"
+      ],
+      "inicio_ms": 102580,
+      "fin_ms": 113280
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "los ojos alzo a tu benigna faz,",
+        "¡ven, gran Libertador!"
+      ],
+      "inicio_ms": 113280,
+      "fin_ms": 123880
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por áridas montañas yo vagué,",
+        "muy lejos de mi buen Pastor."
+      ],
+      "inicio_ms": 123880,
+      "fin_ms": 135980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, sálvame y llévame al redil,",
+        "ven, gran Libertador!"
+      ],
+      "inicio_ms": 135980,
+      "fin_ms": 147980
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Mi voz contrita tú no desoirás,",
+        "¡ven, gran Libertador!,"
+      ],
+      "inicio_ms": 147980,
+      "fin_ms": 158680
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "mi humilde ruego pronto atenderás,",
+        "¡ven, gran Libertador!"
+      ],
+      "inicio_ms": 158680,
+      "fin_ms": 169380
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por áridas montañas yo vagué,",
+        "muy lejos de mi buen Pastor."
+      ],
+      "inicio_ms": 169380,
+      "fin_ms": 182080
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, sálvame y llévame al redil,",
+        "ven, gran Libertador!"
+      ],
+      "inicio_ms": 182080,
+      "fin_ms": 194500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 197068
+}

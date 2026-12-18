@@ -1,0 +1,78 @@
+{
+  "numero": 87,
+  "titulo": "Venid, fieles todos",
+  "audio": "himnos audio/087VenidFielesTodos.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Venid, fieles todos, a Belén marchemos,",
+        "de gozo triunfantes, henchidos de amor,",
+        "y al Rey de los cielos contemplar podremos."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Venid, adoremos; venid, adoremos;",
+        "venid, adoremos a Cristo, el Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En pobre pesebre yace reclinado,",
+        "al hombre ofreciendo eternal salvación,",
+        "el santo Mesías, Verbo humanado."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Venid, adoremos; venid, adoremos;",
+        "venid, adoremos a Cristo, el Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cantad jubilosas, célicas criaturas,",
+        "resuenen los cielos con vuestra canción:",
+        "¡Al Dios bondadoso, gloria en las alturas!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Venid, adoremos; venid, adoremos;",
+        "venid, adoremos a Cristo, el Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "numero": 148,
+  "titulo": "Solo Cristo",
+  "audio": "himnos audio/148SoloCristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Solo Cristo, solo él",
+        "me redime, me da paz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "El anhelo de mi ser",
+        "tan solo Cristo suplirá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

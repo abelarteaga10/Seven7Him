@@ -1,0 +1,143 @@
+{
+  "numero": 216,
+  "titulo": "Dios al pródigo llama",
+  "audio": "himnos audio/216DiosAlPrdigoLlama.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dios al pródigo llama que venga sin tardar.",
+        "Oye pues su voz que hoy te llama a ti."
+      ],
+      "inicio_ms": 13965,
+      "fin_ms": 29827
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Aunque lejos vagabas del paternal hogar,",
+        "amoroso llámate aún."
+      ],
+      "inicio_ms": 29827,
+      "fin_ms": 44419
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Llámate hoy a ti,",
+        "cansado pródigo, ven;"
+      ],
+      "inicio_ms": 44419,
+      "fin_ms": 61598
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "llámate hoy a ti,",
+        "cansado pródigo, ven."
+      ],
+      "inicio_ms": 61598,
+      "fin_ms": 69623
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tierno, amante, paciente, tu Padre implora aún.",
+        "Oye pues su voz que hoy te llama a ti."
+      ],
+      "inicio_ms": 69623,
+      "fin_ms": 85916
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Vuelve mientras abogue por ti el Espíritu;",
+        "amoroso llámate aún."
+      ],
+      "inicio_ms": 85916,
+      "fin_ms": 100177
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Llámate hoy a ti,",
+        "cansado pródigo, ven;"
+      ],
+      "inicio_ms": 100177,
+      "fin_ms": 116842
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "llámate hoy a ti,",
+        "cansado pródigo, ven."
+      ],
+      "inicio_ms": 116842,
+      "fin_ms": 125323
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Ven, recibe el abrazo del Padre celestial.",
+        "Oye pues su voz que hoy te llama a ti."
+      ],
+      "inicio_ms": 125323,
+      "fin_ms": 141539
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Entra alegre al banquete que brinda, sin igual;",
+        "amoroso llámate aún."
+      ],
+      "inicio_ms": 141539,
+      "fin_ms": 156223
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Llámate hoy a ti,",
+        "cansado pródigo, ven;"
+      ],
+      "inicio_ms": 156223,
+      "fin_ms": 173974
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "llámate hoy a ti,",
+        "cansado pródigo, ven."
+      ],
+      "inicio_ms": 173974,
+      "fin_ms": 182453
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 184477
+}

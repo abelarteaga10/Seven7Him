@@ -1,0 +1,141 @@
+{
+  "numero": 392,
+  "titulo": "Hay quien vela mis pisadas",
+  "audio": "himnos audio/392HayQuienVelaMisPisadas.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hay quien vela mis pisadas en la sombra y en la luz;",
+        "por las sendas escarpadas me acompañará Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Por los valles, por los montes, do me lleva su bondad,",
+        "miro yo los horizontes de una nueva claridad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Hay quien vela mis pisadas",
+        "y mi senda trazará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A las célicas moradas",
+        "es Jesús quien me guiará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hay contacto que me explica la presencia del Señor;",
+        "él mis penas santifica y me libra del temor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo con su mano herida protección me puede dar",
+        "cuando cruzo de la vida el inquieto y fiero mar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Hay quien vela mis pisadas",
+        "y mi senda trazará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A las célicas moradas",
+        "es Jesús quien me guiará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tengo Amigo, fiel y amante, de infinita compasión,",
+        "que confiere paz constante al contrito corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En su amor hay eficacia, es amigo siempre fiel,",
+        "hay en él verdad y gracia, es mi escudo y mi broquel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Hay quien vela mis pisadas",
+        "y mi senda trazará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A las célicas moradas",
+        "es Jesús quien me guiará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

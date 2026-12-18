@@ -1,0 +1,143 @@
+{
+  "numero": 596,
+  "titulo": "Edificamos familias",
+  "audio": "himnos audio/596EdificamosFamilias.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "El hogar es lugar donde encontramos",
+        "un refugio de paz y aceptación."
+      ],
+      "inicio_ms": 11180,
+      "fin_ms": 22980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Aunque no compartamos opiniones,",
+        "nos reunimos allí pues hay amor."
+      ],
+      "inicio_ms": 22980,
+      "fin_ms": 34480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Edificamos familias,",
+        "necesitamos del Señor."
+      ],
+      "inicio_ms": 34480,
+      "fin_ms": 45880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él es el único que puede",
+        "llenar nuestras vidas con amor."
+      ],
+      "inicio_ms": 45880,
+      "fin_ms": 57080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Compartimos sonrisas y alegría,",
+        "nuestros sueños se vuelven realidad."
+      ],
+      "inicio_ms": 57080,
+      "fin_ms": 70480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Las palabras de aprecio nunca faltan",
+        "si Jesús es el centro del hogar."
+      ],
+      "inicio_ms": 70480,
+      "fin_ms": 83980
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Edificamos familias,",
+        "necesitamos del Señor."
+      ],
+      "inicio_ms": 83980,
+      "fin_ms": 94280
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él es el único que puede",
+        "llenar nuestras vidas con amor."
+      ],
+      "inicio_ms": 94280,
+      "fin_ms": 107780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tu iglesia, Señor, es la familia",
+        "que nos une, alienta y da valor."
+      ],
+      "inicio_ms": 107780,
+      "fin_ms": 118780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "De distintas naciones y colores,",
+        "pero todos con una misma fe."
+      ],
+      "inicio_ms": 118780,
+      "fin_ms": 130980
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Edificamos familias,",
+        "necesitamos del Señor."
+      ],
+      "inicio_ms": 130980,
+      "fin_ms": 142280
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él es el único que puede",
+        "llenar nuestras vidas con amor."
+      ],
+      "inicio_ms": 142280,
+      "fin_ms": 157700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 159817
+}

@@ -1,0 +1,185 @@
+{
+  "numero": 205,
+  "titulo": "Dadme la Biblia",
+  "audio": "himnos audio/205DadmeLaBiblia.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dadme la Biblia, reluciente estrella,",
+        "norte del nauta en tormentoso mar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "nunca el nublado esconderá su brillo,",
+        "pues las tinieblas puede disipar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dadme la Biblia, santa y clara nueva,",
+        "luz del camino angosto y celestial;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "regla y promesa, ley y amor unidos",
+        "hasta que rompa el alba eternal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Dadme la Biblia, en mi desaliento,",
+        "cuando el pecado cáuseme temor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "dadme los fieles dichos del Maestro;",
+        "siempre me encuentre junto al Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dadme la Biblia, santa y clara nueva,",
+        "luz del camino angosto y celestial;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "regla y promesa, ley y amor unidos",
+        "hasta que rompa el alba eternal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dadme la Biblia, antorcha a mis pisadas",
+        "en la insegura senda terrenal;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "única luz constante en las tinieblas;",
+        "prenda de paz y amparo celestial."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dadme la Biblia, santa y clara nueva,",
+        "luz del camino angosto y celestial;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "regla y promesa, ley y amor unidos",
+        "hasta que rompa el alba eternal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Dadme la Biblia, luz de vida eterna;",
+        "junto al sepulcro su esplendor alzad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "sobre el Jordán destáquense las puertas",
+        "fúlgidas de la célica ciudad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dadme la Biblia, santa y clara nueva,",
+        "luz del camino angosto y celestial;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "regla y promesa, ley y amor unidos",
+        "hasta que rompa el alba eternal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

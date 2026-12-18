@@ -1,0 +1,143 @@
+{
+  "numero": 483,
+  "titulo": "Cuando al cielo lleguemos",
+  "audio": "himnos audio/483CuandoAlCieloLleguemos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Todos juntos de Jesús cantemos,",
+        "su misericordia y su bondad."
+      ],
+      "inicio_ms": 10080,
+      "fin_ms": 19580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En mansiones celestiales",
+        "nos prepara un bello hogar."
+      ],
+      "inicio_ms": 19580,
+      "fin_ms": 29680
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cuando al cielo lleguemos,",
+        "¡día alegre, bendito aquel será!"
+      ],
+      "inicio_ms": 29680,
+      "fin_ms": 38380
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cuando a Dios veamos,",
+        "¡Victoria! vamos a cantar."
+      ],
+      "inicio_ms": 38380,
+      "fin_ms": 48580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mientras juntos peregrinamos,",
+        "nubes oscurecerán el sol."
+      ],
+      "inicio_ms": 48580,
+      "fin_ms": 58680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Pero cuando el viaje acabe,",
+        "no habrá sombras ni dolor."
+      ],
+      "inicio_ms": 58680,
+      "fin_ms": 67180
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cuando al cielo lleguemos,",
+        "¡día alegre, bendito aquel será!"
+      ],
+      "inicio_ms": 67180,
+      "fin_ms": 76680
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cuando a Dios veamos,",
+        "¡Victoria! vamos a cantar."
+      ],
+      "inicio_ms": 76680,
+      "fin_ms": 86880
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Adelante, el premio nos espera:",
+        "contemplar a nuestro Salvador,"
+      ],
+      "inicio_ms": 86880,
+      "fin_ms": 96680
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "ingresar por los portales,",
+        "y en las calles de oro andar."
+      ],
+      "inicio_ms": 96680,
+      "fin_ms": 105580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cuando al cielo lleguemos,",
+        "¡día alegre, bendito aquel será!"
+      ],
+      "inicio_ms": 105580,
+      "fin_ms": 115180
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cuando a Dios veamos,",
+        "¡Victoria! vamos a cantar."
+      ],
+      "inicio_ms": 115180,
+      "fin_ms": 127600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 129620
+}

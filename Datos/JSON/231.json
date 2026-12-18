@@ -1,0 +1,143 @@
+{
+  "numero": 231,
+  "titulo": "Todo en el altar",
+  "audio": "himnos audio/231TodoEnElAltar.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Anhelaste la paz y crecer en la fe?",
+        "¿bendiciones de Cristo obtener?"
+      ],
+      "inicio_ms": 23680,
+      "fin_ms": 38280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Todo esto tendrás cuando rindas tu ser",
+        "por completo a Jesús en su altar."
+      ],
+      "inicio_ms": 38280,
+      "fin_ms": 52880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Entregaste tu vida entera a Dios?",
+        "¿Le diste tu fiel corazón?"
+      ],
+      "inicio_ms": 52880,
+      "fin_ms": 68280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él te bendecirá y te hará descansar,",
+        "y su paz te dará una canción."
+      ],
+      "inicio_ms": 68280,
+      "fin_ms": 80580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si caminas con Dios en la luz de verdad,",
+        "tendrás paz y poder al andar."
+      ],
+      "inicio_ms": 80580,
+      "fin_ms": 97680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Vivirás, pues, feliz; gozarás libertad;",
+        "si tu vida está en el altar."
+      ],
+      "inicio_ms": 97680,
+      "fin_ms": 112380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Entregaste tu vida entera a Dios?",
+        "¿Le diste tu fiel corazón?"
+      ],
+      "inicio_ms": 112380,
+      "fin_ms": 126980
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él te bendecirá y te hará descansar,",
+        "y su paz te dará una canción."
+      ],
+      "inicio_ms": 126980,
+      "fin_ms": 141780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¿Quién podrá de su amor la grandeza contar?",
+        "¡Cuán feliz con tu Dios estarás!"
+      ],
+      "inicio_ms": 141780,
+      "fin_ms": 156380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Pues te llama el Pastor con su voz celestial,",
+        "pon tu vida entera en su altar."
+      ],
+      "inicio_ms": 156380,
+      "fin_ms": 171180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Entregaste tu vida entera a Dios?",
+        "¿Le diste tu fiel corazón?"
+      ],
+      "inicio_ms": 171180,
+      "fin_ms": 185880
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él te bendecirá y te hará descansar,",
+        "y su paz te dará una canción."
+      ],
+      "inicio_ms": 185880,
+      "fin_ms": 202900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 208927
+}

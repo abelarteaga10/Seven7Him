@@ -1,0 +1,103 @@
+{
+  "numero": 451,
+  "titulo": "Cerca, más cerca",
+  "audio": "himnos audio/451CercaMsCerca.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cerca, más cerca, Cristo, de ti,",
+        "fiel Salvador y mi eterno solaz;",
+        "guárdame junto a tu corazón;"
+      ],
+      "inicio_ms": 18380,
+      "fin_ms": 52080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "siempre me abrigue ese Puerto de paz,",
+        "siempre me abrigue ese Puerto de paz."
+      ],
+      "inicio_ms": 52080,
+      "fin_ms": 84680
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cerca, más cerca; nada traeré,",
+        "nada de mérito, al pie de tu cruz;",
+        "solo mi herido y vil corazón,"
+      ],
+      "inicio_ms": 84680,
+      "fin_ms": 118380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "porque en tu sangre lo limpies, Jesús,",
+        "porque en tu sangre lo limpies, Jesús."
+      ],
+      "inicio_ms": 118380,
+      "fin_ms": 143480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cerca, más cerca: tuyo seré;",
+        "dejo con gozo el pecado falaz,",
+        "todo su orgullo, pompa y placer;"
+      ],
+      "inicio_ms": 143480,
+      "fin_ms": 177080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cristo inmolado es mi eterno solaz,",
+        "Cristo inmolado es mi eterno solaz."
+      ],
+      "inicio_ms": 177080,
+      "fin_ms": 209580
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cerca, más cerca hasta el fin,",
+        "hasta que ancle en el Puerto de amor,",
+        "do por los siglos viva feliz,"
+      ],
+      "inicio_ms": 209580,
+      "fin_ms": 245480
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "cerca, más cerca, de mi Salvador,",
+        "cerca, más cerca, de mi Salvador."
+      ],
+      "inicio_ms": 245480,
+      "fin_ms": 270300
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 276167
+}

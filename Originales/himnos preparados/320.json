@@ -1,0 +1,141 @@
+{
+  "numero": 320,
+  "titulo": "Jamás se dice \"adiós\" allá",
+  "audio": "himnos audio/320JamsSeDiceAdisAll.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuán grato es con amigos vernos",
+        "en tiempo tan veloz;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "mas siempre llega el día triste",
+        "en que se dice \"adiós\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jamás se dice \"adiós\" allá,",
+        "jamás se dice \"adiós\";"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en el país de gozo y paz",
+        "jamás se dice \"adiós\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuán dulce es el consuelo dado",
+        "por ellos al partir:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que cuando venga Cristo en gloria,",
+        "nos hemos de reunir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jamás se dice \"adiós\" allá,",
+        "jamás se dice \"adiós\";"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en el país de gozo y paz",
+        "jamás se dice \"adiós\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Jamás habrá una despedida,",
+        "tan dolorosa aquí;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "mas grata unión y paz eterna",
+        "se gozarán allí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jamás se dice \"adiós\" allá,",
+        "jamás se dice \"adiós\";"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en el país de gozo y paz",
+        "jamás se dice \"adiós\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

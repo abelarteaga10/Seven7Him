@@ -1,0 +1,103 @@
+{
+  "numero": 442,
+  "titulo": "¡Oh! ¡Maestro y Salvador!",
+  "audio": "himnos audio/442ohmaestroYSalvador.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh! ¡Maestro y Salvador!,",
+        "no me dejes desmayar;",
+        "en tu gracia y en tu amor"
+      ],
+      "inicio_ms": 23610,
+      "fin_ms": 39636
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "solo fío sin cesar,",
+        "solo fío sin cesar."
+      ],
+      "inicio_ms": 39636,
+      "fin_ms": 50585
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Pobre y débil sé que soy,",
+        "lo confieso, mi Señor.",
+        "A tus pies rendido estoy,"
+      ],
+      "inicio_ms": 50585,
+      "fin_ms": 68303
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "dame fuerzas y valor,",
+        "dame fuerzas y valor."
+      ],
+      "inicio_ms": 68303,
+      "fin_ms": 78685
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dime tú lo que he de ser,",
+        "las palabras que he de hablar,",
+        "lo que siempre debo hacer,"
+      ],
+      "inicio_ms": 78685,
+      "fin_ms": 94158
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "mientras voy hacia el hogar,",
+        "mientras voy hacia el hogar."
+      ],
+      "inicio_ms": 94158,
+      "fin_ms": 104085
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Solo así feliz seré",
+        "en mi vida espiritual;",
+        "solo así morar podré"
+      ],
+      "inicio_ms": 104085,
+      "fin_ms": 119914
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "en la patria celestial,",
+        "en la patria celestial."
+      ],
+      "inicio_ms": 119914,
+      "fin_ms": 138450
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 142002
+}

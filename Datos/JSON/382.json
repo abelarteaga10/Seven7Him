@@ -1,0 +1,143 @@
+{
+  "numero": 382,
+  "titulo": "A solas al huerto yo voy",
+  "audio": "himnos audio/382ASolasAlHuertoYoVoy.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A solas al huerto yo voy",
+        "cuando duerme aún la floresta;"
+      ],
+      "inicio_ms": 14735,
+      "fin_ms": 26511
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y en quietud y paz con Jesús estoy,",
+        "oyendo absorto allí su voz."
+      ],
+      "inicio_ms": 26511,
+      "fin_ms": 40084
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él conmigo está, puedo oír su voz;",
+        "y me dice que suyo soy;"
+      ],
+      "inicio_ms": 40084,
+      "fin_ms": 52422
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y el encanto que hallo en él allí,",
+        "con nadie podré tener."
+      ],
+      "inicio_ms": 52422,
+      "fin_ms": 65735
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tan dulce es la voz del Señor,",
+        "que las aves guardan silencio;"
+      ],
+      "inicio_ms": 65735,
+      "fin_ms": 80469
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y tan solo se oye esa voz de amor,",
+        "que inmensa paz al alma da."
+      ],
+      "inicio_ms": 80469,
+      "fin_ms": 97242
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él conmigo está, puedo oír su voz;",
+        "y me dice que suyo soy;"
+      ],
+      "inicio_ms": 97242,
+      "fin_ms": 114001
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y el encanto que hallo en él allí,",
+        "con nadie podré tener."
+      ],
+      "inicio_ms": 114001,
+      "fin_ms": 128660
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Con él encantado yo estoy,",
+        "aunque en torno lleguen las sombras;"
+      ],
+      "inicio_ms": 128660,
+      "fin_ms": 143699
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "mas me ordena ir, y a escuchar yo voy,",
+        "su voz doquier la pena esté."
+      ],
+      "inicio_ms": 143699,
+      "fin_ms": 166670
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él conmigo está, puedo oír su voz;",
+        "y me dice que suyo soy;"
+      ],
+      "inicio_ms": 166670,
+      "fin_ms": 181827
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y el encanto que hallo en él allí,",
+        "con nadie podré tener."
+      ],
+      "inicio_ms": 181827,
+      "fin_ms": 189950
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 195553
+}

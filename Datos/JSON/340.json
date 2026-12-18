@@ -1,0 +1,77 @@
+{
+  "numero": 340,
+  "titulo": "¡Oh, qué música divina!",
+  "audio": "himnos audio/340ohQuMsicaDivina.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh, qué música divina se oye desde el mar!",
+        "Embelesa los sentidos esta dulce canción."
+      ],
+      "inicio_ms": 16480,
+      "fin_ms": 31980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Son las voces celestiales, que me invitan a cantar,",
+        "y me dan la bienvenida a la celestial mansión."
+      ],
+      "inicio_ms": 31980,
+      "fin_ms": 53380
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "A orillas del Jordán estoy, meditando en Jesús;",
+        "y ansiosamente anhelo ya su mano estrechar."
+      ],
+      "inicio_ms": 53380,
+      "fin_ms": 68080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Yo te ruego que envíes a tus ángeles de luz;",
+        "haz que pueda yo unirme a ese canto sin par."
+      ],
+      "inicio_ms": 68080,
+      "fin_ms": 90080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Aun con aguas muy profundas y un gran vendaval;",
+        "si Jesús me lo permite, los abismos cruzaré."
+      ],
+      "inicio_ms": 90080,
+      "fin_ms": 103280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Pues su música divina es sublime, sin igual;",
+        "quiero unirme al gran coro y a Cristo cantaré."
+      ],
+      "inicio_ms": 103280,
+      "fin_ms": 130500
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 133956
+}

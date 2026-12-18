@@ -1,0 +1,32 @@
+{
+  "numero": 44,
+  "titulo": "Despídenos con tu bendición",
+  "audio": "himnos audio/044DespdenosConTuBendicin.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Despídenos con tu bendición",
+        "al retirarnos de este lugar;",
+        "que la merced de esta reunión"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en nuestras almas pueda quedar.",
+        "Amén."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

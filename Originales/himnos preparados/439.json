@@ -1,0 +1,75 @@
+{
+  "numero": 439,
+  "titulo": "¡Oh!, quién pudiera andar con Dios",
+  "audio": "himnos audio/439ohQuinPudieraAndarConDios.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh!, quién pudiera andar con Dios,",
+        "su dulce paz gozar,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "volviendo a ver de nuevo el sol",
+        "de santidad y amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Oh!, tiempo aquel en que oí",
+        "la dulce voz de Dios;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "su fiel acento de amor",
+        "oyó mi corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Contrito hoy me acerco a ti,",
+        "pidiendo tu merced."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Perdona el pecado vil",
+        "con que te contristé."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

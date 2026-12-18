@@ -1,0 +1,75 @@
+{
+  "numero": 499,
+  "titulo": "Jesús anduvo por aquí",
+  "audio": "himnos audio/499JessAnduvoPorAqu.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús anduvo por aquí",
+        "haciendo siempre el bien."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Su amor demuestra hoy en ti",
+        "sirviéndole también."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "A todos siempre ayudó,",
+        "amó al pecador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ayuda a aquel por quien murió",
+        "Jesús, tu Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Jesús pagó, de la maldad,",
+        "rescate eficaz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Si siembras hechos de bondad",
+        "cosecharás la paz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

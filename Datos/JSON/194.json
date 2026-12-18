@@ -1,0 +1,143 @@
+{
+  "numero": 194,
+  "titulo": "Vive en mí",
+  "audio": "himnos audio/194ViveEnM.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Vive, Santo Espíritu,",
+        "en este pobre ser;"
+      ],
+      "inicio_ms": 12380,
+      "fin_ms": 23780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y que tu fuego celestial",
+        "transforme mi existir."
+      ],
+      "inicio_ms": 23780,
+      "fin_ms": 34480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vive en mí, vive en mí,",
+        "Santo y fiel Consolador."
+      ],
+      "inicio_ms": 34480,
+      "fin_ms": 46580
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Limpia del mal mi corazón;",
+        "llénalo siempre de tu amor."
+      ],
+      "inicio_ms": 46580,
+      "fin_ms": 59080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Habla, Santo Espíritu,",
+        "háblame con poder;"
+      ],
+      "inicio_ms": 59080,
+      "fin_ms": 69880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y al escuchar tu dulce voz,",
+        "consagre a ti mi ser."
+      ],
+      "inicio_ms": 69880,
+      "fin_ms": 80980
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vive en mí, vive en mí,",
+        "Santo y fiel Consolador."
+      ],
+      "inicio_ms": 80980,
+      "fin_ms": 92980
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Limpia del mal mi corazón;",
+        "llénalo siempre de tu amor."
+      ],
+      "inicio_ms": 92980,
+      "fin_ms": 105680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Santo, Santo Espíritu,",
+        "lléname de fervor,"
+      ],
+      "inicio_ms": 105680,
+      "fin_ms": 116980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "para servirte con amor,",
+        "y sea yo vencedor."
+      ],
+      "inicio_ms": 116980,
+      "fin_ms": 127680
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vive en mí, vive en mí,",
+        "Santo y fiel Consolador."
+      ],
+      "inicio_ms": 127680,
+      "fin_ms": 139980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Limpia del mal mi corazón;",
+        "llénalo siempre de tu amor."
+      ],
+      "inicio_ms": 139980,
+      "fin_ms": 154200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 156056
+}

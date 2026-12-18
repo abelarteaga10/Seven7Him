@@ -1,0 +1,143 @@
+{
+  "numero": 545,
+  "titulo": "Santo día",
+  "audio": "himnos audio/545SantoDa.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Santo día que el Señor",
+        "en Edén santificó"
+      ],
+      "inicio_ms": 11480,
+      "fin_ms": 22780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y lo dio como señal",
+        "del poder que nos creó."
+      ],
+      "inicio_ms": 22780,
+      "fin_ms": 34680
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Santo sábado de paz,",
+        "bendecido del Señor!"
+      ],
+      "inicio_ms": 34680,
+      "fin_ms": 46180
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Siempre el sábado será",
+        "monumento de su amor."
+      ],
+      "inicio_ms": 46180,
+      "fin_ms": 57880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Gran congoja hallará",
+        "quien del mundo siga en pos."
+      ],
+      "inicio_ms": 57880,
+      "fin_ms": 69380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El perfecto gozo está",
+        "en la paz que ofrece Dios."
+      ],
+      "inicio_ms": 69380,
+      "fin_ms": 82180
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Santo sábado de paz,",
+        "bendecido del Señor!"
+      ],
+      "inicio_ms": 82180,
+      "fin_ms": 92380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Siempre el sábado será",
+        "monumento de su amor."
+      ],
+      "inicio_ms": 92380,
+      "fin_ms": 104880
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En el día del Señor,",
+        "santa paz podrá gozar"
+      ],
+      "inicio_ms": 104880,
+      "fin_ms": 116180
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "quien acuda, en la quietud,",
+        "sus palabras a escuchar."
+      ],
+      "inicio_ms": 116180,
+      "fin_ms": 126380
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Santo sábado de paz,",
+        "bendecido del Señor!"
+      ],
+      "inicio_ms": 126380,
+      "fin_ms": 139580
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Siempre el sábado será",
+        "monumento de su amor."
+      ],
+      "inicio_ms": 139580,
+      "fin_ms": 153300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 155272
+}

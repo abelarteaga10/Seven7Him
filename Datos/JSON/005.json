@@ -1,0 +1,77 @@
+{
+  "numero": 5,
+  "titulo": "A ti, glorioso Dios",
+  "audio": "himnos audio/005ATiGloriosoDios.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A ti, glorioso Dios, cantamos alabanzas;",
+        "rendímoste honor por todas tus grandezas."
+      ],
+      "inicio_ms": 13380,
+      "fin_ms": 36380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Nos das tu bendición en nuestra senda aquí;",
+        "nos guiarás, Señor, a tu mansión allí."
+      ],
+      "inicio_ms": 36380,
+      "fin_ms": 61380
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ven siempre, oh gran Dios, muy cerca de nosotros;",
+        "con celo y con fervor queremos ir a otros."
+      ],
+      "inicio_ms": 61380,
+      "fin_ms": 85480
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tu brazo protector del mal nos guardará;",
+        "en lucha y aflicción consuelo nos será."
+      ],
+      "inicio_ms": 85480,
+      "fin_ms": 107580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Oh Padre, eterno Dios, cantámoste loores,",
+        "y al Hijo Redentor, Señor de los señores,"
+      ],
+      "inicio_ms": 107580,
+      "fin_ms": 131680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y al Santo Espíritu, el gran Consolador:",
+        "al grande, trino Dios cantamos con fervor."
+      ],
+      "inicio_ms": 131680,
+      "fin_ms": 156700
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 159242
+}

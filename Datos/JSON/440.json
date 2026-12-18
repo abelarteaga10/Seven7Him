@@ -1,0 +1,99 @@
+{
+  "numero": 440,
+  "titulo": "Quiero, Jesús, contigo andar",
+  "audio": "himnos audio/440QuieroJessContigoAndar.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Quiero, Jesús, contigo andar,",
+        "y en tu servicio trabajar;"
+      ],
+      "inicio_ms": 16480,
+      "fin_ms": 31180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "dime el secreto de saber",
+        "llevar mis cargas con placer."
+      ],
+      "inicio_ms": 31180,
+      "fin_ms": 46280
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Haz que mi lengua sepa hablar",
+        "solo el lenguaje del amor,"
+      ],
+      "inicio_ms": 46280,
+      "fin_ms": 60980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y al extraviado pueda guiar",
+        "hasta el redil de mi Pastor."
+      ],
+      "inicio_ms": 60980,
+      "fin_ms": 75680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tenme a tu lado, enséñame",
+        "a ser paciente, noble y fiel;"
+      ],
+      "inicio_ms": 75680,
+      "fin_ms": 90880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "que en tus pisadas pueda andar,",
+        "y al abatido consolar."
+      ],
+      "inicio_ms": 90880,
+      "fin_ms": 107580
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Dame del cielo aquella fe",
+        "que en la tormenta ve la luz."
+      ],
+      "inicio_ms": 107580,
+      "fin_ms": 120280
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Colme mi alma tu bondad,",
+        "y viva siempre con tu paz."
+      ],
+      "inicio_ms": 120280,
+      "fin_ms": 137800
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 140434
+}

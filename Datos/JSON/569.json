@@ -1,0 +1,160 @@
+{
+  "numero": 569,
+  "titulo": "Id Y predicad el evangelio",
+  "audio": "himnos audio/569IdYPredicadElEvangelio.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [
+    "Coro muy largo: revisar legibilidad"
+  ],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oíd, oíd lo que nos manda el Salvador:",
+        "\"Marchad, marchad, y proclamad mi amor;"
+      ],
+      "inicio_ms": 10880,
+      "fin_ms": 20580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "pues he aquí yo con vosotros estaré;",
+        "los días todos hasta el fin os guardaré\"."
+      ],
+      "inicio_ms": 20580,
+      "fin_ms": 31380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Id, id por el mundo;",
+        "id, id y predicad el evangelio.",
+        "Id, id, va adelante",
+        "el todopoderoso Salvador.",
+        "Gloria, gloria, aleluya a Jesús."
+      ],
+      "inicio_ms": 31380,
+      "fin_ms": 54280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Gloria, gloria, aleluya a Jesús.",
+        "Nuestras almas él salvó,",
+        "nuestras manchas él lavó;",
+        "proclamemos, pues, a todos su amor."
+      ],
+      "inicio_ms": 54280,
+      "fin_ms": 69680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mirad, mirad la condición del pecador;",
+        "¡qué triste es! ¡qué llena de dolor!"
+      ],
+      "inicio_ms": 69680,
+      "fin_ms": 79480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Sin luz, sin paz, camina a la destrucción,",
+        "y no conoce el gran peligro en que está."
+      ],
+      "inicio_ms": 79480,
+      "fin_ms": 89980
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Id, id por el mundo;",
+        "id, id y predicad el evangelio.",
+        "Id, id, va adelante",
+        "el todopoderoso Salvador.",
+        "Gloria, gloria, aleluya a Jesús."
+      ],
+      "inicio_ms": 89980,
+      "fin_ms": 113380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Gloria, gloria, aleluya a Jesús.",
+        "Nuestras almas él salvó,",
+        "nuestras manchas él lavó;",
+        "proclamemos, pues, a todos su amor."
+      ],
+      "inicio_ms": 113380,
+      "fin_ms": 129080
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Salid, salid, embajadores del Señor;",
+        "buscad, buscad al pobre pecador."
+      ],
+      "inicio_ms": 129080,
+      "fin_ms": 138480
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Aprovechad el tiempo que el Señor os da,",
+        "pues pronto el día de salud acabará."
+      ],
+      "inicio_ms": 138480,
+      "fin_ms": 150280
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Id, id por el mundo;",
+        "id, id y predicad el evangelio.",
+        "Id, id, va adelante",
+        "el todopoderoso Salvador.",
+        "Gloria, gloria, aleluya a Jesús."
+      ],
+      "inicio_ms": 150280,
+      "fin_ms": 173480
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Gloria, gloria, aleluya a Jesús.",
+        "Nuestras almas él salvó,",
+        "nuestras manchas él lavó;",
+        "proclamemos, pues, a todos su amor."
+      ],
+      "inicio_ms": 173480,
+      "fin_ms": 189300
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 191478
+}

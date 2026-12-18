@@ -1,0 +1,67 @@
+{
+  "numero": 463,
+  "titulo": "Mi oración",
+  "audio": "himnos audio/463MiOracin.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Que mi vida, cada día,",
+        "cada paso que dé"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "sea un cuadro de amor,",
+        "cual Cristo fue.",
+        "Y que crezca en Jesús,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que conozca",
+        "más y más de su amor",
+        "y aumente mi fe."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hasta el día feliz",
+        "cuando junto a él",
+        "pueda siempre vivir"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en su gloria:",
+        "es mi oración."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

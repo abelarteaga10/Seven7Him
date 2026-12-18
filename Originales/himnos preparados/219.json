@@ -1,0 +1,185 @@
+{
+  "numero": 219,
+  "titulo": "Tan triste y tan lejos de Dios",
+  "audio": "himnos audio/219TanTristeYTanLejosDeDios.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tan triste y tan lejos de Dios me sentí",
+        "y sin el perdón de Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mas cuando su voz amorosa oí",
+        "que dijo: \"Oh, ven a la luz\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo todo dejé para andar en la luz,",
+        "no moro en tinieblas ya más;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "encuentro la paz en seguir a Jesús",
+        "y vivo en la luz de su faz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Qué amigo tan dulce es el tierno Jesús!",
+        "¡Tan lleno de paz y de amor!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "De todo este mundo es la fúlgida luz",
+        "el nombre del buen Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo todo dejé para andar en la luz,",
+        "no moro en tinieblas ya más;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "encuentro la paz en seguir a Jesús",
+        "y vivo en la luz de su faz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "De mi alma el anhelo por siempre será",
+        "más cerca vivir de la cruz,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "do santo poder y pureza me da",
+        "la sangre de Cristo Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo todo dejé para andar en la luz,",
+        "no moro en tinieblas ya más;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "encuentro la paz en seguir a Jesús",
+        "y vivo en la luz de su faz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¡Oh! ven a Jesús, infeliz pecador;",
+        "no vagues a ciegas ya más."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Sí, ven a Jesús, tu benigno Señor,",
+        "que en él salvación hallarás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo todo dejé para andar en la luz,",
+        "no moro en tinieblas ya más;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "encuentro la paz en seguir a Jesús",
+        "y vivo en la luz de su faz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "numero": 292,
+  "titulo": "Por fe en Cristo, el Redentor",
+  "audio": "himnos audio/292PorFeEnCristoElRedentor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Por fe en Cristo, el Redentor,",
+        "se salva hoy el pecador;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "aunque sin merecer perdón,",
+        "recibe plena salvación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, gracia excelsa del amor,",
+        "que Dios perdone al pecador!",
+        "Si quiere presto confesar"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "sus culpas, y en Jesús confiar,",
+        "encontrará la salvación,",
+        "pues él obró la redención."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "La vida antigua ya pasó",
+        "y todo en nuevo se tornó,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y aunque nada tenga aquí,",
+        "herencia eterna tiene allí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, gracia excelsa del amor,",
+        "que Dios perdone al pecador!",
+        "Si quiere presto confesar"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "sus culpas, y en Jesús confiar,",
+        "encontrará la salvación,",
+        "pues él obró la redención."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Aquí cual peregrino es;",
+        "mansión allá tendrá después,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "arriba en gloria con Jesús,",
+        "quien redimiole en la cruz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, gracia excelsa del amor,",
+        "que Dios perdone al pecador!",
+        "Si quiere presto confesar"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "sus culpas, y en Jesús confiar,",
+        "encontrará la salvación,",
+        "pues él obró la redención."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

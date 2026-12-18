@@ -1,0 +1,111 @@
+{
+  "numero": 215,
+  "titulo": "Con voz benigna te llama Jesús",
+  "audio": "himnos audio/215ConVozBenignaTeLlamaJess.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Con voz benigna te llama Jesús:",
+        "invitación de puro amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Por qué le dejas en vano llamar?",
+        "¿Sordo serás, pecador?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Llámate hoy, llámate hoy,",
+        "hoy ven a Cristo y dile:",
+        "\"Mi alma te doy\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "A los cansados invita Jesús;",
+        "él ve su afán, siente el dolor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tráele tu carga; te la quitará,",
+        "te sostendrá tu Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Llámate hoy, llámate hoy,",
+        "hoy ven a Cristo y dile:",
+        "\"Mi alma te doy\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Siempre aguardándote mira Jesús.",
+        "¡Tanto esperar, con tanto amor!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Ven, oh cargado, trayendo a sus pies",
+        "tu tentación, tu dolor!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Llámate hoy, llámate hoy,",
+        "hoy ven a Cristo y dile:",
+        "\"Mi alma te doy\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "numero": 296,
+  "titulo": "Comprado con sangre por Cristo",
+  "audio": "himnos audio/296CompradoConSangrePorCristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Comprado con sangre por Cristo,",
+        "gozoso al cielo ya voy;"
+      ],
+      "inicio_ms": 16980,
+      "fin_ms": 25880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "librado por gracia infinita,",
+        "cual hijo en su casa estoy."
+      ],
+      "inicio_ms": 25880,
+      "fin_ms": 33880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por él, por él comprado con sangre yo soy;",
+        "con él, con él, con Cristo al cielo yo voy."
+      ],
+      "inicio_ms": 33880,
+      "fin_ms": 51980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Soy libre de pena y culpa,",
+        "su gozo él me hace sentir,"
+      ],
+      "inicio_ms": 51980,
+      "fin_ms": 59980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "él llena de gracia mi alma,",
+        "con él es tan dulce vivir."
+      ],
+      "inicio_ms": 59980,
+      "fin_ms": 67880
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por él, por él comprado con sangre yo soy;",
+        "con él, con él, con Cristo al cielo yo voy."
+      ],
+      "inicio_ms": 67880,
+      "fin_ms": 86280
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En Cristo Jesús yo medito,",
+        "en todo momento y lugar;"
+      ],
+      "inicio_ms": 86280,
+      "fin_ms": 93980
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "por tantas mercedes de Cristo",
+        "su nombre me gozo en loar."
+      ],
+      "inicio_ms": 93980,
+      "fin_ms": 102380
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por él, por él comprado con sangre yo soy;",
+        "con él, con él, con Cristo al cielo yo voy."
+      ],
+      "inicio_ms": 102380,
+      "fin_ms": 120080
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Yo sé que me espera corona,",
+        "la cual a los fieles dará;"
+      ],
+      "inicio_ms": 120080,
+      "fin_ms": 127680
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "me entrego con fe al Maestro,",
+        "sabiendo que me guardará."
+      ],
+      "inicio_ms": 127680,
+      "fin_ms": 136980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por él, por él comprado con sangre yo soy;",
+        "con él, con él, con Cristo al cielo yo voy."
+      ],
+      "inicio_ms": 136980,
+      "fin_ms": 157000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 158720
+}

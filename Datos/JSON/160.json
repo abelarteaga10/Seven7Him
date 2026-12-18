@@ -1,0 +1,143 @@
+{
+  "numero": 160,
+  "titulo": "Viene otra vez nuestro Salvador",
+  "audio": "himnos audio/160VieneOtraVezNuestroSalvador.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Viene otra vez nuestro Salvador, ¡oh, si ya fuera hoy!,",
+        "para reinar con poder y amor, ¡oh, si ya fuera hoy!"
+      ],
+      "inicio_ms": 18580,
+      "fin_ms": 36580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Su fiel iglesia ataviada está con vestiduras de esplendor,",
+        "y en busca del Esposo va. ¡Oh, si ya fuera hoy!"
+      ],
+      "inicio_ms": 36580,
+      "fin_ms": 57380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Gloria!, ¡gloria! Gozo sin fin traerá.",
+        "¡Gloria!, ¡gloria! al coronarle Rey."
+      ],
+      "inicio_ms": 57380,
+      "fin_ms": 75980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Gloria!, ¡gloria! La senda preparad.",
+        "¡Gloria!, ¡gloria! Cristo viene otra vez."
+      ],
+      "inicio_ms": 75980,
+      "fin_ms": 91780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Acabará el poder de Satán, ¡oh, si ya fuera hoy!",
+        "Negras tristezas no se verán, ¡oh, si ya fuera hoy!"
+      ],
+      "inicio_ms": 91780,
+      "fin_ms": 109780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Todos los justos con Cristo irán, a las mansiones de su Señor.",
+        "¿Cuándo estas glorias llegarán? ¡Oh, si ya fuera hoy!"
+      ],
+      "inicio_ms": 109780,
+      "fin_ms": 130180
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Gloria!, ¡gloria! Gozo sin fin traerá.",
+        "¡Gloria!, ¡gloria! al coronarle Rey."
+      ],
+      "inicio_ms": 130180,
+      "fin_ms": 148380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Gloria!, ¡gloria! La senda preparad.",
+        "¡Gloria!, ¡gloria! Cristo viene otra vez."
+      ],
+      "inicio_ms": 148380,
+      "fin_ms": 164780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Fieles a él nos debiera hallar si regresara hoy;",
+        "todos velando con gozo y paz si regresara hoy."
+      ],
+      "inicio_ms": 164780,
+      "fin_ms": 183680
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Multiplicadas señales hay; en el oriente se ve el albor,",
+        "ya más cercano el tiempo está. ¡Oh, si ya fuera hoy!"
+      ],
+      "inicio_ms": 183680,
+      "fin_ms": 203180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Gloria!, ¡gloria! Gozo sin fin traerá.",
+        "¡Gloria!, ¡gloria! al coronarle Rey."
+      ],
+      "inicio_ms": 203180,
+      "fin_ms": 221380
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Gloria!, ¡gloria! La senda preparad.",
+        "¡Gloria!, ¡gloria! Cristo viene otra vez."
+      ],
+      "inicio_ms": 221380,
+      "fin_ms": 239100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 241580
+}

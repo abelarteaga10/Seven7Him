@@ -1,0 +1,143 @@
+{
+  "numero": 542,
+  "titulo": "Amo tu sábado",
+  "audio": "himnos audio/542AmoTuSbado.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Amo tu sábado;",
+        "te adoraré, Señor;"
+      ],
+      "inicio_ms": 20680,
+      "fin_ms": 30180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "pues dulce paz encuentro en él,",
+        "profunda y serena fe."
+      ],
+      "inicio_ms": 30180,
+      "fin_ms": 43180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "angelical",
+        "tu creación cantó;"
+      ],
+      "inicio_ms": 43180,
+      "fin_ms": 52880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "elevaré, también, mi voz",
+        "en gratitud y amor."
+      ],
+      "inicio_ms": 52880,
+      "fin_ms": 64380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Oh, nuestro Creador,",
+        "tu generoso don"
+      ],
+      "inicio_ms": 64380,
+      "fin_ms": 73680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "me santifique en tu amor,",
+        "y así veré tu faz."
+      ],
+      "inicio_ms": 73680,
+      "fin_ms": 84380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "angelical",
+        "tu creación cantó;"
+      ],
+      "inicio_ms": 84380,
+      "fin_ms": 92280
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "elevaré, también, mi voz",
+        "en gratitud y amor."
+      ],
+      "inicio_ms": 92280,
+      "fin_ms": 108380
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y en la Santa Sion",
+        "siempre entonaré"
+      ],
+      "inicio_ms": 108380,
+      "fin_ms": 116580
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "himnos de eterna gratitud",
+        "por tu inefable amor."
+      ],
+      "inicio_ms": 116580,
+      "fin_ms": 133380
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "angelical",
+        "tu creación cantó;"
+      ],
+      "inicio_ms": 133380,
+      "fin_ms": 141680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "elevaré, también, mi voz",
+        "en gratitud y amor."
+      ],
+      "inicio_ms": 141680,
+      "fin_ms": 147100
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 149316
+}

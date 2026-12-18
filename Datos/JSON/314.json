@@ -1,0 +1,113 @@
+{
+  "numero": 314,
+  "titulo": "Cristo, Rey omnipotente",
+  "audio": "himnos audio/314CristoReyOmnipotente.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo, Rey omnipotente,",
+        "victorioso ascendió;"
+      ],
+      "inicio_ms": 9980,
+      "fin_ms": 20080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "con sus manos extendidas",
+        "impartiendo bendición.",
+        "Fue de ángeles su hueste"
+      ],
+      "inicio_ms": 20080,
+      "fin_ms": 35180
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "cuando al cielo ascendió;",
+        "cuando al cielo ascendió."
+      ],
+      "inicio_ms": 35180,
+      "fin_ms": 45780
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Vio Daniel la hora del Juicio",
+        "y los libros del Señor."
+      ],
+      "inicio_ms": 45780,
+      "fin_ms": 55980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En su trono Dios espera",
+        "que descienda el Redentor.",
+        "Ya se acerca, ya se acerca,"
+      ],
+      "inicio_ms": 55980,
+      "fin_ms": 71480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "en las nubes viene ya;",
+        "en las nubes viene ya."
+      ],
+      "inicio_ms": 71480,
+      "fin_ms": 82380
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cúmplese lo revelado,",
+        "la trompeta suena ya."
+      ],
+      "inicio_ms": 82380,
+      "fin_ms": 92980
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Buenos, malos, se deslumbran",
+        "al mirar su majestad.",
+        "Ya regresa, ya regresa,"
+      ],
+      "inicio_ms": 92980,
+      "fin_ms": 107080
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "en las nubes viene ya;",
+        "en las nubes viene ya."
+      ],
+      "inicio_ms": 107080,
+      "fin_ms": 121000
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 124134
+}

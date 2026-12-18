@@ -1,0 +1,141 @@
+{
+  "numero": 388,
+  "titulo": "Debo decir a Cristo",
+  "audio": "himnos audio/388DeboDecirACristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Debo decir a Cristo mis pruebas;",
+        "solo no puedo cargas llevar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo me ayuda en mis angustias;",
+        "pues con amor me puede cuidar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Debo decir a Cristo mis penas;",
+        "solo no puedo cargas llevar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Debo decir a Cristo mis penas;",
+        "solo Jesús las puede aliviar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Debo decirle mis aflicciones;",
+        "él es mi Amigo fiel y leal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando le pido, Cristo me escucha;",
+        "calma mis penas, borra mi mal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Debo decir a Cristo mis penas;",
+        "solo no puedo cargas llevar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Debo decir a Cristo mis penas;",
+        "solo Jesús las puede aliviar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Las atracciones que el mundo ofrece,",
+        "tientan mi alma para pecar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Solo con Cristo llego a ser fuerte",
+        "y por su gracia puedo triunfar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Debo decir a Cristo mis penas;",
+        "solo no puedo cargas llevar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Debo decir a Cristo mis penas;",
+        "solo Jesús las puede aliviar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

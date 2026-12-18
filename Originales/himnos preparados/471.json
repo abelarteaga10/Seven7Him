@@ -1,0 +1,75 @@
+{
+  "numero": 471,
+  "titulo": "Condúceme, Maestro",
+  "audio": "himnos audio/471CondcemeMaestro.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Condúceme, Maestro, por tu bondad,",
+        "y así jamás me falte seguridad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "no puedo un solo paso sin ti andar;",
+        "oh, mi Jesús, sé siempre mi Luminar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En tu amor envuelve mi corazón,",
+        "y dale paz y calma en la aflicción;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que halle en ti reposo allá en la cruz,",
+        "que siempre me halle cerca de ti, Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y cuando fuerte azote la tempestad,",
+        "y al alma desanime la adversidad,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "condúceme, Maestro, por tu bondad,",
+        "y así jamás me falte seguridad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

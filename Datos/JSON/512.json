@@ -1,0 +1,149 @@
+{
+  "numero": 512,
+  "titulo": "Nunca estéis desanimados",
+  "audio": "himnos audio/512NuncaEstisDesanimados.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Nunca estéis desanimados:",
+        "gracia divina obtendréis;"
+      ],
+      "inicio_ms": 19080,
+      "fin_ms": 28080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo os sostiene en la lucha,",
+        "y en su poder triunfaréis."
+      ],
+      "inicio_ms": 28080,
+      "fin_ms": 37280
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nunca os rindáis, nunca os rindáis,",
+        "nunca os rindáis en las pruebas;",
+        "Cristo las desterrará;"
+      ],
+      "inicio_ms": 37280,
+      "fin_ms": 55280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "fiad en Jesús, fiad en Jesús;",
+        "cuanto más duras las luchas,",
+        "tanto más gracia os dará."
+      ],
+      "inicio_ms": 55280,
+      "fin_ms": 74680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si os oprimen las cargas,",
+        "si es sombrío el vivir,"
+      ],
+      "inicio_ms": 74680,
+      "fin_ms": 83580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "ved hacia el lado risueño,",
+        "vuestro camino al seguir."
+      ],
+      "inicio_ms": 83580,
+      "fin_ms": 92680
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nunca os rindáis, nunca os rindáis,",
+        "nunca os rindáis en las pruebas;",
+        "Cristo las desterrará;"
+      ],
+      "inicio_ms": 92680,
+      "fin_ms": 110680
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "fiad en Jesús, fiad en Jesús;",
+        "cuanto más duras las luchas,",
+        "tanto más gracia os dará."
+      ],
+      "inicio_ms": 110680,
+      "fin_ms": 129880
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Nunca estéis desanimados:",
+        "su brazo os sostendrá;"
+      ],
+      "inicio_ms": 129880,
+      "fin_ms": 138780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "siempre confiad en su gracia;",
+        "vuestro luchar premiará."
+      ],
+      "inicio_ms": 138780,
+      "fin_ms": 148080
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nunca os rindáis, nunca os rindáis,",
+        "nunca os rindáis en las pruebas;",
+        "Cristo las desterrará;"
+      ],
+      "inicio_ms": 148080,
+      "fin_ms": 166080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "fiad en Jesús, fiad en Jesús;",
+        "cuanto más duras las luchas,",
+        "tanto más gracia os dará."
+      ],
+      "inicio_ms": 166080,
+      "fin_ms": 187200
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 188970
+}

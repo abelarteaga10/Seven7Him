@@ -1,0 +1,107 @@
+{
+  "numero": 514,
+  "titulo": "¡Despertad, despertad, oh cristianos!",
+  "audio": "himnos audio/514despertadDespertadOhCristianos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Despertad, despertad, oh cristianos!",
+        "Vuestro sueño funesto dejad;",
+        "que el cruel enemigo os acecha, y cautivos os quiere llevar."
+      ],
+      "inicio_ms": 10880,
+      "fin_ms": 33280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Despertad!, las tinieblas pasaron;",
+        "de la noche no sois hijos ya,",
+        "mas lo sois de la luz y del día, y tenéis el deber de luchar."
+      ],
+      "inicio_ms": 33280,
+      "fin_ms": 55280
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Despertad, preparad vuestras armas,",
+        "vuestros lomos ceñid de verdad,",
+        "y calzad vuestros pies, aprestados con el grato evangelio de paz."
+      ],
+      "inicio_ms": 55280,
+      "fin_ms": 76780
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Basta ya de profundas tinieblas,",
+        "basta ya de pereza mortal;",
+        "¡revestid, revestid vuestro pecho con la cota de fe y caridad!"
+      ],
+      "inicio_ms": 76780,
+      "fin_ms": 99180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La gloriosa armadura de Cristo",
+        "acudid con valor a tomar,",
+        "confiando en que el dardo enemigo impotente se ha de quebrar."
+      ],
+      "inicio_ms": 99180,
+      "fin_ms": 121180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Oh cristianos, antorchas del mundo!,",
+        "de esperanza el yelmo tomad,",
+        "levantad de la fe el escudo, y sin miedo corred a luchar."
+      ],
+      "inicio_ms": 121180,
+      "fin_ms": 143480
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "No temáis, pues de Dios revestidos,",
+        "¿qué enemigo venceros podrá,",
+        "si tomáis por espada la Biblia,"
+      ],
+      "inicio_ms": 143480,
+      "fin_ms": 160180
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "la Palabra del Dios de verdad? En la cruz hallaréis la bandera,",
+        "en Jesús hallaréis Capitán;",
+        "en el cielo obtendréis la corona: ¡A luchar! ¡A luchar! ¡A luchar!"
+      ],
+      "inicio_ms": 160180,
+      "fin_ms": 189100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 191007
+}

@@ -1,0 +1,103 @@
+{
+  "numero": 201,
+  "titulo": "Canción del Espíritu",
+  "audio": "himnos audio/201CancinDelEspritu.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oh, deja que el Señor te envuelva",
+        "con su Espíritu de amor;",
+        "satisfaga hoy tu alma y corazón."
+      ],
+      "inicio_ms": 8880,
+      "fin_ms": 42080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Entrégale lo que él te indique,",
+        "y su Espíritu vendrá",
+        "sobre ti y vida nueva te dará."
+      ],
+      "inicio_ms": 42080,
+      "fin_ms": 65880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, ¡oh, Cristo!",
+        "Ven y llénanos."
+      ],
+      "inicio_ms": 65880,
+      "fin_ms": 79980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, ¡oh, Cristo!",
+        "Llénanos de ti."
+      ],
+      "inicio_ms": 79980,
+      "fin_ms": 105080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Alzamos nuestra voz con gozo,",
+        "nuestra alabanza a ti;",
+        "con dulzura te entregamos nuestro ser."
+      ],
+      "inicio_ms": 105080,
+      "fin_ms": 133080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Entrega toda tu tristeza",
+        "en el nombre de Jesús,",
+        "y abundante vida hoy tendrás en él."
+      ],
+      "inicio_ms": 133080,
+      "fin_ms": 157080
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, ¡oh, Cristo!",
+        "Ven y llénanos."
+      ],
+      "inicio_ms": 157080,
+      "fin_ms": 176680
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, ¡oh, Cristo!",
+        "Llénanos de ti."
+      ],
+      "inicio_ms": 176680,
+      "fin_ms": 184400
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 187298
+}

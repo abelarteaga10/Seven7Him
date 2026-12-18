@@ -1,0 +1,99 @@
+{
+  "numero": 13,
+  "titulo": "Al Dios invisible",
+  "audio": "himnos audio/013AlDiosInvisible.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Al Dios invisible, al Rey inmortal,",
+        "que habita en la altura y en la santidad;"
+      ],
+      "inicio_ms": 15480,
+      "fin_ms": 29280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Anciano de días, Señor sin igual,",
+        "rendimos honores con sinceridad."
+      ],
+      "inicio_ms": 29280,
+      "fin_ms": 43180
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Sin prisa, ni pausa, constante y leal,",
+        "gobiernas el mundo con solicitud;"
+      ],
+      "inicio_ms": 43180,
+      "fin_ms": 58580
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "tú muestras a todos justicia imparcial;",
+        "abundas en gracia, amor y virtud."
+      ],
+      "inicio_ms": 58580,
+      "fin_ms": 71180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "De cada ser vivo tú eres autor;",
+        "sustentas la vida de todo mortal."
+      ],
+      "inicio_ms": 71180,
+      "fin_ms": 84180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Nosotros morimos, cual por al calor;",
+        "mas tú permaneces por siempre inmortal."
+      ],
+      "inicio_ms": 84180,
+      "fin_ms": 100980
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Señor, te rodea infinito fulgor;",
+        "los ángeles cubren su rostro ante ti."
+      ],
+      "inicio_ms": 100980,
+      "fin_ms": 115080
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Nosotros con gran reverencia y fervor,",
+        "te damos sincera alabanza aquí."
+      ],
+      "inicio_ms": 115080,
+      "fin_ms": 136700
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 139546
+}

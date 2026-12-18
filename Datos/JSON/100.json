@@ -1,0 +1,99 @@
+{
+  "numero": 100,
+  "titulo": "¡Dulces momentos!",
+  "audio": "himnos audio/100dulcesMomentos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Dulces momentos consoladores",
+        "los que me paso junto a la cruz!"
+      ],
+      "inicio_ms": 9880,
+      "fin_ms": 29480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Allí sufriendo crueles dolores",
+        "veo al Cordero, Cristo Jesús."
+      ],
+      "inicio_ms": 29480,
+      "fin_ms": 49080
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "De sus heridas, la viva fuente",
+        "de pura sangre veo manar,"
+      ],
+      "inicio_ms": 49080,
+      "fin_ms": 68680
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que, salpicando mi impura frente,",
+        "la infame culpa logra borrar."
+      ],
+      "inicio_ms": 68680,
+      "fin_ms": 88280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Veo su angustia ya terminada,",
+        "hecha la ofrenda de la expiación;"
+      ],
+      "inicio_ms": 88280,
+      "fin_ms": 107780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "su noble frente, mustia, inclinada,",
+        "y consumada mi redención."
+      ],
+      "inicio_ms": 107780,
+      "fin_ms": 127580
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¡Dulces momentos, ricos en dones,",
+        "de paz y gracia, de vida y luz!"
+      ],
+      "inicio_ms": 127580,
+      "fin_ms": 147080
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Solo hay consuelo y bendiciones,",
+        "cerca de Cristo, junto a la cruz."
+      ],
+      "inicio_ms": 147080,
+      "fin_ms": 169900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 172774
+}

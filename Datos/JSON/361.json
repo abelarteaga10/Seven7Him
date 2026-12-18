@@ -1,0 +1,187 @@
+{
+  "numero": 361,
+  "titulo": "Percibe mi alma un son",
+  "audio": "himnos audio/361PercibeMiAlmaUnSon.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Percibe mi alma un son",
+        "de dulce y alegre canción"
+      ],
+      "inicio_ms": 11880,
+      "fin_ms": 20980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que llevo en mi corazón:",
+        "¡Oh paz, el don de mi Dios!"
+      ],
+      "inicio_ms": 20980,
+      "fin_ms": 35580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Paz, paz, dulce paz,",
+        "don admirable de Dios!"
+      ],
+      "inicio_ms": 35580,
+      "fin_ms": 42980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, paz, maravilla de paz,",
+        "el don de amor de mi Dios!"
+      ],
+      "inicio_ms": 42980,
+      "fin_ms": 55080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "La paz que en la cruz Cristo dio,",
+        "do todas mis deudas pagó,"
+      ],
+      "inicio_ms": 55080,
+      "fin_ms": 65680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "en mí fiel cimiento echó.",
+        "¡Oh paz, el don de mi Dios!"
+      ],
+      "inicio_ms": 65680,
+      "fin_ms": 78780
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Paz, paz, dulce paz,",
+        "don admirable de Dios!"
+      ],
+      "inicio_ms": 78780,
+      "fin_ms": 86280
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, paz, maravilla de paz,",
+        "el don de amor de mi Dios!"
+      ],
+      "inicio_ms": 86280,
+      "fin_ms": 97980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Por rey al Señor coroné,",
+        "y mi alma de paz se llenó"
+      ],
+      "inicio_ms": 97980,
+      "fin_ms": 108480
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y halló el don más rico mi fe:",
+        "¡la paz, el don de mi Dios!"
+      ],
+      "inicio_ms": 108480,
+      "fin_ms": 122280
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Paz, paz, dulce paz,",
+        "don admirable de Dios!"
+      ],
+      "inicio_ms": 122280,
+      "fin_ms": 129780
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, paz, maravilla de paz,",
+        "el don de amor de mi Dios!"
+      ],
+      "inicio_ms": 129780,
+      "fin_ms": 141780
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "En paz con Jesús moraré,",
+        "y cuando a su lado esté"
+      ],
+      "inicio_ms": 141780,
+      "fin_ms": 151880
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "su paz inefable tendré,",
+        "¡la paz, el don de mi Dios!"
+      ],
+      "inicio_ms": 151880,
+      "fin_ms": 164680
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Paz, paz, dulce paz,",
+        "don admirable de Dios!"
+      ],
+      "inicio_ms": 164680,
+      "fin_ms": 173280
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, paz, maravilla de paz,",
+        "el don de amor de mi Dios!"
+      ],
+      "inicio_ms": 173280,
+      "fin_ms": 186600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 189283
+}

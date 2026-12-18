@@ -1,0 +1,143 @@
+{
+  "numero": 325,
+  "titulo": "No puede el mundo ser mi hogar",
+  "audio": "himnos audio/325NoPuedeElMundoSerMiHogar.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "No puede el mundo ser mi hogar,",
+        "sus bienes han de perecer;"
+      ],
+      "inicio_ms": 11280,
+      "fin_ms": 23880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "anhelo pronto a Sion llegar",
+        "y a mi Maestro ver."
+      ],
+      "inicio_ms": 23880,
+      "fin_ms": 35080
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Iré al hogar,",
+        "a mi eterno y dulce hogar,"
+      ],
+      "inicio_ms": 35080,
+      "fin_ms": 44580
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "mi hogar;",
+        "sí, iré al hogar que Jesús fue a preparar."
+      ],
+      "inicio_ms": 44580,
+      "fin_ms": 58180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "La muerte allí no existirá;",
+        "tampoco la separación;"
+      ],
+      "inicio_ms": 58180,
+      "fin_ms": 69680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "tristeza nunca más habrá",
+        "en la anhelada Sion."
+      ],
+      "inicio_ms": 69680,
+      "fin_ms": 81880
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Iré al hogar,",
+        "a mi eterno y dulce hogar,"
+      ],
+      "inicio_ms": 81880,
+      "fin_ms": 91380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "mi hogar;",
+        "sí, iré al hogar que Jesús fue a preparar."
+      ],
+      "inicio_ms": 91380,
+      "fin_ms": 105980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Deseo pronto arribar",
+        "al puerto de la eterna paz."
+      ],
+      "inicio_ms": 105980,
+      "fin_ms": 116580
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Con Cristo quiero allí reinar",
+        "dejando el mundo atrás."
+      ],
+      "inicio_ms": 116580,
+      "fin_ms": 128480
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Iré al hogar,",
+        "a mi eterno y dulce hogar,"
+      ],
+      "inicio_ms": 128480,
+      "fin_ms": 138080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "mi hogar;",
+        "sí, iré al hogar que Jesús fue a preparar."
+      ],
+      "inicio_ms": 138080,
+      "fin_ms": 154300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 156578
+}

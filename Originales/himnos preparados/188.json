@@ -1,0 +1,105 @@
+{
+  "numero": 188,
+  "titulo": "Gran alegría",
+  "audio": "himnos audio/188GranAlegra.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Doquiera yo puedo ver dolor,",
+        "personas que sufren sin amor,",
+        "muriendo de hambre o enfermedad,",
+        "luchando apenas por vivir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hay muchos que quieren resolver",
+        "los males del mundo sin saber",
+        "que solo en Cristo existe el poder",
+        "que puede cambiar la realidad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Gran alegría inundó mi corazón",
+        "cuando escuché que Cristo pronto volverá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Gran alegría y emoción llenó mi ser",
+        "por lo que Cristo hizo y hará por mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En breve habrá de terminar",
+        "el mundo y toda vanidad;",
+        "el mal y el pecado pronto acabarán;",
+        "Jesús volverá y reinará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Un cielo hermoso puedo ver,",
+        "mirando por medio de la fe.",
+        "El brillo del mundo se apagará;",
+        "la luz de Jesús me alumbrará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Gran alegría inundó mi corazón",
+        "cuando escuché que Cristo pronto volverá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Gran alegría y emoción llenó mi ser",
+        "por lo que Cristo hizo y hará por mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

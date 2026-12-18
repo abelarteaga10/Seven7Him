@@ -1,0 +1,187 @@
+{
+  "numero": 559,
+  "titulo": "No te dé temor",
+  "audio": "himnos audio/559NoTeDTemor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "No te dé temor hablar por Cristo,",
+        "haz que brille en ti su luz;"
+      ],
+      "inicio_ms": 23980,
+      "fin_ms": 34880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "al que te salvó confiesa siempre,",
+        "todo debes a Jesús."
+      ],
+      "inicio_ms": 34880,
+      "fin_ms": 45580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No te dé temor, no te dé temor,",
+        "nunca, nunca, nunca."
+      ],
+      "inicio_ms": 45580,
+      "fin_ms": 55980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es tu Salvador amante;",
+        "nunca, pues, te dé temor."
+      ],
+      "inicio_ms": 55980,
+      "fin_ms": 68080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No te dé temor vivir por Cristo",
+        "cuanto de tu parte esté;"
+      ],
+      "inicio_ms": 68080,
+      "fin_ms": 78780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "obra con amor, con fe y constancia:",
+        "tus trabajos premiará."
+      ],
+      "inicio_ms": 78780,
+      "fin_ms": 89380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No te dé temor, no te dé temor,",
+        "nunca, nunca, nunca."
+      ],
+      "inicio_ms": 89380,
+      "fin_ms": 100180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es tu Salvador amante;",
+        "nunca, pues, te dé temor."
+      ],
+      "inicio_ms": 100180,
+      "fin_ms": 117480
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "No te dé temor sufrir por Cristo",
+        "los reproches, o el dolor;"
+      ],
+      "inicio_ms": 117480,
+      "fin_ms": 122880
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "sufre con amor tus pruebas todas,",
+        "cual sufrió tu Salvador."
+      ],
+      "inicio_ms": 122880,
+      "fin_ms": 133580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No te dé temor, no te dé temor,",
+        "nunca, nunca, nunca."
+      ],
+      "inicio_ms": 133580,
+      "fin_ms": 144180
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es tu Salvador amante;",
+        "nunca, pues, te dé temor."
+      ],
+      "inicio_ms": 144180,
+      "fin_ms": 156580
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "No te dé temor morir por Cristo:",
+        "vida y verdad es él;"
+      ],
+      "inicio_ms": 156580,
+      "fin_ms": 168080
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "él te llevará con gran ternura",
+        "a su célico vergel."
+      ],
+      "inicio_ms": 168080,
+      "fin_ms": 178680
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No te dé temor, no te dé temor,",
+        "nunca, nunca, nunca."
+      ],
+      "inicio_ms": 178680,
+      "fin_ms": 190280
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es tu Salvador amante;",
+        "nunca, pues, te dé temor."
+      ],
+      "inicio_ms": 190280,
+      "fin_ms": 203000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 205949
+}

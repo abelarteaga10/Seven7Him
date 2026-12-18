@@ -1,0 +1,114 @@
+{
+  "numero": 280,
+  "titulo": "Ser semejante a Jesús",
+  "audio": "himnos audio/280SerSemejanteAJess.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ser semejante a Jesús",
+        "es lo que más deseo en la vida.",
+        "Ser semejante a Jesús"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "es el ansia sincera de todo mi ser.",
+        "Ser semejante a Jesús:",
+        "la ilusión para mí más querida."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Para hallar en la vida alegría y poder,",
+        "quiero ser más semejante a Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ser semejante a Jesús",
+        "es el punto inicial de partida.",
+        "Ser semejante a Jesús"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "es la ruta segura de mi caminar.",
+        "Ser semejante a Jesús:",
+        "el destino final de mi vida."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Para hallar en la vida alegría y poder,",
+        "quiero ser más semejante a Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Ser semejante a Jesús",
+        "es mi diaria comida y bebida.",
+        "Ser semejante a Jesús:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "el modelo perfecto que quiero imitar.",
+        "Ser semejante a Jesús",
+        "es el canto que entona mi vida."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Para hallar en la vida alegría y poder,",
+        "quiero ser más semejante a Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "numero": 152,
+  "titulo": "A ti, Jesús",
+  "audio": "himnos audio/152ATiJess.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A ti, Jesús, alzaré mi voz,",
+        "para adorarte, mi Salvador.",
+        "Acepta hoy, mi Rey y Señor,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "el humilde don de mi amor",
+        "en oración."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

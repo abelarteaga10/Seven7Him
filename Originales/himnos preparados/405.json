@@ -1,0 +1,75 @@
+{
+  "numero": 405,
+  "titulo": "Sé quién es Jesús",
+  "audio": "himnos audio/405SQuienEsJess.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "No tengo duda, sé quién es Jesús;",
+        "ya no me engañará el tentador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él es mi Salvador, mi Amigo fiel;",
+        "me guía siempre con su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él es mi Salvador, mi Amigo fiel,",
+        "me guía siempre con su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Estoy contento, pues conmigo está",
+        "a toda hora y en cualquier lugar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él es mi Salvador, mi Amigo fiel;",
+        "me guía siempre con su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él es mi Salvador, mi Amigo fiel,",
+        "me guía siempre con su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

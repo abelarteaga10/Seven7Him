@@ -1,0 +1,31 @@
+{
+  "numero": 135,
+  "titulo": "Cristo, nombre sublime",
+  "audio": "himnos audio/135CristoNombreSublime.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo, nombre sublime,",
+        "Salvador nuestro, glorioso Dios;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "es Emanuel, Dios con nosotros,",
+        "Palabra viva, gran Redentor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

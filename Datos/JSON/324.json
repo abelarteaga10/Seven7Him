@@ -1,0 +1,143 @@
+{
+  "numero": 324,
+  "titulo": "Pronto yo veré a Jesús",
+  "audio": "himnos audio/324ProntoYoVerAJess.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Pronto yo veré a Jesús el Rey",
+        "con su hueste angelical;"
+      ],
+      "inicio_ms": 11880,
+      "fin_ms": 23380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en la bella tierra do moraré,",
+        "cara a cara lo veré."
+      ],
+      "inicio_ms": 23380,
+      "fin_ms": 33880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En su gloria yo veré al Rey,",
+        "y loores siempre cantaré;"
+      ],
+      "inicio_ms": 33880,
+      "fin_ms": 45680
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en la cruz murió mi Jesús por mí",
+        "y muy pronto lo veré."
+      ],
+      "inicio_ms": 45680,
+      "fin_ms": 57380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En aquella tierra de paz y amor",
+        "no habrá oscuridad,"
+      ],
+      "inicio_ms": 57380,
+      "fin_ms": 68980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "pues el resplandor de mi Salvador",
+        "siempre me iluminará."
+      ],
+      "inicio_ms": 68980,
+      "fin_ms": 79880
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En su gloria yo veré al Rey,",
+        "y loores siempre cantaré;"
+      ],
+      "inicio_ms": 79880,
+      "fin_ms": 91080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en la cruz murió mi Jesús por mí",
+        "y muy pronto lo veré."
+      ],
+      "inicio_ms": 91080,
+      "fin_ms": 102880
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Redimido allí a Jesús iré",
+        "a rendirle adoración,"
+      ],
+      "inicio_ms": 102880,
+      "fin_ms": 112780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y feliz por siempre le cantaré",
+        "pues me dio la redención."
+      ],
+      "inicio_ms": 112780,
+      "fin_ms": 125480
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En su gloria yo veré al Rey,",
+        "y loores siempre cantaré;"
+      ],
+      "inicio_ms": 125480,
+      "fin_ms": 136780
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en la cruz murió mi Jesús por mí",
+        "y muy pronto lo veré."
+      ],
+      "inicio_ms": 136780,
+      "fin_ms": 150200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 153287
+}

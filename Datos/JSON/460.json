@@ -1,0 +1,143 @@
+{
+  "numero": 460,
+  "titulo": "Quiero estar cerca de Cristo",
+  "audio": "himnos audio/460QuieroEstarCercaDeCristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Quiero estar cerca de Cristo,",
+        "en su presencia habitar."
+      ],
+      "inicio_ms": 18280,
+      "fin_ms": 32980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Siempre yo quiero servirlo,",
+        "siempre a su lado he de andar."
+      ],
+      "inicio_ms": 32980,
+      "fin_ms": 47780
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Quiero estar junto a mi Cristo,",
+        "quiero estar cerca de él."
+      ],
+      "inicio_ms": 47780,
+      "fin_ms": 62380
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es un Amigo constante",
+        "y un Salvador siempre fiel."
+      ],
+      "inicio_ms": 62380,
+      "fin_ms": 77180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Quiero estar cerca de Cristo,",
+        "¡nada me separará!"
+      ],
+      "inicio_ms": 77180,
+      "fin_ms": 91880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Pues por su gracia soy salvo,",
+        "su voluntad he de obrar."
+      ],
+      "inicio_ms": 91880,
+      "fin_ms": 106580
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Quiero estar junto a mi Cristo,",
+        "quiero estar cerca de él."
+      ],
+      "inicio_ms": 106580,
+      "fin_ms": 121180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es un Amigo constante",
+        "y un Salvador siempre fiel."
+      ],
+      "inicio_ms": 121180,
+      "fin_ms": 135980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Quiero estar junto a mi Cristo,",
+        "su fortaleza me da."
+      ],
+      "inicio_ms": 135980,
+      "fin_ms": 150680
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Quiero contar sus bondades,",
+        "y en su sendero avanzar."
+      ],
+      "inicio_ms": 150680,
+      "fin_ms": 165480
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Quiero estar junto a mi Cristo,",
+        "quiero estar cerca de él."
+      ],
+      "inicio_ms": 165480,
+      "fin_ms": 179980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es un Amigo constante",
+        "y un Salvador siempre fiel."
+      ],
+      "inicio_ms": 179980,
+      "fin_ms": 196700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 198635
+}

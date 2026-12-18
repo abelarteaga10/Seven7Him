@@ -1,0 +1,111 @@
+{
+  "numero": 476,
+  "titulo": "¿Muy lejos el hogar está?",
+  "audio": "himnos audio/476muyLejosElHogarEst.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "\"¿Muy lejos el hogar está?\",",
+        "con ansia al guarda pregunté."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "\"Muy pronto el día llegará",
+        "de contemplar al Rey\",",
+        "me contestó; \"no llores más,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "cercano está del viaje el fin;",
+        "alegre entonces entrarás al celestial festín\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Señales muchas se ven ya,",
+        "en cielo, tierra y en el mar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "la aurora luego rayará,",
+        "del anhelado hogar.",
+        "Consuélate, no llores más;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "el Redentor enjugará",
+        "del siervo fiel las lágrimas; descanso le dará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Jesús en breve volverá,",
+        "¡qué pensamiento alentador!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La creación ansiosa está",
+        "de ver al Creador.",
+        "Entonces ya terminará"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "tristeza, muerte y dolor;",
+        "un paraíso se abrirá al pueblo del Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

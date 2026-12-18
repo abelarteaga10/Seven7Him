@@ -1,0 +1,57 @@
+{
+  "numero": 34,
+  "titulo": "En momentos así",
+  "audio": "himnos audio/034EnMomentosAs.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En momentos así",
+        "yo canto canción,"
+      ],
+      "inicio_ms": 11280,
+      "fin_ms": 22780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "canción de amor a mi Cristo.",
+        "En momentos así",
+        "yo busco al Señor,"
+      ],
+      "inicio_ms": 22780,
+      "fin_ms": 41780
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "elevo mi alma a Dios.",
+        "Hoy te adoro, Señor,",
+        "y te alabo, mi Dios;"
+      ],
+      "inicio_ms": 41780,
+      "fin_ms": 59080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "te amo, mi Jesús,",
+        "te amo, mi Señor."
+      ],
+      "inicio_ms": 59080,
+      "fin_ms": 76900
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 80353
+}

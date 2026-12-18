@@ -1,0 +1,31 @@
+{
+  "numero": 25,
+  "titulo": "Siento la presencia del Señor",
+  "audio": "himnos audio/025SientoLaPresenciaDelSeor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Siento la presencia del Señor que está aquí,",
+        "su poder y su gracia, su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Puedo ver en cada rostro su belleza irradiar.",
+        "Siento la presencia del Señor que está aquí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

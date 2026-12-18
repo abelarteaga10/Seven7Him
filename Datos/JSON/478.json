@@ -1,0 +1,117 @@
+{
+  "numero": 478,
+  "titulo": "Sé fiel siempre, hermano",
+  "audio": "himnos audio/478SFielSiempreHermano.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sé fiel siempre, hermano, Jesús volverá.",
+        "La espera se acerca al final.",
+        "Muy pronto estarás junto a él más allá,"
+      ],
+      "inicio_ms": 10580,
+      "fin_ms": 26080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "cantando su himno triunfal.",
+        "Hermano, sé fiel. permanece leal",
+        "al Hijo de Dios, que mostró"
+      ],
+      "inicio_ms": 26080,
+      "fin_ms": 41380
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "profundo, infinito amor, sin igual;",
+        "murió y el rescate pasó."
+      ],
+      "inicio_ms": 41380,
+      "fin_ms": 52580
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Sé fiel siempre, hermano. La Santa Ciudad",
+        "que Cristo nos fue a preparar",
+        "portales de perla abrirá en brevedad,"
+      ],
+      "inicio_ms": 52580,
+      "fin_ms": 68380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "con júbilo, de par en par.",
+        "Entonces, sé fiel, poco resta aquí",
+        "de tanta amargura y dolor."
+      ],
+      "inicio_ms": 68380,
+      "fin_ms": 83580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "La noche oscura de penas se irá.",
+        "Vendrá la mañana de luz."
+      ],
+      "inicio_ms": 83580,
+      "fin_ms": 94880
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Sé fiel, siempre, hermano, que la eternidad",
+        "tendrás tras luchar y vencer.",
+        "Entonces el gozo tu llanto echará,"
+      ],
+      "inicio_ms": 94880,
+      "fin_ms": 110280
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "corona de gloria tendrás.",
+        "¡Hermano, sé fiel! Pronto escucharás",
+        "al buen Salvador pronunciar:"
+      ],
+      "inicio_ms": 110280,
+      "fin_ms": 125980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "\"Muy bien, siervo fiel,",
+        "es la hora de entrar",
+        "al gozo eternal del Señor\"."
+      ],
+      "inicio_ms": 125980,
+      "fin_ms": 139400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 141375
+}

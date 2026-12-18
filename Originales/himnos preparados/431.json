@@ -1,0 +1,56 @@
+{
+  "numero": 431,
+  "titulo": "A él mis problema le doy",
+  "audio": "himnos audio/431AlMisProblemasLeDoy.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A él mis problemas le doy;",
+        "le traigo mis tristezas,",
+        "las pongo a sus pies;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y cada vez que yo no sé qué debo hacer,",
+        "yo le doy mis problemas a él."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "A él mis problemas le doy;",
+        "le traigo mis tristezas,",
+        "las pongo a sus pies;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y cada vez que yo no sé qué debo hacer,",
+        "yo le doy mis tristezas al Señor,",
+        "yo le doy mis problemas a él."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

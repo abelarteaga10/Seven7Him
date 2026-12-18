@@ -1,0 +1,187 @@
+{
+  "numero": 561,
+  "titulo": "Oigo del Señor la voz llamando",
+  "audio": "himnos audio/561OigoDelSeorLaVozLlamando.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oigo del Señor la voz llamando:",
+        "\"¿Quién irá este día a trabajar?"
+      ],
+      "inicio_ms": 13180,
+      "fin_ms": 24880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Quién me traerá a los perdidos?",
+        "¿Quién la senda angosta mostrará?\""
+      ],
+      "inicio_ms": 24880,
+      "fin_ms": 37080
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Habla, oh Dios, háblame;",
+        "habla, y pronto te contestaré;"
+      ],
+      "inicio_ms": 37080,
+      "fin_ms": 47980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "habla, oh Dios, háblame,",
+        "habla, y yo respondo: \"Heme aquí\"."
+      ],
+      "inicio_ms": 47980,
+      "fin_ms": 61580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando el mismo Dios tocó al profeta,",
+        "dándole un nuevo corazón,"
+      ],
+      "inicio_ms": 61580,
+      "fin_ms": 73280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y este oyó la voz que le llamaba:",
+        "\"Heme aquí\", él pronto contestó."
+      ],
+      "inicio_ms": 73280,
+      "fin_ms": 85380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Habla, oh Dios, háblame;",
+        "habla, y pronto te contestaré;"
+      ],
+      "inicio_ms": 85380,
+      "fin_ms": 96880
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "habla, oh Dios, háblame,",
+        "habla, y yo respondo: \"Heme aquí\"."
+      ],
+      "inicio_ms": 96880,
+      "fin_ms": 109680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Muchos miles y millones mueren,",
+        "en la más completa oscuridad;"
+      ],
+      "inicio_ms": 109680,
+      "fin_ms": 121480
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "anda pronto tú a rescatarlos;",
+        "di: \"Maestro, voy con voluntad\"."
+      ],
+      "inicio_ms": 121480,
+      "fin_ms": 132680
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Habla, oh Dios, háblame;",
+        "habla, y pronto te contestaré;"
+      ],
+      "inicio_ms": 132680,
+      "fin_ms": 144480
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "habla, oh Dios, háblame,",
+        "habla, y yo respondo: \"Heme aquí\"."
+      ],
+      "inicio_ms": 144480,
+      "fin_ms": 157980
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Pronto el Redentor vendrá en gloria,",
+        "las trompetas lo anunciarán;"
+      ],
+      "inicio_ms": 157980,
+      "fin_ms": 169780
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y entonces se oirá al Maestro",
+        "que dirá: \"Bien hecho, siervo fiel\"."
+      ],
+      "inicio_ms": 169780,
+      "fin_ms": 180880
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Habla, oh Dios, háblame;",
+        "habla, y pronto te contestaré;"
+      ],
+      "inicio_ms": 180880,
+      "fin_ms": 193780
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "habla, oh Dios, háblame,",
+        "habla, y yo respondo: \"Heme aquí\"."
+      ],
+      "inicio_ms": 193780,
+      "fin_ms": 207700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 209972
+}

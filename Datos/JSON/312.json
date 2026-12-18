@@ -1,0 +1,143 @@
+{
+  "numero": 312,
+  "titulo": "Día grande viene",
+  "audio": "himnos audio/312DaGrandeViene.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Día grande viene, un día grande,",
+        "día grande viene y cerca está,"
+      ],
+      "inicio_ms": 8980,
+      "fin_ms": 18680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "cuando justos y malos separados quedarán.",
+        "¡Oh! hermano, ¿apercibido estás?"
+      ],
+      "inicio_ms": 18680,
+      "fin_ms": 28880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Te hallas listo?, ¿te hallas listo",
+        "para el fallo del gran tribunal?"
+      ],
+      "inicio_ms": 28880,
+      "fin_ms": 38480
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Te hallas listo?,",
+        "¿te hallas listo para el tribunal?"
+      ],
+      "inicio_ms": 38480,
+      "fin_ms": 48680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Día triste viene, un día triste,",
+        "día triste viene y cerca está,"
+      ],
+      "inicio_ms": 48680,
+      "fin_ms": 58880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "cuando: \"Id pecadores, no os conozco\", el Juez dirá.",
+        "¡Oh! hermano, ¿apercibido estás?"
+      ],
+      "inicio_ms": 58880,
+      "fin_ms": 68780
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Te hallas listo?, ¿te hallas listo",
+        "para el fallo del gran tribunal?"
+      ],
+      "inicio_ms": 68780,
+      "fin_ms": 78080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Te hallas listo?,",
+        "¿te hallas listo para el tribunal?"
+      ],
+      "inicio_ms": 78080,
+      "fin_ms": 88280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Día alegre viene, un día alegre,",
+        "día alegre viene y cerca está;"
+      ],
+      "inicio_ms": 88280,
+      "fin_ms": 97880
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "mas su luz brilla solo en los que aman al Señor.",
+        "¡Oh! hermano, ¿apercibido estás?"
+      ],
+      "inicio_ms": 97880,
+      "fin_ms": 108080
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Te hallas listo?, ¿te hallas listo",
+        "para el fallo del gran tribunal?"
+      ],
+      "inicio_ms": 108080,
+      "fin_ms": 117480
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Te hallas listo?,",
+        "¿te hallas listo para el tribunal?"
+      ],
+      "inicio_ms": 117480,
+      "fin_ms": 129900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 134165
+}

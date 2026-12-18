@@ -1,0 +1,143 @@
+{
+  "numero": 53,
+  "titulo": "¡Oh amor de Dios!",
+  "audio": "himnos audio/053ohAmorDeDios.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh amor de Dios!, tu inmensidad, el hombre no podrá contar,",
+        "ni comprender la gran verdad: que Dios al hombre pudo amar."
+      ],
+      "inicio_ms": 25880,
+      "fin_ms": 46080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuando el pecar entró al hogar de Adán y Eva en Edén,",
+        "Dios los sacó, mas prometió un Salvador también."
+      ],
+      "inicio_ms": 46080,
+      "fin_ms": 65880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh amor de Dios!, brotando estás,",
+        "inmensurable, eternal,"
+      ],
+      "inicio_ms": 65880,
+      "fin_ms": 76080
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "por las edades durarás",
+        "inagotable raudal."
+      ],
+      "inicio_ms": 76080,
+      "fin_ms": 86580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si fuera tinta todo el mar, y todo el cielo un gran papel,",
+        "y todo hombre un escritor, y cada hoja un pincel,"
+      ],
+      "inicio_ms": 86580,
+      "fin_ms": 106180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "para expresar su gran amor, no bastarían jamás.",
+        "Él me salvó, y me lavó y me da el cielo además."
+      ],
+      "inicio_ms": 106180,
+      "fin_ms": 125180
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh amor de Dios!, brotando estás,",
+        "inmensurable, eternal,"
+      ],
+      "inicio_ms": 125180,
+      "fin_ms": 136880
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "por las edades durarás",
+        "inagotable raudal."
+      ],
+      "inicio_ms": 136880,
+      "fin_ms": 146580
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Yo sé que el mundo pasará, con cada trama y plan carnal,",
+        "y todo reino caerá, con cada trono mundanal."
+      ],
+      "inicio_ms": 146580,
+      "fin_ms": 166880
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Pero el amor del Redentor por siempre durará;",
+        "la gran canción de salvación su pueblo entonará."
+      ],
+      "inicio_ms": 166880,
+      "fin_ms": 186780
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh amor de Dios!, brotando estás,",
+        "inmensurable, eternal,"
+      ],
+      "inicio_ms": 186780,
+      "fin_ms": 197180
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "por las edades durarás",
+        "inagotable raudal."
+      ],
+      "inicio_ms": 197180,
+      "fin_ms": 211000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 213473
+}

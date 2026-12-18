@@ -1,0 +1,77 @@
+{
+  "numero": 196,
+  "titulo": "Santo Espíritu de Dios",
+  "audio": "himnos audio/196SantoEsprituDeDios.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Santo Espíritu de Dios",
+        "brilla en mi corazón;"
+      ],
+      "inicio_ms": 9280,
+      "fin_ms": 25880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "vuelve en día la oscuridad",
+        "de mi noche de aflicción."
+      ],
+      "inicio_ms": 25880,
+      "fin_ms": 43780
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Poderoso Espíritu,",
+        "limpia este corazón,"
+      ],
+      "inicio_ms": 43780,
+      "fin_ms": 63380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "porque sobre mi alma el mal",
+        "ejerció cruel opresión."
+      ],
+      "inicio_ms": 63380,
+      "fin_ms": 78480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Oh, divino Espíritu,",
+        "mora en mi corazón."
+      ],
+      "inicio_ms": 78480,
+      "fin_ms": 96380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Quita todo ídolo,",
+        "reina en plena posesión."
+      ],
+      "inicio_ms": 96380,
+      "fin_ms": 115600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 118230
+}

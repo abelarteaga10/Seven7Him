@@ -1,0 +1,187 @@
+{
+  "numero": 291,
+  "titulo": "Perdido, fui a mi Jesús",
+  "audio": "himnos audio/291PerdidoFuiAMiJess.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Perdido, fui a mi Jesús.",
+        "Él vio mi condición;"
+      ],
+      "inicio_ms": 11080,
+      "fin_ms": 22280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en mi alma derramó su luz;",
+        "su amor me dio perdón."
+      ],
+      "inicio_ms": 22280,
+      "fin_ms": 33480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Fue primero en la cruz donde yo vi la luz,",
+        "y mi carga de pecado dejé;"
+      ],
+      "inicio_ms": 33480,
+      "fin_ms": 44380
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "fue allí por fe do vi a Jesús,",
+        "y siempre con él feliz seré."
+      ],
+      "inicio_ms": 44380,
+      "fin_ms": 56280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En cruenta cruz mi Salvador",
+        "su sangre derramó"
+      ],
+      "inicio_ms": 56280,
+      "fin_ms": 67580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "por este pobre pecador",
+        "a quien así salvó."
+      ],
+      "inicio_ms": 67580,
+      "fin_ms": 78480
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Fue primero en la cruz donde yo vi la luz,",
+        "y mi carga de pecado dejé;"
+      ],
+      "inicio_ms": 78480,
+      "fin_ms": 89780
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "fue allí por fe do vi a Jesús,",
+        "y siempre con él feliz seré."
+      ],
+      "inicio_ms": 89780,
+      "fin_ms": 101680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Venció la muerte, ¡qué poder!,",
+        "y el Padre le exaltó"
+      ],
+      "inicio_ms": 101680,
+      "fin_ms": 112680
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "al trono, para interceder",
+        "por tales cual soy yo."
+      ],
+      "inicio_ms": 112680,
+      "fin_ms": 124080
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Fue primero en la cruz donde yo vi la luz,",
+        "y mi carga de pecado dejé;"
+      ],
+      "inicio_ms": 124080,
+      "fin_ms": 134980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "fue allí por fe do vi a Jesús,",
+        "y siempre con él feliz seré."
+      ],
+      "inicio_ms": 134980,
+      "fin_ms": 146980
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Aunque él se fue, conmigo está",
+        "el fiel Consolador,"
+      ],
+      "inicio_ms": 146980,
+      "fin_ms": 158080
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "el guía que me llevará",
+        "al reino del Señor."
+      ],
+      "inicio_ms": 158080,
+      "fin_ms": 169280
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Fue primero en la cruz donde yo vi la luz,",
+        "y mi carga de pecado dejé;"
+      ],
+      "inicio_ms": 169280,
+      "fin_ms": 180380
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "fue allí por fe do vi a Jesús,",
+        "y siempre con él feliz seré."
+      ],
+      "inicio_ms": 180380,
+      "fin_ms": 193200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 195500
+}

@@ -1,0 +1,46 @@
+{
+  "numero": 275,
+  "titulo": "Humilde oración",
+  "audio": "himnos audio/275HumildeOracin.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En humilde oración",
+        "quiero dedicar, Señor,",
+        "mi indigno corazón"
+      ],
+      "inicio_ms": 12980,
+      "fin_ms": 30680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "por completo a ti.",
+        "Hazme puro, santo y fiel,",
+        "quiero obedecer tu Ley."
+      ],
+      "inicio_ms": 30680,
+      "fin_ms": 48280
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dame amor, bondad y fe,",
+        "dame tu poder."
+      ],
+      "inicio_ms": 48280,
+      "fin_ms": 65200
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 67239
+}

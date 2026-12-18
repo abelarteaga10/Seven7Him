@@ -1,0 +1,143 @@
+{
+  "numero": 516,
+  "titulo": "¡Firmes y adelante!",
+  "audio": "himnos audio/516firmesYAdelante.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Firmes y adelante, huestes de la fe,",
+        "sin temor alguno, que Jesús nos ve!"
+      ],
+      "inicio_ms": 17480,
+      "fin_ms": 38280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jefe soberano, Cristo al frente va",
+        "y la regia enseña tremolando está."
+      ],
+      "inicio_ms": 38280,
+      "fin_ms": 58880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Firmes y adelante, huestes de la fe,",
+        "sin temor alguno, que Jesús nos ve!"
+      ],
+      "inicio_ms": 58880,
+      "fin_ms": 81480
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Al sagrado nombre de nuestro Adalid,",
+        "tiembla el enemigo, y huye de la lid."
+      ],
+      "inicio_ms": 81480,
+      "fin_ms": 102080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Nuestra es la victoria; dad a Dios loor,",
+        "y óigalo el maligno lleno de pavor."
+      ],
+      "inicio_ms": 102080,
+      "fin_ms": 122680
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Firmes y adelante, huestes de la fe,",
+        "sin temor alguno, que Jesús nos ve!"
+      ],
+      "inicio_ms": 122680,
+      "fin_ms": 145580
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cual potente hueste va la grey de Dios,",
+        "pues de su gran Jefe marcha siempre en pos."
+      ],
+      "inicio_ms": 145580,
+      "fin_ms": 166180
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Es un solo cuerpo y uno es el Señor,",
+        "una la esperanza y uno es el amor."
+      ],
+      "inicio_ms": 166180,
+      "fin_ms": 187180
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Firmes y adelante, huestes de la fe,",
+        "sin temor alguno, que Jesús nos ve!"
+      ],
+      "inicio_ms": 187180,
+      "fin_ms": 209380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Tronos y coronas pueden perecer;",
+        "de Jesús la iglesia firme ha de ser."
+      ],
+      "inicio_ms": 209380,
+      "fin_ms": 230380
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Nada en contra de ella prevalecerá,",
+        "porque la promesa nunca faltará."
+      ],
+      "inicio_ms": 230380,
+      "fin_ms": 250780
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Firmes y adelante, huestes de la fe,",
+        "sin temor alguno, que Jesús nos ve!"
+      ],
+      "inicio_ms": 250780,
+      "fin_ms": 273900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 277368
+}

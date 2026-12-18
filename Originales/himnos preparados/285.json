@@ -1,0 +1,113 @@
+{
+  "numero": 285,
+  "titulo": "Confío en Jesucristo",
+  "audio": "himnos audio/285ConfoEnJesucristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Confío en Jesucristo,",
+        "quien en la cruz murió.",
+        "Por esa muerte invicto"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "al cielo marcho yo.",
+        "Con sangre tan preciosa",
+        "mis culpas lava él:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "la derramó copiosa",
+        "por mí ya Emanuel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Me cubre tu justicia",
+        "de plena protección;",
+        "tú eres mi delicia,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "mi eterna salvación.",
+        "Jesús, en ti descanso;",
+        "reposo tú me das;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "tranquilo, pues, avanzo",
+        "al cielo, donde estás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "A disfrutar invitas.",
+        "Acepto, mi Señor,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "delicias infinitas y celestial amor.",
+        "Espero al fin mirarte,",
+        "oír tu dulce voz;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "espero yo cantarte,",
+        "mi Salvador, mi Dios."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

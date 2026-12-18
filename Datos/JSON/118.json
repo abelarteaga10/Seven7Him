@@ -1,0 +1,187 @@
+{
+  "numero": 118,
+  "titulo": "Cuando estés cansado y abatido",
+  "audio": "himnos audio/118CuandoEstsCansadoYAbatido.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuando estés cansado y abatido,",
+        "dilo a Cristo, dilo a Cristo;"
+      ],
+      "inicio_ms": 10380,
+      "fin_ms": 20680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "angustiado por el gozo huido,",
+        "dilo a Cristo, el Señor,"
+      ],
+      "inicio_ms": 20680,
+      "fin_ms": 31080
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dilo a Cristo, dilo a Cristo,",
+        "él es tu amigo mejor;"
+      ],
+      "inicio_ms": 31080,
+      "fin_ms": 40480
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "otro no hay como él amante hermano;",
+        "dilo a Cristo, el Señor,"
+      ],
+      "inicio_ms": 40480,
+      "fin_ms": 51480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si en ti sientes grande amargura,",
+        "dilo a Cristo, dilo a Cristo;"
+      ],
+      "inicio_ms": 51480,
+      "fin_ms": 61180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "si en tu vida hay faltas ocultadas,",
+        "dilo a Cristo, el Señor."
+      ],
+      "inicio_ms": 61180,
+      "fin_ms": 71080
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dilo a Cristo, dilo a Cristo,",
+        "él es tu amigo mejor;"
+      ],
+      "inicio_ms": 71080,
+      "fin_ms": 81180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "otro no hay como él amante hermano;",
+        "dilo a Cristo, el Señor,"
+      ],
+      "inicio_ms": 81180,
+      "fin_ms": 91680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Si el nublado de tristeza temes,",
+        "dilo a Cristo, dilo a Cristo;"
+      ],
+      "inicio_ms": 91680,
+      "fin_ms": 102480
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "si saber de tu mañana quieres,",
+        "dilo a Cristo, el Señor."
+      ],
+      "inicio_ms": 102480,
+      "fin_ms": 111780
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dilo a Cristo, dilo a Cristo,",
+        "él es tu amigo mejor;"
+      ],
+      "inicio_ms": 111780,
+      "fin_ms": 121880
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "otro no hay como él amante hermano;",
+        "dilo a Cristo, el Señor,"
+      ],
+      "inicio_ms": 121880,
+      "fin_ms": 132380
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¿Te perturba el contemplar la muerte?",
+        "Dilo a Cristo, dilo a Cristo."
+      ],
+      "inicio_ms": 132380,
+      "fin_ms": 142580
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¿En el reino anhelas pronto verte?",
+        "Dilo a Cristo, el Señor."
+      ],
+      "inicio_ms": 142580,
+      "fin_ms": 152380
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dilo a Cristo, dilo a Cristo,",
+        "él es tu amigo mejor;"
+      ],
+      "inicio_ms": 152380,
+      "fin_ms": 162480
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "otro no hay como él amante hermano;",
+        "dilo a Cristo, el Señor,"
+      ],
+      "inicio_ms": 162480,
+      "fin_ms": 174300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 176901
+}

@@ -1,0 +1,44 @@
+{
+  "numero": 389,
+  "titulo": "Conversar con Jesucristo",
+  "audio": "himnos audio/389ConversarConJesucristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Conversar con Jesucristo",
+        "a través de la oración",
+        "llena el alma de alegría,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "trae paz al corazón;",
+        "y si tú también quisieras",
+        "esta bendición gozar,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "dondequiera te encontrares",
+        "no te olvides de orar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

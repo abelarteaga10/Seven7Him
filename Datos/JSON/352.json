@@ -1,0 +1,99 @@
+{
+  "numero": 352,
+  "titulo": "Gozaos, Cristo es Rey",
+  "audio": "himnos audio/352GozaosCristoEsRey.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Gozaos, Cristo es Rey, brindadle todo honor.",
+        "Gozaos y cantad por siempre su loor."
+      ],
+      "inicio_ms": 11680,
+      "fin_ms": 33180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Alzad la voz, os digo que os gocéis",
+        "de todo corazón."
+      ],
+      "inicio_ms": 33180,
+      "fin_ms": 50780
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Jesús, el Salvador, ya reina con amor.",
+        "Lavó las manchas ascendió con gran honor."
+      ],
+      "inicio_ms": 50780,
+      "fin_ms": 73080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Alzad la voz, os digo que os gocéis",
+        "de todo corazón."
+      ],
+      "inicio_ms": 73080,
+      "fin_ms": 89480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Su reino es eternal y nunca fallará;",
+        "la llave de la muerte en su mano está."
+      ],
+      "inicio_ms": 89480,
+      "fin_ms": 111080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Alzad la voz, os digo que os gocéis",
+        "de todo corazón."
+      ],
+      "inicio_ms": 111080,
+      "fin_ms": 128380
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Gozaos y esperad, muy pronto el Juez vendrá;",
+        "a su hogar eterno él os llevará."
+      ],
+      "inicio_ms": 128380,
+      "fin_ms": 150080
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Alzad la voz, os digo que os gocéis",
+        "de todo corazón."
+      ],
+      "inicio_ms": 150080,
+      "fin_ms": 169700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 171990
+}

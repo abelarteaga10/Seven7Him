@@ -1,0 +1,187 @@
+{
+  "numero": 253,
+  "titulo": "Tuyo soy, Jesús",
+  "audio": "himnos audio/253TuyoSoyJess.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tuyo soy, Jesús, pues oí tu voz",
+        "que en amor llamome a mí;"
+      ],
+      "inicio_ms": 11680,
+      "fin_ms": 22980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "mas anhelo en alas de fe subir,",
+        "y más cerca estar de ti."
+      ],
+      "inicio_ms": 22980,
+      "fin_ms": 34280
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Aún más cerca, cerca de tu cruz,",
+        "llévame, oh Salvador;"
+      ],
+      "inicio_ms": 34280,
+      "fin_ms": 45480
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "aún más cerca, cerca, cerca de la luz",
+        "viva yo, ¡oh buen Pastor!"
+      ],
+      "inicio_ms": 45480,
+      "fin_ms": 59080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "A seguirte a ti me consagro hoy,",
+        "motivado por tu amor;"
+      ],
+      "inicio_ms": 59080,
+      "fin_ms": 70380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y mi espíritu, alma y cuerpo doy",
+        "por servirte, mi Señor."
+      ],
+      "inicio_ms": 70380,
+      "fin_ms": 82580
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Aún más cerca, cerca de tu cruz,",
+        "llévame, oh Salvador;"
+      ],
+      "inicio_ms": 82580,
+      "fin_ms": 92980
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "aún más cerca, cerca, cerca de la luz",
+        "viva yo, ¡oh buen Pastor!"
+      ],
+      "inicio_ms": 92980,
+      "fin_ms": 106680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Oh, cuán pura y santa delicia es",
+        "de tu comunión gozar;"
+      ],
+      "inicio_ms": 106680,
+      "fin_ms": 117880
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "conversar contigo y tu dulce voz",
+        "cada día escuchar!"
+      ],
+      "inicio_ms": 117880,
+      "fin_ms": 129180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Aún más cerca, cerca de tu cruz,",
+        "llévame, oh Salvador;"
+      ],
+      "inicio_ms": 129180,
+      "fin_ms": 140480
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "aún más cerca, cerca, cerca de la luz",
+        "viva yo, ¡oh buen Pastor!"
+      ],
+      "inicio_ms": 140480,
+      "fin_ms": 154080
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "De tu gran amor no comprenderé",
+        "cuál es la profundidad,"
+      ],
+      "inicio_ms": 154080,
+      "fin_ms": 165280
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "hasta que contigo Jesús, esté",
+        "en gloriosa eternidad."
+      ],
+      "inicio_ms": 165280,
+      "fin_ms": 177380
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Aún más cerca, cerca de tu cruz,",
+        "llévame, oh Salvador;"
+      ],
+      "inicio_ms": 177380,
+      "fin_ms": 187980
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "aún más cerca, cerca, cerca de la luz",
+        "viva yo, ¡oh buen Pastor!"
+      ],
+      "inicio_ms": 187980,
+      "fin_ms": 203600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 206942
+}

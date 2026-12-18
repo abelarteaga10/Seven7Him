@@ -1,0 +1,99 @@
+{
+  "numero": 187,
+  "titulo": "Aunque anochezca",
+  "audio": "himnos audio/187AunqueAnochezca.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Aunque anochezca, vendrá la aurora",
+        "de un nuevo día primaveral."
+      ],
+      "inicio_ms": 10480,
+      "fin_ms": 30680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Se irán las penas, y Cristo en gloria",
+        "a sus mansiones nos llevará."
+      ],
+      "inicio_ms": 30680,
+      "fin_ms": 50380
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando amanezca, no habrá más sombras;",
+        "no habrá temores, ni tempestad."
+      ],
+      "inicio_ms": 50380,
+      "fin_ms": 69680
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En ese día, que no demora,",
+        "la dicha eterna siempre será."
+      ],
+      "inicio_ms": 69680,
+      "fin_ms": 90180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cuando amanezca, Cristo amoroso,",
+        "con mano amiga nos llevará"
+      ],
+      "inicio_ms": 90180,
+      "fin_ms": 109780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "por las riberas de aquel hermoso",
+        "y transparente mar de cristal."
+      ],
+      "inicio_ms": 109780,
+      "fin_ms": 130680
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cuando amanezca, nos juntaremos",
+        "con redimidos de toda edad."
+      ],
+      "inicio_ms": 130680,
+      "fin_ms": 150280
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "No habrá más llanto, ni \"adiós\" diremos",
+        "en el eterno, feliz hogar."
+      ],
+      "inicio_ms": 150280,
+      "fin_ms": 171300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 173923
+}

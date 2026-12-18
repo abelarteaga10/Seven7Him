@@ -1,0 +1,53 @@
+{
+  "numero": 479,
+  "titulo": "De la mano, Señor",
+  "audio": "himnos audio/479DeLaManoSeor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "De la mano, Señor, guíame cual pastor,",
+        "pues cansado me siento del mal;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en la noche sin luz, ven a mí, buen Jesús,",
+        "guíame al hogar celestial."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando vague sin paz, sé Jesús mi solaz;",
+        "y al sentir que mi vida se va,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "oye tú mi clamor, y sostenme Señor;",
+        "guíame al hogar celestial."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

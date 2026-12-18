@@ -1,0 +1,81 @@
+{
+  "numero": 81,
+  "titulo": "Noche de paz",
+  "audio": "himnos audio/081NocheDePaz.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Noche de paz, noche de amor.",
+        "Todo duerme en derredor.",
+        "Entre los astros que esparcen su luz,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "bella anunciando al niñito Jesús,",
+        "brilla la estrella de paz,",
+        "brilla la estrella de paz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Noche de paz, noche de amor.",
+        "Oye humilde, fiel pastor:",
+        "coros celestes proclaman salud,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "gracias y glorias en gran plenitud,",
+        "por nuestro buen Redentor,",
+        "por nuestro buen Redentor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Noche de paz, noche de amor.",
+        "Ved qué bello resplandor",
+        "luce en el rostro del niño Jesús,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "en el pesebre, del mundo la Luz;",
+        "astro de eterno fulgor,",
+        "astro de eterno fulgor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "numero": 346,
+  "titulo": "¡Feliz el día!",
+  "audio": "himnos audio/346felzElDa.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Feliz el día en que escogí",
+        "servirte, mi Señor y Dios!"
+      ],
+      "inicio_ms": 11680,
+      "fin_ms": 23180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Preciso es que mi gozo en ti",
+        "lo muestre hoy con obra y voz."
+      ],
+      "inicio_ms": 23180,
+      "fin_ms": 33380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Soy feliz! ¡Soy feliz!",
+        "Y en su favor me gozaré.",
+        "En libertad y luz me vi"
+      ],
+      "inicio_ms": 33380,
+      "fin_ms": 47580
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cuando triunfó en mí la fe,",
+        "y el raudal carmesí,",
+        "salud de mi alma enferma fue."
+      ],
+      "inicio_ms": 47580,
+      "fin_ms": 65080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Del mundo oscuro ya salí:",
+        "de Cristo soy y mío es él;"
+      ],
+      "inicio_ms": 65080,
+      "fin_ms": 75480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "su senda con placer seguí,",
+        "resuelto a serie siempre fiel."
+      ],
+      "inicio_ms": 75480,
+      "fin_ms": 86880
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Soy feliz! ¡Soy feliz!",
+        "Y en su favor me gozaré.",
+        "En libertad y luz me vi"
+      ],
+      "inicio_ms": 86880,
+      "fin_ms": 101180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cuando triunfó en mí la fe,",
+        "y el raudal carmesí,",
+        "salud de mi alma enferma fue."
+      ],
+      "inicio_ms": 101180,
+      "fin_ms": 117680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Reposa, débil corazón,",
+        "a tus contiendas pon ya fin;"
+      ],
+      "inicio_ms": 117680,
+      "fin_ms": 127980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "tendrás más noble posesión",
+        "y parte en superior festín."
+      ],
+      "inicio_ms": 127980,
+      "fin_ms": 140080
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Soy feliz! ¡Soy feliz!",
+        "Y en su favor me gozaré.",
+        "En libertad y luz me vi"
+      ],
+      "inicio_ms": 140080,
+      "fin_ms": 153880
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cuando triunfó en mí la fe,",
+        "y el raudal carmesí,",
+        "salud de mi alma enferma fue."
+      ],
+      "inicio_ms": 153880,
+      "fin_ms": 171500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 174341
+}

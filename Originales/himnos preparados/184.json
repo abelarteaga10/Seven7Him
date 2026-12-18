@@ -1,0 +1,97 @@
+{
+  "numero": 184,
+  "titulo": "Nunca te rindas",
+  "audio": "himnos audio/184NuncaTeRindas.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Días hay, lo sé, en que triste te sientes",
+        "y sin esperanza estás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Pero existe un Dios que promete ayudarte,",
+        "y fuerzas tu alma tendrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nunca te rindas, Cristo ya viene,",
+        "y su rostro pronto verás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nunca te rindas, Cristo ya viene;",
+        "nos llevará a su hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Este mundo cruel no será para siempre,",
+        "el mal pronto terminará;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y mi fe en Jesús cada día es más fuerte,",
+        "pues sé que Jesús volverá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nunca te rindas, Cristo ya viene,",
+        "y su rostro pronto verás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nunca te rindas, Cristo ya viene;",
+        "nos llevará a su hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

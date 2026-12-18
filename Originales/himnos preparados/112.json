@@ -1,0 +1,141 @@
+{
+  "numero": 112,
+  "titulo": "Ningún otro me amó cual Cristo",
+  "audio": "himnos audio/112NingnOtroMeAmCualCristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo hallome en la miseria y el pecado,",
+        "lleno estaba el corazón de iniquidad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "mas Jesús abrió sus brazos y amoroso",
+        "guió mis pasos por la senda de verdad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ningún otro me amó cual Cristo,",
+        "no hay amigo tan leal y fiel;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "nadie más limpiar pudiera mis pecados,",
+        "solo Cristo, mi buen Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cada día mi Jesús me da más fuerza,",
+        "hoy entiendo su lenguaje arrobador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Por qué vino él del cielo a salvarme?",
+        "Lo sabré tan solo allá, en su mansión."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ningún otro me amó cual Cristo,",
+        "no hay amigo tan leal y fiel;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "nadie más limpiar pudiera mis pecados,",
+        "solo Cristo, mi buen Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Yo quisiera hablarte del amor de Cristo,",
+        "pues en él hallé un amigo fuerte y fiel,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "por su gracia transformó mi vida entera;",
+        "todo lo que soy aquí lo debo a él."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ningún otro me amó cual Cristo,",
+        "no hay amigo tan leal y fiel;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "nadie más limpiar pudiera mis pecados,",
+        "solo Cristo, mi buen Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

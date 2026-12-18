@@ -1,0 +1,95 @@
+{
+  "numero": 235,
+  "titulo": "La razón de vivir",
+  "audio": "himnos audio/235LaRaznDeVivir.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Si no puedes luchar, si no sientes hoy paz,",
+        "si en tu vida no encuentras sentido,",
+        "si todo lo que haces te parece sin motivo,"
+      ],
+      "inicio_ms": 14880,
+      "fin_ms": 35580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "si no ves una razón para existir.",
+        "Alguien hay que te ve, te conoce muy bien,",
+        "alguien puede llenar tu vacío:"
+      ],
+      "inicio_ms": 35580,
+      "fin_ms": 56080
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "es Jesús, quiere caminar contigo;",
+        "solo tú se lo puedes permitir.",
+        "En Jesús encontré la razón de creer,"
+      ],
+      "inicio_ms": 56080,
+      "fin_ms": 76980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "la razón de vivir y ser feliz;",
+        "nada hay, nada existe, nada llenará tu ser,",
+        "como Jesús, tu Amigo y Salvador."
+      ],
+      "inicio_ms": 76980,
+      "fin_ms": 94280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hoy yo puedo confiar, y mi vida entregar,",
+        "hoy yo puedo hallar el camino;",
+        "es Jesús, quien a salvarme vino;"
+      ],
+      "inicio_ms": 94280,
+      "fin_ms": 117580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "es Jesús a quien hoy podré sentir.",
+        "En Jesús encontré la razón de creer,",
+        "la razón de vivir y ser feliz;"
+      ],
+      "inicio_ms": 117580,
+      "fin_ms": 138680
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "nada hay, nada existe, nada llenará tu ser,",
+        "como Jesús, tu Amigo y Salvador.",
+        "Mi buen Jesús, te doy mi corazón."
+      ],
+      "inicio_ms": 138680,
+      "fin_ms": 166300
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 169273
+}

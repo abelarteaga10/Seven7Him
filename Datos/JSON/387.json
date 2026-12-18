@@ -1,0 +1,99 @@
+{
+  "numero": 387,
+  "titulo": "Aparte del mundo",
+  "audio": "himnos audio/387AparteDelMundo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Aparte del mundo, Señor, me retiro,",
+        "de lucha y tumultos ansioso de huir;"
+      ],
+      "inicio_ms": 15180,
+      "fin_ms": 30280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "de escenas horribles do el mal victorioso",
+        "extiende sus redes y se hace servir."
+      ],
+      "inicio_ms": 30280,
+      "fin_ms": 45980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El sitio apartado, la sombra tranquila,",
+        "convienen al culto de ruego y loor;"
+      ],
+      "inicio_ms": 45980,
+      "fin_ms": 61480
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "tu mano divina los hizo, sin duda,",
+        "en bien del que humilde te sigue, Señor."
+      ],
+      "inicio_ms": 61480,
+      "fin_ms": 77680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Allí, si tu aliento inspira a mi alma,",
+        "y llega la gracia mi pecho a tocar,"
+      ],
+      "inicio_ms": 77680,
+      "fin_ms": 93980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "mis labios podrán, en tu altar encendidos,",
+        "cantar alabanza a tu gloria sin par."
+      ],
+      "inicio_ms": 93980,
+      "fin_ms": 110180
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Te debo tributos de amor y de gracias",
+        "por este abundante y glorioso festín,"
+      ],
+      "inicio_ms": 110180,
+      "fin_ms": 126080
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y cantos que puedan oírse en los cielos",
+        "por años sin cuento, por siglos sin fin."
+      ],
+      "inicio_ms": 126080,
+      "fin_ms": 146700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 149995
+}

@@ -1,0 +1,97 @@
+{
+  "numero": 187,
+  "titulo": "Aunque anochezca",
+  "audio": "himnos audio/187AunqueAnochezca.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Aunque anochezca, vendrá la aurora",
+        "de un nuevo día primaveral."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Se irán las penas, y Cristo en gloria",
+        "a sus mansiones nos llevará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando amanezca, no habrá más sombras;",
+        "no habrá temores, ni tempestad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En ese día, que no demora,",
+        "la dicha eterna siempre será."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cuando amanezca, Cristo amoroso,",
+        "con mano amiga nos llevará"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "por las riberas de aquel hermoso",
+        "y transparente mar de cristal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cuando amanezca, nos juntaremos",
+        "con redimidos de toda edad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "No habrá más llanto, ni \"adiós\" diremos",
+        "en el eterno, feliz hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

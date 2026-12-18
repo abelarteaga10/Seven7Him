@@ -1,0 +1,33 @@
+{
+  "numero": 457,
+  "titulo": "More en mí la belleza del Salvador",
+  "audio": "himnos audio/457MoreEnMiLaBellezaDelSalvador.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "More en mí la belleza del Salvador;",
+        "su pureza tener pueda y fervor."
+      ],
+      "inicio_ms": 8880,
+      "fin_ms": 25780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh, divino Jesús! toma todo mi ser,",
+        "y que puedan en mí tu belleza ver."
+      ],
+      "inicio_ms": 25780,
+      "fin_ms": 44600
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 46289
+}

@@ -1,0 +1,43 @@
+{
+  "numero": 189,
+  "titulo": "Cristo muy pronto vendrá",
+  "audio": "himnos audio/189CristoMuyProntoVendr.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo muy pronto vendrá;",
+        "ya vuelve con poder."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Prometió que volverá, y cumplirá.",
+        "Quiero con Cristo morar",
+        "por la eternidad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Él me promete en el cielo vivir,",
+        "pues vida abundante hay allí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

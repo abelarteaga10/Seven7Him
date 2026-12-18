@@ -1,0 +1,133 @@
+{
+  "numero": 23,
+  "titulo": "¡Silencio! ¡Silencio!",
+  "audio": "himnos audio/023silenciosilencio.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Silencio! ¡Silencio!",
+        "en este lugar;"
+      ],
+      "inicio_ms": 12480,
+      "fin_ms": 24180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡silencio! silencio",
+        "habéis de guardar."
+      ],
+      "inicio_ms": 24180,
+      "fin_ms": 36380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Quedad en silencio",
+        "en este lugar;"
+      ],
+      "inicio_ms": 36380,
+      "fin_ms": 50480
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "silencio, silencio",
+        "guardad al orar."
+      ],
+      "inicio_ms": 50480,
+      "fin_ms": 64580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Silencio! ¡Silencio!",
+        "Es tiempo de orar,",
+        "la gracia divina podréis disfrutar."
+      ],
+      "inicio_ms": 64580,
+      "fin_ms": 84680
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Quedad en silencio",
+        "en este lugar;"
+      ],
+      "inicio_ms": 84680,
+      "fin_ms": 97280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "silencio, silencio",
+        "guardad al orar."
+      ],
+      "inicio_ms": 97280,
+      "fin_ms": 109080
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Silencio! ¡Silencio!",
+        "su amor recordad."
+      ],
+      "inicio_ms": 109080,
+      "fin_ms": 120880
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "A Dios, pues, postrados,",
+        "honor tributad."
+      ],
+      "inicio_ms": 120880,
+      "fin_ms": 133080
+    },
+    {
+      "orden": 10,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Quedad en silencio",
+        "en este lugar;"
+      ],
+      "inicio_ms": 133080,
+      "fin_ms": 147480
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "silencio, silencio",
+        "guardad al orar."
+      ],
+      "inicio_ms": 147480,
+      "fin_ms": 160300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 163161
+}

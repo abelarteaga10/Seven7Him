@@ -1,0 +1,99 @@
+{
+  "numero": 273,
+  "titulo": "Tu vida, oh Salvador",
+  "audio": "himnos audio/273TuVidaOhSalvador.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tu vida, oh Salvador, diste aquí por mí;",
+        "y nada quiero yo hoy negarte a ti."
+      ],
+      "inicio_ms": 14980,
+      "fin_ms": 37580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Rendida mi alma está, servirte ansía ya;",
+        "quiero un tributo dar de amor a ti."
+      ],
+      "inicio_ms": 37580,
+      "fin_ms": 61680
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Al Padre sin cesar ruegas tú por mí;",
+        "en mi debilidad yo confío en ti."
+      ],
+      "inicio_ms": 61680,
+      "fin_ms": 83580
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Quiero mi cruz llevar, tu nombre declarar,",
+        "y un canto entonar de amor a ti."
+      ],
+      "inicio_ms": 83580,
+      "fin_ms": 109880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Ven a mi corazón, vive tú en mí;",
+        "y cada día haré algo para ti."
+      ],
+      "inicio_ms": 109880,
+      "fin_ms": 132380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Al pobre algún favor, curar algún dolor,",
+        "salvar a un pecador, por amor a ti."
+      ],
+      "inicio_ms": 132380,
+      "fin_ms": 157580
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cuanto yo tengo y soy lo entrego a ti.",
+        "En gozo o aflicción quiero serte fiel."
+      ],
+      "inicio_ms": 157580,
+      "fin_ms": 181780
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Y cuando en Sion esté por siempre te daré",
+        "loor con gratitud por amor a ti."
+      ],
+      "inicio_ms": 181780,
+      "fin_ms": 211400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 213525
+}

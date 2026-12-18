@@ -1,0 +1,53 @@
+{
+  "numero": 611,
+  "titulo": "Oh, juventud del Rey",
+  "audio": "himnos audio/611OhJuventudDelRey.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oh, juventud del Rey,",
+        "Jesús nos llama hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Digámosle de corazón:",
+        "mi vida yo te doy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cumplamos la misión,",
+        "que Cristo nos dejó,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "de predicar su amor",
+        "a quien Satán aprisionó."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

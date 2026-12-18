@@ -1,0 +1,99 @@
+{
+  "numero": 109,
+  "titulo": "Un buen amigo tengo yo",
+  "audio": "himnos audio/109UnBuenAmigoTengoYo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Un buen amigo tengo yo, su amor salvó mi vida;",
+        "y por su muerte gozo hoy tal gracia inmerecida."
+      ],
+      "inicio_ms": 17280,
+      "fin_ms": 34080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Y con el lazo de este amor, que nunca se ha cortado,",
+        "seguro puedo siempre andar, a él estoy ligado."
+      ],
+      "inicio_ms": 34080,
+      "fin_ms": 52680
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Un buen amigo tengo yo, el ser me dio al crearme,",
+        "y a sí mismo se entregó a fin de rescatarme."
+      ],
+      "inicio_ms": 52680,
+      "fin_ms": 68480
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Pues, cuanto tengo es todo de él, él mismo me lo ha dado;",
+        "mi vida, fuerza y corazón, a él le he entregado."
+      ],
+      "inicio_ms": 68480,
+      "fin_ms": 85180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Un buen amigo tengo yo, el Todopoderoso,",
+        "que quiere al fin llevarme a mí a su hogar glorioso."
+      ],
+      "inicio_ms": 85180,
+      "fin_ms": 102080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Para animar mi vida aquí, me deja ver su gloria,",
+        "y con la ayuda que me da yo gano la victoria."
+      ],
+      "inicio_ms": 102080,
+      "fin_ms": 119780
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Un buen amigo tengo yo, tan fiel y tan amante;",
+        "mi sabio consejero es, mi protector constante."
+      ],
+      "inicio_ms": 119780,
+      "fin_ms": 135880
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "De quien al mundo tanto amó, jamás podrá apartarme",
+        "ni el mundo, ni la muerte, pues soy suyo para siempre."
+      ],
+      "inicio_ms": 135880,
+      "fin_ms": 154300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 156369
+}

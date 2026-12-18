@@ -1,0 +1,143 @@
+{
+  "numero": 524,
+  "titulo": "Traían en silencio presentes al Señor",
+  "audio": "himnos audio/524TraanEnSilencioPresentesAlSeor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Traían en silencio presentes al Señor;",
+        "su amor humilde y puro les daba gran valor;"
+      ],
+      "inicio_ms": 17880,
+      "fin_ms": 35980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "palabras de consuelo y hechos de bondad,",
+        "Jesús los recibía por su sinceridad."
+      ],
+      "inicio_ms": 35980,
+      "fin_ms": 53780
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Quisieras dar a Cristo",
+        "el más precioso don?"
+      ],
+      "inicio_ms": 53780,
+      "fin_ms": 62780
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Di: \"Cristo, mi Maestro,",
+        "te doy mi corazón\"."
+      ],
+      "inicio_ms": 62780,
+      "fin_ms": 71880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Aparte de los otros un pobre viador",
+        "miraba cómo daban tributos al Señor."
+      ],
+      "inicio_ms": 71880,
+      "fin_ms": 89980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Él nada poseía; sentía gran amor,",
+        "¡Y cuánto anhelaba dar algo de valor!"
+      ],
+      "inicio_ms": 89980,
+      "fin_ms": 107780
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Quisieras dar a Cristo",
+        "el más precioso don?"
+      ],
+      "inicio_ms": 107780,
+      "fin_ms": 116780
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Di: \"Cristo, mi Maestro,",
+        "te doy mi corazón\"."
+      ],
+      "inicio_ms": 116780,
+      "fin_ms": 125880
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "\"Señor\", clamó el hombre, \"acepta tú mi don,",
+        "acepta lo que tengo: mi triste corazón\"."
+      ],
+      "inicio_ms": 125880,
+      "fin_ms": 143680
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Le dijo el buen Maestro al pobre viador:",
+        "\"De todos los presentes es este el mejor\"."
+      ],
+      "inicio_ms": 143680,
+      "fin_ms": 161780
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Quisieras dar a Cristo",
+        "el más precioso don?"
+      ],
+      "inicio_ms": 161780,
+      "fin_ms": 170880
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Di: \"Cristo, mi Maestro,",
+        "te doy mi corazón\"."
+      ],
+      "inicio_ms": 170880,
+      "fin_ms": 182100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 184686
+}

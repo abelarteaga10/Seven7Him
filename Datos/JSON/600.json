@@ -1,0 +1,187 @@
+{
+  "numero": 600,
+  "titulo": "Cuando venga Jesucristo",
+  "audio": "himnos audio/600CuandoVengaJesucristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuando venga Jesucristo",
+        "en busca de joyas,"
+      ],
+      "inicio_ms": 21380,
+      "fin_ms": 33280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "todo niño redimido",
+        "su gema será."
+      ],
+      "inicio_ms": 33280,
+      "fin_ms": 43080
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Como estrellas que brillan",
+        "son los niños que le aman;"
+      ],
+      "inicio_ms": 43080,
+      "fin_ms": 52380
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "son tesoros que adornan",
+        "al Rey y Señor."
+      ],
+      "inicio_ms": 52380,
+      "fin_ms": 68180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Quiere Cristo en su corona",
+        "brillantes estrellas;"
+      ],
+      "inicio_ms": 68180,
+      "fin_ms": 80280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "cada gema que le adorna",
+        "con sangre compró."
+      ],
+      "inicio_ms": 80280,
+      "fin_ms": 93080
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Como estrellas que brillan",
+        "son los niños que le aman;"
+      ],
+      "inicio_ms": 93080,
+      "fin_ms": 101780
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "son tesoros que adornan",
+        "al Rey y Señor."
+      ],
+      "inicio_ms": 101780,
+      "fin_ms": 113280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Él escoge por tesoros",
+        "los niños amados,"
+      ],
+      "inicio_ms": 113280,
+      "fin_ms": 123080
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y en su seno a los corderos",
+        "recibe Jesús."
+      ],
+      "inicio_ms": 123080,
+      "fin_ms": 133180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Como estrellas que brillan",
+        "son los niños que le aman;"
+      ],
+      "inicio_ms": 133180,
+      "fin_ms": 141980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "son tesoros que adornan",
+        "al Rey y Señor."
+      ],
+      "inicio_ms": 141980,
+      "fin_ms": 160080
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Si los niños y las niñas",
+        "acuden a Cristo,"
+      ],
+      "inicio_ms": 160080,
+      "fin_ms": 171280
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "bellas joyas, escogidas,",
+        "serán para él."
+      ],
+      "inicio_ms": 171280,
+      "fin_ms": 181480
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Como estrellas que brillan",
+        "son los niños que le aman;"
+      ],
+      "inicio_ms": 181480,
+      "fin_ms": 190880
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "son tesoros que adornan",
+        "al Rey y Señor."
+      ],
+      "inicio_ms": 190880,
+      "fin_ms": 200200
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 202815
+}

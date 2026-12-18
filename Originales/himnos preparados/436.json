@@ -1,0 +1,97 @@
+{
+  "numero": 436,
+  "titulo": "Él vive hoy",
+  "audio": "himnos audio/436lViveHoy.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dios nos envió a Jesucristo",
+        "para sufrir en mi lugar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Vivió y murió por rescatarme;",
+        "vacía está su tumba, sé que él vive hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él vive hoy, no hay mañana incierto.",
+        "Él vive hoy, ya no hay temor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mi vida tiene más sentido ahora,",
+        "pues mi futuro en sus manos hoy está."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuán dulce es un tierno niño,",
+        "cuánta ternura y gozo da."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Pero es mejor saber que él puede",
+        "triunfar mañana porque Cristo vive hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él vive hoy, no hay mañana incierto.",
+        "Él vive hoy, ya no hay temor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mi vida tiene más sentido ahora,",
+        "pues mi futuro en sus manos hoy está."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

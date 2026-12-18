@@ -1,0 +1,99 @@
+{
+  "numero": 573,
+  "titulo": "Te envío a ti",
+  "audio": "himnos audio/573TeEnvioATi.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Te envío a ti, a un mundo que perece,",
+        "para servir a Dios con devoción."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Te envío a ti, te sostendrá mi gracia,",
+        "y en mi nombre tú podrás vencer."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Te envío a ti, aun mundo desolado",
+        "que olvidó el precio de la cruz;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "ve a decirles cuánto Dios los ama,",
+        "que por salvarlos a su Hijo dio."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tal vez mañana sea ya muy tarde,",
+        "y la cosecha puédase perder."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Hoy es el día, anda y no te tardes,",
+        "contigo iré la mies a recoger."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Te envío a ti, aunque el sendero pase",
+        "por valles negros de tribulación.",
+        "Se acerca el día en que podré decirte:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "buen siervo fiel, recibe el galardón.",
+        "Como el Padre me envió a mí,",
+        "yo te envío a ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

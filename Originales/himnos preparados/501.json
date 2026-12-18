@@ -1,0 +1,44 @@
+{
+  "numero": 501,
+  "titulo": "Mi vida al servicio de Dios",
+  "audio": "himnos audio/501MiVidaAlServicioDeDios.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mi vida al servicio de Dios",
+        "es el lema que vibra en mi ser.",
+        "Al lado de Cristo persisto en vivir,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y así muy feliz siempre estoy.",
+        "Andando, sonriendo, sirviendo,",
+        "cantando al cielo yo voy;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "pues quiero sentir",
+        "el placer de vivir por Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

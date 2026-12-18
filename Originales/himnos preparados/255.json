@@ -1,0 +1,97 @@
+{
+  "numero": 255,
+  "titulo": "Oh Cristo, te adoro",
+  "audio": "himnos audio/255OhCristoTeAdoro.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oh Cristo, te adoro, te acepto por fe;",
+        "por ti los caminos del mal ya dejé;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "de gracia salvaste mi alma, Señor;",
+        "por esto de hinojos te rindo mi amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Me viste perdido y en condenación,",
+        "y desde el Calvario me diste perdón;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "llevaste por mí las espinas, Señor;",
+        "por esto de hinojos te rindo mi amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En todo momento, Jesús, te amaré;",
+        "y mientras yo viva de ti cantaré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En valle de muerte serás mi Pastor;",
+        "por esto de hinojos te rindo mi amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Después, en mansiones de luz celestial,",
+        "de gozo inefable, de gloria eternal,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "darasme corona brillante, Señor;",
+        "por esto de hinojos te rindo mi amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "numero": 386,
+  "titulo": "Hay un lugar de paz",
+  "audio": "himnos audio/386HayUnLugarDePaz.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hay un lugar de paz,",
+        "de sin igual solaz,",
+        "do Cristo alivio a mi alma da."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sólo con él allí,",
+        "lejos del arduo frenesí,",
+        "le entrego mi ansiedad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Voy al jardín a orar,",
+        "al monte a meditar",
+        "y nuevas fuerzas recibir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "De allí saldré por fe",
+        "para servir donde él me lleve,",
+        "brindando su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

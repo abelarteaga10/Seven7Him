@@ -1,0 +1,143 @@
+{
+  "numero": 265,
+  "titulo": "La senda ancha dejaré",
+  "audio": "himnos audio/265LaSendaAnchaDejar.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "La senda ancha dejaré,",
+        "yo quiero por la angosta andar,"
+      ],
+      "inicio_ms": 12580,
+      "fin_ms": 23480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y muchos no sabrán por qué,",
+        "mas voy a mi celeste hogar."
+      ],
+      "inicio_ms": 23480,
+      "fin_ms": 33780
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No puede el mundo ser mi hogar,",
+        "no puede el mundo ser mi hogar;"
+      ],
+      "inicio_ms": 33780,
+      "fin_ms": 45380
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en gloria tengo mi mansión,",
+        "no puede el mundo ser mi hogar."
+      ],
+      "inicio_ms": 45380,
+      "fin_ms": 57680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Algunos quieren verme ir",
+        "por el sendero del pecar;"
+      ],
+      "inicio_ms": 57680,
+      "fin_ms": 68680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "oír no puedo su llamar,",
+        "pues voy a mi celeste hogar."
+      ],
+      "inicio_ms": 68680,
+      "fin_ms": 78980
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No puede el mundo ser mi hogar,",
+        "no puede el mundo ser mi hogar;"
+      ],
+      "inicio_ms": 78980,
+      "fin_ms": 90280
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en gloria tengo mi mansión,",
+        "no puede el mundo ser mi hogar."
+      ],
+      "inicio_ms": 90280,
+      "fin_ms": 102080
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¿Por qué no quieres tú buscar,",
+        "siguiendo en pos del Salvador,"
+      ],
+      "inicio_ms": 102080,
+      "fin_ms": 113080
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "la hermosa tierra más allá?",
+        "¡Oh! ven conmigo, pecador."
+      ],
+      "inicio_ms": 113080,
+      "fin_ms": 124680
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No puede el mundo ser mi hogar,",
+        "no puede el mundo ser mi hogar;"
+      ],
+      "inicio_ms": 124680,
+      "fin_ms": 135480
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "en gloria tengo mi mansión,",
+        "no puede el mundo ser mi hogar."
+      ],
+      "inicio_ms": 135480,
+      "fin_ms": 149300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 151458
+}

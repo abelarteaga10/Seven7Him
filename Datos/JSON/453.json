@@ -1,0 +1,143 @@
+{
+  "numero": 453,
+  "titulo": "Cómo ser cual Cristo",
+  "audio": "himnos audio/453ComoSerCualCristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dime cómo debo amar,",
+        "dime cómo trabajar;"
+      ],
+      "inicio_ms": 14880,
+      "fin_ms": 27080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "cómo en mi trato ser",
+        "para ser cual Cristo."
+      ],
+      "inicio_ms": 27080,
+      "fin_ms": 39180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cómo ser cual Cristo,",
+        "cómo ser cual Cristo;"
+      ],
+      "inicio_ms": 39180,
+      "fin_ms": 51280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "dime siempre al andar",
+        "cómo ser cual Cristo."
+      ],
+      "inicio_ms": 51280,
+      "fin_ms": 64380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Dime qué preparación",
+        "puedo emprender aquí,"
+      ],
+      "inicio_ms": 64380,
+      "fin_ms": 76580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "esperando al Señor,",
+        "para ser cual Cristo."
+      ],
+      "inicio_ms": 76580,
+      "fin_ms": 90380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cómo ser cual Cristo,",
+        "cómo ser cual Cristo;"
+      ],
+      "inicio_ms": 90380,
+      "fin_ms": 100480
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "dime siempre al andar",
+        "cómo ser cual Cristo."
+      ],
+      "inicio_ms": 100480,
+      "fin_ms": 114580
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dime, Padre, cómo hablar;",
+        "dime, Padre, cómo orar;"
+      ],
+      "inicio_ms": 114580,
+      "fin_ms": 126680
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "dime siempre al andar",
+        "cómo ser cual Cristo."
+      ],
+      "inicio_ms": 126680,
+      "fin_ms": 140880
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cómo ser cual Cristo,",
+        "cómo ser cual Cristo;"
+      ],
+      "inicio_ms": 140880,
+      "fin_ms": 152080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "dime siempre al andar",
+        "cómo ser cual Cristo."
+      ],
+      "inicio_ms": 152080,
+      "fin_ms": 168000
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 170005
+}

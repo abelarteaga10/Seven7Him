@@ -1,0 +1,99 @@
+{
+  "numero": 564,
+  "titulo": "Pronto la noche viene",
+  "audio": "himnos audio/564ProntoLaNocheViene.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Pronto la noche viene, tiempo es de trabajar;",
+        "los que lucháis por Cristo, no hay que descansar,"
+      ],
+      "inicio_ms": 13080,
+      "fin_ms": 35080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "cuando la vida es sueño, gozo, vigor, salud,",
+        "y es la mañana hermosa de la juventud."
+      ],
+      "inicio_ms": 35080,
+      "fin_ms": 55780
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Pronto la noche viene, tiempo es de trabajar;",
+        "para salvar al mundo hay que batallar,"
+      ],
+      "inicio_ms": 55780,
+      "fin_ms": 77380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "cuando la vida alcanza toda su esplendidez,",
+        "cuando es el mediodía de la madurez."
+      ],
+      "inicio_ms": 77380,
+      "fin_ms": 98380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Pronto la noche viene, tiempo es de trabajar;",
+        "si el pecador perece, idlo a rescatar,"
+      ],
+      "inicio_ms": 98380,
+      "fin_ms": 119780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "aun a la edad proyecta, débil y sin salud,",
+        "aun a la misma tarde de la senectud."
+      ],
+      "inicio_ms": 119780,
+      "fin_ms": 141280
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Pronto la noche viene, ¡listos a trabajar!;",
+        "¡listos!, que muchas almas hay que rescatar."
+      ],
+      "inicio_ms": 141280,
+      "fin_ms": 162580
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¿Quién de la vida el día puede desperdiciar?",
+        "\"Viene la noche cuando nadie puede obrar\"."
+      ],
+      "inicio_ms": 162580,
+      "fin_ms": 186600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 189544
+}

@@ -1,0 +1,141 @@
+{
+  "numero": 169,
+  "titulo": "Cuando suene la trompeta",
+  "audio": "himnos audio/169CuandoSueneLaTrompeta.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuando suene la trompeta en el día del Señor,",
+        "su esplendor y eterna claridad veré;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "cuando lleguen los salvados ante el magno Redentor,",
+        "y se pase lista, yo responderé."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cuando allá se pase lista,",
+        "cuando allá se pase lista,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cuando allá se pase lista",
+        "y mi nombre llamen, yo responderé."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Resucitarán gloriosos los que duermen en Jesús,",
+        "las delicias celestiales a gozar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y triunfantes entrarán en las mansiones de la luz;",
+        "para mí también habrá un dulce hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cuando allá se pase lista,",
+        "cuando allá se pase lista,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cuando allá se pase lista",
+        "y mi nombre llamen, yo responderé."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Trabajemos, pues, por Cristo, pregonando su amor,",
+        "mientras dure nuestra vida terrenal;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y al fin de la jornada, con los santos del Señor",
+        "entraremos en la patria celestial."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cuando allá se pase lista,",
+        "cuando allá se pase lista,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "cuando allá se pase lista",
+        "y mi nombre llamen, yo responderé."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

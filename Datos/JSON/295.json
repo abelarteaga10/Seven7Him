@@ -1,0 +1,143 @@
+{
+  "numero": 295,
+  "titulo": "Las manos, Padre",
+  "audio": "himnos audio/295LasManosPadre.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Las manos, Padre, extiendo a ti;",
+        "mi fiel ayuda sé."
+      ],
+      "inicio_ms": 9980,
+      "fin_ms": 19880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Si tú no cuidas ya de mí,",
+        "¿a quién y adónde iré?"
+      ],
+      "inicio_ms": 19880,
+      "fin_ms": 29480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo creo que en el Gólgota",
+        "Jesús por mí murió,"
+      ],
+      "inicio_ms": 29480,
+      "fin_ms": 39480
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y con su sangre, del pecar",
+        "a mi alma libertó."
+      ],
+      "inicio_ms": 39480,
+      "fin_ms": 49380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En tu Hijo amado creo yo,",
+        "conozco tu poder."
+      ],
+      "inicio_ms": 49380,
+      "fin_ms": 59180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Oh!, suple mi necesidad,",
+        "renueva tú mi ser."
+      ],
+      "inicio_ms": 59180,
+      "fin_ms": 68780
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo creo que en el Gólgota",
+        "Jesús por mí murió,"
+      ],
+      "inicio_ms": 68780,
+      "fin_ms": 78680
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y con su sangre, del pecar",
+        "a mi alma libertó."
+      ],
+      "inicio_ms": 78680,
+      "fin_ms": 88680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Los ojos alzo a ti, Señor,",
+        "Autor tú de la fe."
+      ],
+      "inicio_ms": 88680,
+      "fin_ms": 98580
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Oh!, dame el tan precioso don,",
+        "pues sin él yo moriré."
+      ],
+      "inicio_ms": 98580,
+      "fin_ms": 108180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Yo creo que en el Gólgota",
+        "Jesús por mí murió,"
+      ],
+      "inicio_ms": 108180,
+      "fin_ms": 118880
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y con su sangre, del pecar",
+        "a mi alma libertó."
+      ],
+      "inicio_ms": 118880,
+      "fin_ms": 130300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 132702
+}

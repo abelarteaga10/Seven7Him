@@ -1,0 +1,143 @@
+{
+  "numero": 353,
+  "titulo": "Suenan melodías en mi ser",
+  "audio": "himnos audio/353SuenanMelodasEnMiSer.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús me dio un dulce canto,",
+        "desde el cielo lo envió;"
+      ],
+      "inicio_ms": 9980,
+      "fin_ms": 19680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "jamás se oyó más dulce música",
+        "que este canto de amor."
+      ],
+      "inicio_ms": 19680,
+      "fin_ms": 29980
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Suenan melodías en mi ser.",
+        "Sí, suena un cantar, en tono celestial."
+      ],
+      "inicio_ms": 29980,
+      "fin_ms": 38980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Suenan melodías en mi ser.",
+        "Sí, suenan en mi corazón."
+      ],
+      "inicio_ms": 38980,
+      "fin_ms": 47780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En el Calvario dio su vida",
+        "por salvarme mi Jesús."
+      ],
+      "inicio_ms": 47780,
+      "fin_ms": 57480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Pagó mis culpas y perdón me dio,",
+        "me llenó de gozo y luz."
+      ],
+      "inicio_ms": 57480,
+      "fin_ms": 67880
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Suenan melodías en mi ser.",
+        "Sí, suena un cantar, en tono celestial."
+      ],
+      "inicio_ms": 67880,
+      "fin_ms": 77480
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Suenan melodías en mi ser.",
+        "Sí, suenan en mi corazón."
+      ],
+      "inicio_ms": 77480,
+      "fin_ms": 86480
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Será el tema allá en la gloria",
+        "de mi eterna adoración."
+      ],
+      "inicio_ms": 86480,
+      "fin_ms": 94780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Será gloriosa la armonía",
+        "con la hueste angelical."
+      ],
+      "inicio_ms": 94780,
+      "fin_ms": 107180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Suenan melodías en mi ser.",
+        "Sí, suena un cantar, en tono celestial."
+      ],
+      "inicio_ms": 107180,
+      "fin_ms": 115480
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Suenan melodías en mi ser.",
+        "Sí, suenan en mi corazón."
+      ],
+      "inicio_ms": 115480,
+      "fin_ms": 128500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 130873
+}

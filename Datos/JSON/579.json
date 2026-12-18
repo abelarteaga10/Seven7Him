@@ -1,0 +1,187 @@
+{
+  "numero": 579,
+  "titulo": "La fuente veo",
+  "audio": "himnos audio/579LaFuenteVeo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "La fuente veo carmesí,",
+        "el ancho manantial,"
+      ],
+      "inicio_ms": 22580,
+      "fin_ms": 32280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que de Jesús, mi Salvador,",
+        "emana perennal."
+      ],
+      "inicio_ms": 32280,
+      "fin_ms": 41580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "La fuente veo carmesí;",
+        "con su poder me limpia a mí."
+      ],
+      "inicio_ms": 41580,
+      "fin_ms": 51080
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, gloria a Dios!, me limpia a mí,",
+        "me limpia, ¡oh sí!, me limpia a mí."
+      ],
+      "inicio_ms": 51080,
+      "fin_ms": 62680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Soy nueva criatura en él;",
+        "me hizo renacer,"
+      ],
+      "inicio_ms": 62680,
+      "fin_ms": 72480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y el hombre viejo nunca más",
+        "podrá prevalecer."
+      ],
+      "inicio_ms": 72480,
+      "fin_ms": 81880
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "La fuente veo carmesí;",
+        "con su poder me limpia a mí."
+      ],
+      "inicio_ms": 81880,
+      "fin_ms": 91380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, gloria a Dios!, me limpia a mí,",
+        "me limpia, ¡oh sí!, me limpia a mí."
+      ],
+      "inicio_ms": 91380,
+      "fin_ms": 103180
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Gozoso espero ir con Jesús",
+        "a mi celeste hogar;"
+      ],
+      "inicio_ms": 103180,
+      "fin_ms": 113280
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "allí, cual fuente, de la cruz",
+        "su amor ha de manar."
+      ],
+      "inicio_ms": 113280,
+      "fin_ms": 122180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "La fuente veo carmesí;",
+        "con su poder me limpia a mí."
+      ],
+      "inicio_ms": 122180,
+      "fin_ms": 131680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, gloria a Dios!, me limpia a mí,",
+        "me limpia, ¡oh sí!, me limpia a mí."
+      ],
+      "inicio_ms": 131680,
+      "fin_ms": 143480
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Anhelo en la luz a andar",
+        "sin el mundano error;"
+      ],
+      "inicio_ms": 143480,
+      "fin_ms": 152880
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "deseo un limpio corazón",
+        "que agrade al Salvador."
+      ],
+      "inicio_ms": 152880,
+      "fin_ms": 162480
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "La fuente veo carmesí;",
+        "con su poder me limpia a mí."
+      ],
+      "inicio_ms": 162480,
+      "fin_ms": 172680
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, gloria a Dios!, me limpia a mí,",
+        "me limpia, ¡oh sí!, me limpia a mí."
+      ],
+      "inicio_ms": 172680,
+      "fin_ms": 186100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 188656
+}

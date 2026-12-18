@@ -1,0 +1,80 @@
+{
+  "numero": 294,
+  "titulo": "En Jesús por fe confío",
+  "audio": "himnos audio/294EnJessPorFeConfo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En Jesús por fe confío, del pecado me salvó;",
+        "y su sangre generosa en la cruz por mí vertió.",
+        "De los hombres los pecados él cargó con sumisión,"
+      ],
+      "inicio_ms": 10580,
+      "fin_ms": 35980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "consumando por los siglos nuestra eterna redención.",
+        "Consumando por los siglos nuestra eterna redención."
+      ],
+      "inicio_ms": 35980,
+      "fin_ms": 54680
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Salvación ofrece al hombre que abandone todo error,",
+        "y en la fe de Jesucristo se encamine con fervor.",
+        "Él es padre cariñoso, es amigo siempre fiel,"
+      ],
+      "inicio_ms": 54680,
+      "fin_ms": 80180
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y conforta nuestras penas si llegámonos a él,",
+        "y conforta nuestras penas si llegámonos a él."
+      ],
+      "inicio_ms": 80180,
+      "fin_ms": 98880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Vida eterna nos ofrece y gratuita salvación,",
+        "si dejamos el pecado implorando su perdón.",
+        "Nos absuelve y nos sostiene cuando asedia tentación;"
+      ],
+      "inicio_ms": 98880,
+      "fin_ms": 124780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "da consuelo al afligido y abrumado corazón,",
+        "da consuelo al afligido y abrumado corazón."
+      ],
+      "inicio_ms": 124780,
+      "fin_ms": 145200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 147122
+}

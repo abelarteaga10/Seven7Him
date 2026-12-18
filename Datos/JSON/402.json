@@ -1,0 +1,147 @@
+{
+  "numero": 402,
+  "titulo": "¡Oh!, salvo en la Roca",
+  "audio": "himnos audio/402ohSalvoEnLaRoca.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh!, salvo en la Roca más alta que yo,",
+        "la Roca de vida que Cristo abrió,"
+      ],
+      "inicio_ms": 17180,
+      "fin_ms": 36680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "brindando a su pueblo las aguas de paz.",
+        "oh, Roca divina, serás mi solaz."
+      ],
+      "inicio_ms": 36680,
+      "fin_ms": 59080
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salvo en ti, salvo en ti,",
+        "¡oh, Roca bendita,",
+        "me escondo en ti!"
+      ],
+      "inicio_ms": 59080,
+      "fin_ms": 73480
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si vienen conflictos, tumultos, dolor:",
+        "a Cristo, mi Roca, yo voy sin temor;"
+      ],
+      "inicio_ms": 73480,
+      "fin_ms": 92780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "recibo consuelo, consejos y luz;",
+        "la Roca divina es mi amante Jesús."
+      ],
+      "inicio_ms": 92780,
+      "fin_ms": 120180
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salvo en ti, salvo en ti,",
+        "¡oh, Roca bendita,",
+        "me escondo en ti!"
+      ],
+      "inicio_ms": 120180,
+      "fin_ms": 131180
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y cuando mi vida se acerque a su fin",
+        "y oiga por fe el divino clarín,"
+      ],
+      "inicio_ms": 131180,
+      "fin_ms": 152180
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "tus límpidas aguas trayendo virtud,",
+        "oh, Roca divina, serán mi salud."
+      ],
+      "inicio_ms": 152180,
+      "fin_ms": 174680
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salvo en ti, salvo en ti,",
+        "¡oh, Roca bendita,",
+        "me escondo en ti!"
+      ],
+      "inicio_ms": 174680,
+      "fin_ms": 187980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "El lóbrego valle no temo cruzar,",
+        "pues tú me guiarás y me harás descansar;"
+      ],
+      "inicio_ms": 187980,
+      "fin_ms": 207980
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "seguro en tu guarda, con paz dormiré:",
+        "Jesús, el Eterno, es mi Roca, mi Rey."
+      ],
+      "inicio_ms": 207980,
+      "fin_ms": 230080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salvo en ti, salvo en ti,",
+        "¡oh, Roca bendita,",
+        "me escondo en ti!"
+      ],
+      "inicio_ms": 230080,
+      "fin_ms": 257300
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 259762
+}

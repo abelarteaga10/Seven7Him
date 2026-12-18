@@ -1,0 +1,101 @@
+{
+  "numero": 181,
+  "titulo": "Una esperanza",
+  "audio": "himnos audio/181UnaEsperanza.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Una esperanza arde en nuestro ser,",
+        "la del retorno del Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Esta es la fe que solo Cristo da,",
+        "fe en la promesa del Señor.",
+        "Muy cercano el tiempo está"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "cuando la humanidad",
+        "jubilosa cantará:",
+        "¡Aleluya! ¡Cristo es Rey!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Una esperanza arde en nuestro ser,",
+        "la del retorno del Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo nos une, él es nuestro Rey;",
+        "Cristo nos une en su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Amor por los que en este mundo están",
+        "y necesitan a Jesús.",
+        "Pronto el cielo se abrirá"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y Jesús descenderá,",
+        "todo el mundo cantará:",
+        "¡Aleluya! ¡Cristo es Rey!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Una esperanza y una misma fe",
+        "nos une a todos en su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

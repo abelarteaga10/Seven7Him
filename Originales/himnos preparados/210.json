@@ -1,0 +1,81 @@
+{
+  "numero": 210,
+  "titulo": "Huye cual ave",
+  "audio": "himnos audio/210HuyeCualAve.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Huye cual ave a tu monte,",
+        "alma abrumada del mal;",
+        "allí en Jesús, clara fuente,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "lava tu lepra mortal.",
+        "Huye del mal vergonzoso,",
+        "clame tu ser, temeroso;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo te ofrece reposo,",
+        "¡oh! alma abrumada del mal;",
+        "¡oh! alma abrumada del mal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Quiere el Maestro salvarte,",
+        "tu llanto enjugará;",
+        "promete nunca dejarte,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "defensa fiel te será.",
+        "Ven, pues, va el día volando;",
+        "no andes más suspirando"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "ni te detengas llorando:",
+        "tus males Jesús quitará;",
+        "tus males Jesús quitará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

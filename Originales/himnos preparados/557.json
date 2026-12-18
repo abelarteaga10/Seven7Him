@@ -1,0 +1,141 @@
+{
+  "numero": 557,
+  "titulo": "¿Qué estás haciendo por Cristo?",
+  "audio": "himnos audio/557quEstsHaciendoPorCristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Qué estás haciendo por Cristo",
+        "mientras vida él te da?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Sembrando estás su Palabra",
+        "o te hallas durmiendo quizá?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Qué estás haciendo hoy para Cristo?",
+        "¿Qué estás haciendo? ¿Hoy esperarás?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Qué estás haciendo hoy para Cristo?",
+        "Te dio su gracia; tú ¿qué le darás?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Qué estás haciendo por Cristo,",
+        "tu gran Rey y Señor?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Cuidas el alma afligida",
+        "con gracia, ternura y amor?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Qué estás haciendo hoy para Cristo?",
+        "¿Qué estás haciendo? ¿Hoy esperarás?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Qué estás haciendo hoy para Cristo?",
+        "Te dio su gracia; tú ¿qué le darás?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¿Qué estás haciendo por Cristo?",
+        "Pronto anochecerá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Ven sin tardar y trabaja,",
+        "pues Cristo muy pronto vendrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Qué estás haciendo hoy para Cristo?",
+        "¿Qué estás haciendo? ¿Hoy esperarás?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Qué estás haciendo hoy para Cristo?",
+        "Te dio su gracia; tú ¿qué le darás?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

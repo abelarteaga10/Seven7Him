@@ -1,0 +1,21 @@
+{
+  "numero": 369,
+  "titulo": "Gratitud y alabanza",
+  "audio": "himnos audio/369GratitudYAlabanza.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Gracias por tus bendiciones, Señor;",
+        "te alabamos por todo buen don;",
+        "gozo llena nuestra alma hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

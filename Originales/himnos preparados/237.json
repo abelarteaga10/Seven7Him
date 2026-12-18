@@ -1,0 +1,97 @@
+{
+  "numero": 237,
+  "titulo": "Jesús hoy espera entrar en tu ser",
+  "audio": "himnos audio/237JessHoyEsperaEntrarEnTuSer.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús hoy espera entrar en tu ser,",
+        "ábrele tu corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "No dejes que el mundo te aparte de él,",
+        "¿cuál será tu decisión?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cada momento esperando está,",
+        "y ahora te llama otra vez."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Si le abres la puerta de tu corazón,",
+        "él será tu Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si das este paso hacia Cristo el Señor,",
+        "tierno te recibirá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Acéptalo y deja la oscuridad;",
+        "él morará en tu ser."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cada momento esperando está,",
+        "y ahora te llama otra vez."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Si le abres la puerta de tu corazón,",
+        "él será tu Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

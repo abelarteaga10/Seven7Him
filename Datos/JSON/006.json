@@ -1,0 +1,69 @@
+{
+  "numero": 6,
+  "titulo": "¡Hosanna!",
+  "audio": "himnos audio/006hosanna.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Hosanna! ¡Hosanna! ¡Hosanna!",
+        "En cielo y tierra, es del Señor"
+      ],
+      "inicio_ms": 9080,
+      "fin_ms": 21780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "la gloria y potestad,",
+        "y nos circunda con su amor",
+        "por la eternidad."
+      ],
+      "inicio_ms": 21780,
+      "fin_ms": 34680
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Alzad, pues, himnos de loor,",
+        "que es grato a nuestro Dios;",
+        "a él rindamos todo honor"
+      ],
+      "inicio_ms": 34680,
+      "fin_ms": 46980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "ahora y siempre, amén.",
+        "¡A Dios rindamos todo honor,",
+        "todo honor, todo honor!"
+      ],
+      "inicio_ms": 46980,
+      "fin_ms": 60280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡A Dios rindamos todo honor,",
+        "ahora y siempre! Amén."
+      ],
+      "inicio_ms": 60280,
+      "fin_ms": 71200
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 74397
+}

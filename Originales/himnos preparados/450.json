@@ -1,0 +1,97 @@
+{
+  "numero": 450,
+  "titulo": "¡Oh Jesús, Pastor divino!",
+  "audio": "himnos audio/450ohJessPastorDivino.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh Jesús, Pastor divino! Acudimos a rogar",
+        "que desciendas amoroso tus corderos a buscar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh Pastor!, ven, tu rebaño te reclama sin cesar,",
+        "te reclama sin cesar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Al herido del pecado no lo dejes sucumbir;",
+        "al que va por otra senda déjale tu voz oír."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Ven, Pastor!, el lobo llega y nos quiere destruir,",
+        "y nos quiere destruir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Guíanos por tus senderos al aprisco del amor;",
+        "llévanos cual corderitos en tu seno bienhechor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Guía, sí, a tus corderos, amantísimo Pastor,",
+        "amantísimo Pastor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Oye, Cristo, nuestro ruego, oye nuestra petición;",
+        "ven, ampara tu rebaño con tu santa protección."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Te lo piden tus corderos con humilde corazón,",
+        "con humilde corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

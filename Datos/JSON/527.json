@@ -1,0 +1,77 @@
+{
+  "numero": 527,
+  "titulo": "Señor Jehová, omnipotente Dios",
+  "audio": "himnos audio/527SeorJehovOmnipotenteDios.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Señor Jehová, omnipotente Dios,",
+        "tú que los astros riges con poder,"
+      ],
+      "inicio_ms": 10780,
+      "fin_ms": 30980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "oye clemente nuestra humilde voz,",
+        "nuestra oración hoy puedas responder."
+      ],
+      "inicio_ms": 30980,
+      "fin_ms": 52080
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "A nuestra patria da tu bendición;",
+        "enséñanos tus leyes a guardar;"
+      ],
+      "inicio_ms": 52080,
+      "fin_ms": 71980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "alumbra la conciencia y la razón,",
+        "y reina siempre tú en todo hogar."
+      ],
+      "inicio_ms": 71980,
+      "fin_ms": 92680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Danos valor al enfrentar el mal;",
+        "condúcenos por sendas de virtud."
+      ],
+      "inicio_ms": 92680,
+      "fin_ms": 112880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Protégenos con mano paternal,",
+        "concédenos tu paz, consuelo y luz."
+      ],
+      "inicio_ms": 112880,
+      "fin_ms": 135500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 138606
+}

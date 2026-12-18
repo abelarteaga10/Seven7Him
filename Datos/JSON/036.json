@@ -1,0 +1,34 @@
+{
+  "numero": 36,
+  "titulo": "¡Oh, Dios, que oyes cada oración!",
+  "audio": "himnos audio/036ohDiosQueOyesCadaOracin.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh, Dios, que oyes cada oración,",
+        "escucha nuestra humilde petición!",
+        "Tú, que eres vida, gozo y solaz;"
+      ],
+      "inicio_ms": 16280,
+      "fin_ms": 52780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "danos tu gracia y tu dulce paz.",
+        "Amén."
+      ],
+      "inicio_ms": 52780,
+      "fin_ms": 72600
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 74815
+}

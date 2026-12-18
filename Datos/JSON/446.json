@@ -1,0 +1,99 @@
+{
+  "numero": 446,
+  "titulo": "Más cerca, oh Dios, de ti",
+  "audio": "himnos audio/446MsCercaOhDiosDeTi.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Más cerca, oh Dios, de ti quiero morar;",
+        "aunque sobre una cruz me hayan de alzar."
+      ],
+      "inicio_ms": 19980,
+      "fin_ms": 49580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Entonaré allí este himno con fervor:",
+        "Más cerca, oh Dios, de ti, más cerca, sí."
+      ],
+      "inicio_ms": 49580,
+      "fin_ms": 78080
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si cual viajero voy con ansiedad,",
+        "medroso al ver cerrar la oscuridad,"
+      ],
+      "inicio_ms": 78080,
+      "fin_ms": 102180
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "aún en mi soñar me harás sentir que estoy",
+        "más cerca, oh Dios, de ti, más cerca, sí."
+      ],
+      "inicio_ms": 102180,
+      "fin_ms": 128280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Después, al despertar, a ti por fe",
+        "de mi aflicción altar elevaré."
+      ],
+      "inicio_ms": 128280,
+      "fin_ms": 150780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cercano sentiré el ángel del Señor.",
+        "Más cerca, oh Dios, de ti, más cerca, sí."
+      ],
+      "inicio_ms": 150780,
+      "fin_ms": 179580
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Y cuando en tu mansión vea tu faz,",
+        "y estrellas, luna y sol yo deje atrás,"
+      ],
+      "inicio_ms": 179580,
+      "fin_ms": 203380
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "gozoso entonaré canción eterna allí:",
+        "Más cerca, oh Dios, de ti, más cerca, sí."
+      ],
+      "inicio_ms": 203380,
+      "fin_ms": 235300
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 237453
+}

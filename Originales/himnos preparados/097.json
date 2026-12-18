@@ -1,0 +1,145 @@
+{
+  "numero": 97,
+  "titulo": "En el monte Calvario",
+  "audio": "himnos audio/097EnElMonteCalvario.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En el monte Calvario estaba una cruz,",
+        "emblema de afrenta y dolor, y yo amo esa cruz",
+        "do murió mi Jesús por salvar al más vil pecador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh! yo siempre amaré esa cruz,",
+        "en sus triunfos mi gloria será;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y algún día en vez de una cruz,",
+        "mi corona Jesús me dará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Y aunque el mundo desprecie la cruz de Jesús,",
+        "para mí tiene suma atracción, pues en ella llevó",
+        "el Cordero de Dios de mi alma la condenación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh! yo siempre amaré esa cruz,",
+        "en sus triunfos mi gloria será;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y algún día en vez de una cruz,",
+        "mi corona Jesús me dará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En la cruz de Jesús do su sangre vertió,",
+        "hermosura contemplo sin par; pues en ella triunfante",
+        "a la muerte venció, y mi ser puede santificar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh! yo siempre amaré esa cruz,",
+        "en sus triunfos mi gloria será;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y algún día en vez de una cruz,",
+        "mi corona Jesús me dará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Yo seré siempre fiel a la cruz de Jesús,",
+        "su oprobio con él llevaré, y algún día feliz",
+        "con los santos en luz para siempre su gloria veré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh! yo siempre amaré esa cruz,",
+        "en sus triunfos mi gloria será;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y algún día en vez de una cruz,",
+        "mi corona Jesús me dará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

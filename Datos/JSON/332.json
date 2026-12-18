@@ -1,0 +1,143 @@
+{
+  "numero": 332,
+  "titulo": "En la tierra adonde iré",
+  "audio": "himnos audio/332EnLaTierraAdondeIr.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En la tierra adonde iré",
+        "muerte y llanto no habrá;"
+      ],
+      "inicio_ms": 11080,
+      "fin_ms": 21480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "gozo eterno allí tendré,",
+        "y no hay noche allá."
+      ],
+      "inicio_ms": 21480,
+      "fin_ms": 31380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios las penas quitará,",
+        "no habrá muerte ni dolor;"
+      ],
+      "inicio_ms": 31380,
+      "fin_ms": 42280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "tiempo no se contará,",
+        "y no hay noche allá."
+      ],
+      "inicio_ms": 42280,
+      "fin_ms": 52780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Puertas bellas se abrirán",
+        "en la Santa Ciudad;"
+      ],
+      "inicio_ms": 52780,
+      "fin_ms": 63280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "calles áureas se verán,",
+        "y no hay noche allá."
+      ],
+      "inicio_ms": 63280,
+      "fin_ms": 73380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios las penas quitará,",
+        "no habrá muerte ni dolor;"
+      ],
+      "inicio_ms": 73380,
+      "fin_ms": 84080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "tiempo no se contará,",
+        "y no hay noche allá."
+      ],
+      "inicio_ms": 84080,
+      "fin_ms": 94980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Para siempre viviré",
+        "en mi amado hogar;"
+      ],
+      "inicio_ms": 94980,
+      "fin_ms": 105080
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "agua viva beberé,",
+        "y no hay noche allá."
+      ],
+      "inicio_ms": 105080,
+      "fin_ms": 115180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dios las penas quitará,",
+        "no habrá muerte ni dolor;"
+      ],
+      "inicio_ms": 115180,
+      "fin_ms": 125180
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "tiempo no se contará,",
+        "y no hay noche allá."
+      ],
+      "inicio_ms": 125180,
+      "fin_ms": 138800
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 140957
+}

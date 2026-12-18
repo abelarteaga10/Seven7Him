@@ -1,0 +1,77 @@
+{
+  "numero": 493,
+  "titulo": "Hoy quiero trabajar contigo",
+  "audio": "himnos audio/493HoyQuieroTrabajarContigo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hoy quiero trabajar contigo, Dios,",
+        "aunque indigno soy, y pecador."
+      ],
+      "inicio_ms": 11380,
+      "fin_ms": 29480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Me rindo entero a ti, te doy mi corazón,",
+        "para poder vivir contigo, Dios."
+      ],
+      "inicio_ms": 29480,
+      "fin_ms": 48780
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Al ir a trabajar contigo, Dios,",
+        "dame tu gracia hoy para amar;"
+      ],
+      "inicio_ms": 48780,
+      "fin_ms": 66880
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "al pobre, ayudar; a enfermos, consolar,",
+        "y almas alcanzar contigo, Dios."
+      ],
+      "inicio_ms": 66880,
+      "fin_ms": 86080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Queremos trabajar contigo Dios,",
+        "hasta poder llegar a tu hogar,"
+      ],
+      "inicio_ms": 86080,
+      "fin_ms": 104180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "donde la humanidad gozosa cantará",
+        "y siempre morará contigo, Dios."
+      ],
+      "inicio_ms": 104180,
+      "fin_ms": 125900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 128522
+}

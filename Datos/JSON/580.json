@@ -1,0 +1,77 @@
+{
+  "numero": 580,
+  "titulo": "Las aguas del bautismo",
+  "audio": "himnos audio/580LasAguasDelBautismo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En las aguas de la muerte sumergido fue Jesús;",
+        "mas su amor no fue apagado por las penas de la cruz."
+      ],
+      "inicio_ms": 12580,
+      "fin_ms": 34980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Levantose de la tumba, sus cadenas quebrantó,",
+        "y triunfante y victorioso a los cielos ascendió."
+      ],
+      "inicio_ms": 34980,
+      "fin_ms": 57880
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En las aguas del bautismo hoy confieso yo mi fe:",
+        "Jesucristo me ha salvado y en su amor me gozaré."
+      ],
+      "inicio_ms": 57880,
+      "fin_ms": 80380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En las aguas, humillado, a Jesús siguiendo voy;",
+        "desde ahora para el mundo y el pecado muerto estoy."
+      ],
+      "inicio_ms": 80380,
+      "fin_ms": 103080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Ya que estoy crucificado, ¿cómo más podré pecar?;",
+        "por su gracia transformado, vida nueva he de llevar."
+      ],
+      "inicio_ms": 103080,
+      "fin_ms": 125680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "A las aguas del bautismo me llevó la contrición;",
+        "desde ahora me consagro al que obró mi redención."
+      ],
+      "inicio_ms": 125680,
+      "fin_ms": 151400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 153809
+}

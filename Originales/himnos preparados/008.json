@@ -1,0 +1,185 @@
+{
+  "numero": 8,
+  "titulo": "¡Suenen dulces himnos!",
+  "audio": "himnos audio/008suenenDulcesHimnos.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Suenen dulces himnos gratos al Señor",
+        "y óiganse en concierto universal!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Desde el alto cielo baja el Salvador",
+        "para beneficio del mortal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Gloria!, ¡gloria sea a nuestro Dios!",
+        "¡Gloria!, sí, cantemos a una voz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Y el cantar de gloria que se oyó en Belén,",
+        "sea nuestro cántico también."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Montes y collados fluyan leche y miel,",
+        "y abundancia esparzan y solaz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Gócense los pueblos, gócese Israel,",
+        "que a la tierra viene ya la paz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Gloria!, ¡gloria sea a nuestro Dios!",
+        "¡Gloria!, sí, cantemos a una voz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Y el cantar de gloria que se oyó en Belén,",
+        "sea nuestro cántico también."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Salte, de alegría lleno el corazón,",
+        "la abatida y pobre humanidad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dios se compadece viendo su aflicción",
+        "y le muestra buena voluntad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Gloria!, ¡gloria sea a nuestro Dios!",
+        "¡Gloria!, sí, cantemos a una voz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Y el cantar de gloria que se oyó en Belén,",
+        "sea nuestro cántico también."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Vibre en nuestros pechos noble gratitud",
+        "hacia quien nos brinda redención;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y a Jesús el Cristo, que nos da salud,",
+        "tributemos nuestra adoración."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Gloria!, ¡gloria sea a nuestro Dios!",
+        "¡Gloria!, sí, cantemos a una voz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Y el cantar de gloria que se oyó en Belén,",
+        "sea nuestro cántico también."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

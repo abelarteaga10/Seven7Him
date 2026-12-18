@@ -1,0 +1,77 @@
+{
+  "numero": 550,
+  "titulo": "Día santo del Señor",
+  "audio": "himnos audio/550DaSantoDelSeor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Día santo del Señor, ¡oh, cuán pronto en pasar!",
+        "Solo vino poco ha; ya lo vemos terminar."
+      ],
+      "inicio_ms": 10680,
+      "fin_ms": 29880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Y volando al cielo va, fiel testigo allí será;",
+        "y volando al cielo va, fiel testigo allí será."
+      ],
+      "inicio_ms": 29880,
+      "fin_ms": 50080
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Qué informe llevará al celeste tribunal?",
+        "¿De maldades hablará? ¿de cuidado mundanal?"
+      ],
+      "inicio_ms": 50080,
+      "fin_ms": 69380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿O de santa adoración, con Jesús en comunión?",
+        "¿O de santa adoración, con Jesús en comunión?"
+      ],
+      "inicio_ms": 69380,
+      "fin_ms": 89480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Oh, perdónanos, Señor, el mal uso de tu don!",
+        "Los preceptos de tu Ley graba en nuestro corazón."
+      ],
+      "inicio_ms": 89480,
+      "fin_ms": 109680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Es tu sábado, Señor, sello santo de tu amor;",
+        "es tu sábado, Señor, sello santo de tu amor."
+      ],
+      "inicio_ms": 109680,
+      "fin_ms": 130500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 132963
+}

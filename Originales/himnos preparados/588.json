@@ -1,0 +1,75 @@
+{
+  "numero": 588,
+  "titulo": "Ven, alma que lloras",
+  "audio": "himnos audio/588VenAlmaQueLloras.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ven, alma que lloras, ven al Salvador;",
+        "en tus tristes horas dile tu dolor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sí, dile tu duelo; ven tal como estás;",
+        "habla sin recelo, y no llores más."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Penas y tristezas, dilas al Señor;",
+        "crueles desventuras, lágrimas y error;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "en su tierno seno tú descansarás;",
+        "ven, Cristo es bueno, y no llores más."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Guía al extraviado, muéstrale tu luz.",
+        "Lleva al angustiado al manso Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La bendita nueva de celeste paz",
+        "al triste, pues, lleva, y no llores más."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

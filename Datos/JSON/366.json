@@ -1,0 +1,116 @@
+{
+  "numero": 366,
+  "titulo": "En Cristo hallo amigo",
+  "audio": "himnos audio/366EnCristoHalloAmigo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En Cristo hallo amigo y amante Salvador;",
+        "contaré, pues, cuanto ha hecho él por mí.",
+        "Hallándome perdido e indigno pecador,"
+      ],
+      "inicio_ms": 16180,
+      "fin_ms": 32680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "rescatome y hoy me guarda para sí.",
+        "Me salva del pecado, me guarda de Satán,",
+        "promete estar conmigo siempre aquí;"
+      ],
+      "inicio_ms": 32680,
+      "fin_ms": 49480
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "consuela mi tristeza, me quita todo afán;",
+        "grandes cosas Cristo ha hecho ya por mí."
+      ],
+      "inicio_ms": 49480,
+      "fin_ms": 61380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Jesús jamás me falta, jamás me dejará;",
+        "es mi fuerte y poderoso protector.",
+        "Del mundo hoy me aparto, de toda vanidad,"
+      ],
+      "inicio_ms": 61380,
+      "fin_ms": 78480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "para consagrar la vida a mi Señor.",
+        "Si el mundo me persigue, si sufro tentación,",
+        "confiando en él podré vencer aquí;"
+      ],
+      "inicio_ms": 78480,
+      "fin_ms": 94680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "segura es la victoria, y elevo mi canción:",
+        "grandes cosas Cristo ha hecho ya por mí."
+      ],
+      "inicio_ms": 94680,
+      "fin_ms": 113380
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Bien sé que Cristo en gloria muy pronto volverá,",
+        "y entretanto me prepara un bello hogar.",
+        "En la casa de mi Padre, mansión de luz y paz,"
+      ],
+      "inicio_ms": 113380,
+      "fin_ms": 130080
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "el creyente fiel con él ha de morar.",
+        "Y entrado en su gloria, pesar no sentiré,",
+        "pues contemplaré su rostro siempre allí;"
+      ],
+      "inicio_ms": 130080,
+      "fin_ms": 146480
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "con los santos redimidos gozoso cantaré:",
+        "grandes cosas Cristo ha hecho ya por mí."
+      ],
+      "inicio_ms": 146480,
+      "fin_ms": 159700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 162952
+}

@@ -1,0 +1,116 @@
+{
+  "numero": 448,
+  "titulo": "Salvador, mi bien eterno",
+  "audio": "himnos audio/448SalvadorMiBienEterno.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Salvador, mi bien eterno,",
+        "más que vida para mí,",
+        "en mi fatigosa senda"
+      ],
+      "inicio_ms": 28480,
+      "fin_ms": 45080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "tenme siempre junto a ti;",
+        "junto a ti, junto a ti,",
+        "junto a ti, junto a ti;"
+      ],
+      "inicio_ms": 45080,
+      "fin_ms": 62280
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en mi fatigosa senda",
+        "tenme siempre junto a ti."
+      ],
+      "inicio_ms": 62280,
+      "fin_ms": 73780
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No me afano por placeres,",
+        "ni renombre busco aquí;",
+        "vengan pruebas o desdenes,"
+      ],
+      "inicio_ms": 73780,
+      "fin_ms": 91280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "tenme siempre junto a ti;",
+        "junto a ti, junto a ti,",
+        "junto a ti, junto a ti;"
+      ],
+      "inicio_ms": 91280,
+      "fin_ms": 107080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "vengan pruebas o desdenes,",
+        "tenme siempre junto a ti."
+      ],
+      "inicio_ms": 107080,
+      "fin_ms": 118980
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En el valle de la muerte",
+        "no te alejes, sino allí,",
+        "tu presencia me aliente"
+      ],
+      "inicio_ms": 118980,
+      "fin_ms": 135480
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "tenme siempre junto a ti;",
+        "junto a ti, junto a ti,",
+        "junto a ti, junto a ti;"
+      ],
+      "inicio_ms": 135480,
+      "fin_ms": 151880
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "tu presencia me aliente,",
+        "tenme siempre junto a ti."
+      ],
+      "inicio_ms": 151880,
+      "fin_ms": 166800
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 169378
+}

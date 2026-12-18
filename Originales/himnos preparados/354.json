@@ -1,0 +1,75 @@
+{
+  "numero": 354,
+  "titulo": "Voy caminando",
+  "audio": "himnos audio/354VoyCaminando.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Voy caminando siempre contento,",
+        "rumbo al cielo con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "No tengo miedo, no tengo dudas,",
+        "pues Jesús conmigo está."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando débil estoy,",
+        "él su mano me da."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Juntos vamos así,",
+        "su amor cantando."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Voy caminando siempre contento,",
+        "rumbo al cielo con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "No tengo miedo, no tengo dudas,",
+        "pues Jesús conmigo está."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

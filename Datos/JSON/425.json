@@ -1,0 +1,116 @@
+{
+  "numero": 425,
+  "titulo": "Día en día",
+  "audio": "himnos audio/425DaEnDa.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Día en día Cristo está conmigo,",
+        "me consuela en medio del dolor.",
+        "Pues confiando en su poder eterno,"
+      ],
+      "inicio_ms": 17480,
+      "fin_ms": 37680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "no me afano, ni me da temor.",
+        "Sobrepuja todo entendimiento",
+        "la perfecta paz del Salvador."
+      ],
+      "inicio_ms": 37680,
+      "fin_ms": 55980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En su amor tan grande e infinito",
+        "siempre me dará lo que es mejor."
+      ],
+      "inicio_ms": 55980,
+      "fin_ms": 73080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Día en día Cristo me acompaña",
+        "y me brinda dulce comunión.",
+        "Todos mis cuidados él los lleva;"
+      ],
+      "inicio_ms": 73080,
+      "fin_ms": 91080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "a él entrego mi alma y corazón.",
+        "No hay medida del amor supremo",
+        "de mi bondadoso y fiel Pastor."
+      ],
+      "inicio_ms": 91080,
+      "fin_ms": 109680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Él me suple lo que necesito",
+        "pues el Pan de vida es mi Señor."
+      ],
+      "inicio_ms": 109680,
+      "fin_ms": 125080
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Oh, Señor, ayúdame este día",
+        "a vivir de tal manera aquí",
+        "que tu nombre esté glorificado"
+      ],
+      "inicio_ms": 125080,
+      "fin_ms": 145680
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "pues anhelo honrarte sólo a ti.",
+        "Con la diestra de tu gran justicia",
+        "me sustentas en la turbación."
+      ],
+      "inicio_ms": 145680,
+      "fin_ms": 164580
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tus promesas son sostén y guía,",
+        "siempre en ellas hay consolación."
+      ],
+      "inicio_ms": 164580,
+      "fin_ms": 188700
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 191948
+}

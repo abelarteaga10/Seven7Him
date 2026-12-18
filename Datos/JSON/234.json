@@ -1,0 +1,143 @@
+{
+  "numero": 234,
+  "titulo": "¿Temes que en la lucha?",
+  "audio": "himnos audio/234temesQueEnLaLucha.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Temes que en la lucha no podrás vencer?,",
+        "¿que con las tinieblas has de contender?"
+      ],
+      "inicio_ms": 10780,
+      "fin_ms": 22080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Abre, pues, la puerta de tu corazón,",
+        "deja al Salvador entrar."
+      ],
+      "inicio_ms": 22080,
+      "fin_ms": 33780
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Deja al Salvador entrar,",
+        "deja al Salvador entrar;"
+      ],
+      "inicio_ms": 33780,
+      "fin_ms": 43880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "abre, pues, la puerta de tu corazón,",
+        "y entrará el Salvador."
+      ],
+      "inicio_ms": 43880,
+      "fin_ms": 54880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Es tu fe muy débil en la oscuridad?",
+        "¿Son tus fuerzas pocas contra la maldad?"
+      ],
+      "inicio_ms": 54880,
+      "fin_ms": 65780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Abre, pues, la puerta de tu corazón,",
+        "deja al Salvador entrar."
+      ],
+      "inicio_ms": 65780,
+      "fin_ms": 76680
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Deja al Salvador entrar,",
+        "deja al Salvador entrar;"
+      ],
+      "inicio_ms": 76680,
+      "fin_ms": 87580
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "abre, pues, la puerta de tu corazón,",
+        "y entrará el Salvador."
+      ],
+      "inicio_ms": 87580,
+      "fin_ms": 98180
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¿Quieres ir gozándote en la senda aquí?",
+        "¿Quieres que el Señor te utilice a ti?"
+      ],
+      "inicio_ms": 98180,
+      "fin_ms": 109480
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Abre, pues, la puerta de tu corazón,",
+        "deja al Salvador entrar."
+      ],
+      "inicio_ms": 109480,
+      "fin_ms": 120380
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Deja al Salvador entrar,",
+        "deja al Salvador entrar;"
+      ],
+      "inicio_ms": 120380,
+      "fin_ms": 131280
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "abre, pues, la puerta de tu corazón,",
+        "y entrará el Salvador."
+      ],
+      "inicio_ms": 131280,
+      "fin_ms": 143700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 145816
+}

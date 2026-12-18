@@ -1,0 +1,187 @@
+{
+  "numero": 190,
+  "titulo": "Santo Espíritu de Cristo",
+  "audio": "himnos audio/190SantoEsprituDdeCristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Santo Espíritu de Cristo,",
+        "mora en este corazón,"
+      ],
+      "inicio_ms": 9080,
+      "fin_ms": 18680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "lléname de tu presencia,",
+        "cólmame de bendición."
+      ],
+      "inicio_ms": 18680,
+      "fin_ms": 28180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cólmame! ¡Cólmame!",
+        "¡Ven ahora y cólmame!"
+      ],
+      "inicio_ms": 28180,
+      "fin_ms": 35880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cólmame de tu presencia!",
+        "¡Ven, oh ven y cólmame!"
+      ],
+      "inicio_ms": 35880,
+      "fin_ms": 45780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Santo Espíritu, lo puedes,",
+        "aunque cómo, no lo sé;"
+      ],
+      "inicio_ms": 45780,
+      "fin_ms": 54580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "mas si tú mis ruegos oyes,",
+        "sé que puro yo seré."
+      ],
+      "inicio_ms": 54580,
+      "fin_ms": 63380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cólmame! ¡Cólmame!",
+        "¡Ven ahora y cólmame!"
+      ],
+      "inicio_ms": 63380,
+      "fin_ms": 72080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cólmame de tu presencia!",
+        "¡Ven, oh ven y cólmame!"
+      ],
+      "inicio_ms": 72080,
+      "fin_ms": 81880
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Débil soy, flaqueza todo,",
+        "mas me postro a tus pies,"
+      ],
+      "inicio_ms": 81880,
+      "fin_ms": 91780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "para que tu amor eterno,",
+        "fuerte, puro y fiel me des."
+      ],
+      "inicio_ms": 91780,
+      "fin_ms": 101580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cólmame! ¡Cólmame!",
+        "¡Ven ahora y cólmame!"
+      ],
+      "inicio_ms": 101580,
+      "fin_ms": 108080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cólmame de tu presencia!",
+        "¡Ven, oh ven y cólmame!"
+      ],
+      "inicio_ms": 108080,
+      "fin_ms": 117880
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Lávame, bendice y salva",
+        "cuerpo, alma, espíritu;"
+      ],
+      "inicio_ms": 117880,
+      "fin_ms": 126580
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "ya me salvas, me consuelas,",
+        "de bondad me colmas tú."
+      ],
+      "inicio_ms": 126580,
+      "fin_ms": 135380
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cólmame! ¡Cólmame!",
+        "¡Ven ahora y cólmame!"
+      ],
+      "inicio_ms": 135380,
+      "fin_ms": 144080
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cólmame de tu presencia!",
+        "¡Ven, oh ven y cólmame!"
+      ],
+      "inicio_ms": 144080,
+      "fin_ms": 156300
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 158616
+}

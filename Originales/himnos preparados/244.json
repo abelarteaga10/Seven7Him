@@ -1,0 +1,141 @@
+{
+  "numero": 244,
+  "titulo": "Padre, Dios",
+  "audio": "himnos audio/244PadreDios.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Padre, Dios, estoy pensando en ti.",
+        "Ya no soy el mismo de ayer."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Pero sé, me reconocerás.",
+        "Padre, Dios, hoy me acordé de ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Buen Señor, decido regresar,",
+        "porque sé que tú estarás allí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Veo hoy lo que antes no entendí;",
+        "no estaré más lejos del hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Padre, Dios, estoy volviendo a ti;",
+        "siento que tú me recibirás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Creo que aún me perdonarás.",
+        "Padre, Dios, mi senda va hacia ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Buen Señor, decido regresar,",
+        "porque sé que tú estarás allí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Veo hoy lo que antes no entendí;",
+        "no estaré más lejos del hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Padre, Dios, mis bienes los perdí;",
+        "mírame como un siervo más."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Lleno estoy de indignidad y mal.",
+        "Padre, Dios, estás viniendo a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Buen Señor, decido regresar,",
+        "porque sé que tú estarás allí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Veo hoy lo que antes no entendí;",
+        "no estaré más lejos del hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

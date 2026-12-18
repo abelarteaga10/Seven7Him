@@ -1,0 +1,77 @@
+{
+  "numero": 45,
+  "titulo": "Después, Señor",
+  "audio": "himnos audio/045DespusSeor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Después, Señor, de haber tenido aquí",
+        "de tu Palabra la bendita luz,"
+      ],
+      "inicio_ms": 9880,
+      "fin_ms": 28080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "a nuestro hogar condúcenos y allí",
+        "de todos cuida, buen Pastor, Jesús."
+      ],
+      "inicio_ms": 28080,
+      "fin_ms": 46980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En nuestras mentes grabe con poder",
+        "tu fiel Palabra cada exhortación;"
+      ],
+      "inicio_ms": 46980,
+      "fin_ms": 65280
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y que tu Ley, pudiendo comprender,",
+        "contigo estemos en mayor unión."
+      ],
+      "inicio_ms": 65280,
+      "fin_ms": 84380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Al terminar, Señor, mi vida aquí,",
+        "mis ojos pueda sin temor cerrar,"
+      ],
+      "inicio_ms": 84380,
+      "fin_ms": 102780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y en mi glorioso despertar",
+        "que en ti de paz eterna pueda disfrutar."
+      ],
+      "inicio_ms": 102780,
+      "fin_ms": 132000
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 135001
+}

@@ -1,0 +1,97 @@
+{
+  "numero": 100,
+  "titulo": "¡Dulces momentos!",
+  "audio": "himnos audio/100dulcesMomentos.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Dulces momentos consoladores",
+        "los que me paso junto a la cruz!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Allí sufriendo crueles dolores",
+        "veo al Cordero, Cristo Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "De sus heridas, la viva fuente",
+        "de pura sangre veo manar,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que, salpicando mi impura frente,",
+        "la infame culpa logra borrar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Veo su angustia ya terminada,",
+        "hecha la ofrenda de la expiación;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "su noble frente, mustia, inclinada,",
+        "y consumada mi redención."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¡Dulces momentos, ricos en dones,",
+        "de paz y gracia, de vida y luz!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Solo hay consuelo y bendiciones,",
+        "cerca de Cristo, junto a la cruz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

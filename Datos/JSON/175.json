@@ -1,0 +1,83 @@
+{
+  "numero": 175,
+  "titulo": "Ved a Cristo, que se acerca",
+  "audio": "himnos audio/175VedACristoQueSeAcerca.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ved a Cristo, que se acerca",
+        "con gloriosa majestad.",
+        "Los que aguardan su regreso"
+      ],
+      "inicio_ms": 11180,
+      "fin_ms": 28480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "dicen: \"Este es nuestro Dios,",
+        "lo hemos esperado siempre,",
+        "él es quien nos salvará\"."
+      ],
+      "inicio_ms": 28480,
+      "fin_ms": 49880
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Los que duermen en el polvo",
+        "se levantan por doquier.",
+        "Los poderes del maligno"
+      ],
+      "inicio_ms": 49880,
+      "fin_ms": 66980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "no los pueden retener.",
+        "Pecadores descuidados,",
+        "¿qué destino encontrarán?"
+      ],
+      "inicio_ms": 66980,
+      "fin_ms": 89880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y entonces los salvados",
+        "entrarán en la mansión.",
+        "Jesucristo los recibe"
+      ],
+      "inicio_ms": 89880,
+      "fin_ms": 106880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y les da coronación:",
+        "\"Bien, buen siervo; fiel serviste;",
+        "entra al gozo del Señor\"."
+      ],
+      "inicio_ms": 106880,
+      "fin_ms": 132100
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 135419
+}

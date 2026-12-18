@@ -1,0 +1,187 @@
+{
+  "numero": 609,
+  "titulo": "¡Oh jóvenes, venid!",
+  "audio": "himnos audio/609ohJvenesVend.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh jóvenes, venid! Su brillante pabellón",
+        "Cristo ha desplegado ante la nación."
+      ],
+      "inicio_ms": 26580,
+      "fin_ms": 39080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A todos en sus filas os quiere recibir,",
+        "y consigo a la pelea os hará salir."
+      ],
+      "inicio_ms": 39080,
+      "fin_ms": 51280
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Vamos con Jesús, alistados sin temor!",
+        "¡Vamos a la lid, inflamados de valor!"
+      ],
+      "inicio_ms": 51280,
+      "fin_ms": 62680
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jóvenes, luchemos todos contra el mal,",
+        "que en Jesús tenemos nuestro General."
+      ],
+      "inicio_ms": 62680,
+      "fin_ms": 76080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Oh jóvenes, venid! El Caudillo Salvador",
+        "quiere recibiros en su derredor;"
+      ],
+      "inicio_ms": 76080,
+      "fin_ms": 88680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "con él a la batalla salid sin vacilar.",
+        "¡Vamos presto, compañeros, vamos a luchar!"
+      ],
+      "inicio_ms": 88680,
+      "fin_ms": 100880
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Vamos con Jesús, alistados sin temor!",
+        "¡Vamos a la lid, inflamados de valor!"
+      ],
+      "inicio_ms": 100880,
+      "fin_ms": 112080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jóvenes, luchemos todos contra el mal,",
+        "que en Jesús tenemos nuestro General."
+      ],
+      "inicio_ms": 112080,
+      "fin_ms": 125380
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Las armas invencibles del Jefe guiador",
+        "son el evangelio y su gran amor."
+      ],
+      "inicio_ms": 125380,
+      "fin_ms": 138380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Con ellos revestidos y llenos de poder,",
+        "¡compañeros, acudamos, vamos a vencer!"
+      ],
+      "inicio_ms": 138380,
+      "fin_ms": 150380
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Vamos con Jesús, alistados sin temor!",
+        "¡Vamos a la lid, inflamados de valor!"
+      ],
+      "inicio_ms": 150380,
+      "fin_ms": 161580
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jóvenes, luchemos todos contra el mal,",
+        "que en Jesús tenemos nuestro General."
+      ],
+      "inicio_ms": 161580,
+      "fin_ms": 174880
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Quien venga a la pelea su voz escuchará;",
+        "Cristo la victoria le concederá;"
+      ],
+      "inicio_ms": 174880,
+      "fin_ms": 187680
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "salgamos, compañeros, luchemos bien por él;",
+        "con Jesús conquistaremos inmortal laurel."
+      ],
+      "inicio_ms": 187680,
+      "fin_ms": 199680
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Vamos con Jesús, alistados sin temor!",
+        "¡Vamos a la lid, inflamados de valor!"
+      ],
+      "inicio_ms": 199680,
+      "fin_ms": 210980
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jóvenes, luchemos todos contra el mal,",
+        "que en Jesús tenemos nuestro General."
+      ],
+      "inicio_ms": 210980,
+      "fin_ms": 225300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 228049
+}

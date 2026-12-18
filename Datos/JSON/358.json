@@ -1,0 +1,187 @@
+{
+  "numero": 358,
+  "titulo": "En el seno de mi alma",
+  "audio": "himnos audio/358EnElSenoDeMiAlma.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En el seno de mi alma una dulce quietud",
+        "se difunde embargando mi ser,"
+      ],
+      "inicio_ms": 19280,
+      "fin_ms": 37380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "una calma infinita que solo podrán",
+        "los amados de Dios comprender."
+      ],
+      "inicio_ms": 37380,
+      "fin_ms": 52580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Paz, paz, cuán dulce paz",
+        "la que da nuestro Padre eternal;"
+      ],
+      "inicio_ms": 52580,
+      "fin_ms": 64680
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "le ruego que inunden por siempre mi ser",
+        "sus ondas de amor celestial."
+      ],
+      "inicio_ms": 64680,
+      "fin_ms": 76280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Qué tesoro yo tengo en la paz que me dio!",
+        "En el fondo de mi alma ha de estar"
+      ],
+      "inicio_ms": 76280,
+      "fin_ms": 95380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "tan seguro que nadie quitarlo podrá,",
+        "mientras vea los siglos pasar."
+      ],
+      "inicio_ms": 95380,
+      "fin_ms": 111680
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Paz, paz, cuán dulce paz",
+        "la que da nuestro Padre eternal;"
+      ],
+      "inicio_ms": 111680,
+      "fin_ms": 121380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "le ruego que inunden por siempre mi ser",
+        "sus ondas de amor celestial."
+      ],
+      "inicio_ms": 121380,
+      "fin_ms": 133780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Esta paz inefable consuelo me da,",
+        "pues descanso tan solo en Jesús;"
+      ],
+      "inicio_ms": 133780,
+      "fin_ms": 152580
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y en peligro mi alma ya nunca estará,",
+        "porque estoy inundado en su luz."
+      ],
+      "inicio_ms": 152580,
+      "fin_ms": 165980
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Paz, paz, cuán dulce paz",
+        "la que da nuestro Padre eternal;"
+      ],
+      "inicio_ms": 165980,
+      "fin_ms": 182280
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "le ruego que inunden por siempre mi ser",
+        "sus ondas de amor celestial."
+      ],
+      "inicio_ms": 182280,
+      "fin_ms": 193480
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Alma triste, que en rudo conflicto te ves,",
+        "sola y débil, tu senda al seguir,"
+      ],
+      "inicio_ms": 193480,
+      "fin_ms": 210180
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "haz de Cristo tu amigo, que fiel siempre es,",
+        "y su paz tú podrás recibir."
+      ],
+      "inicio_ms": 210180,
+      "fin_ms": 225080
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Paz, paz, cuán dulce paz",
+        "la que da nuestro Padre eternal;"
+      ],
+      "inicio_ms": 225080,
+      "fin_ms": 236880
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "le ruego que inunden por siempre mi ser",
+        "sus ondas de amor celestial."
+      ],
+      "inicio_ms": 236880,
+      "fin_ms": 257100
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 262217
+}

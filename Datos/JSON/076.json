@@ -1,0 +1,99 @@
+{
+  "numero": 76,
+  "titulo": "Eterno Dios, mi Creador",
+  "audio": "himnos audio/076EternoDiosMiCreador.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Eterno Dios, mi Creador,",
+        "mi amparo en aflicción,"
+      ],
+      "inicio_ms": 11180,
+      "fin_ms": 22680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "tú has sido mi Consolador",
+        "en toda ocasión."
+      ],
+      "inicio_ms": 22680,
+      "fin_ms": 32980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mil años a tu vista son",
+        "cual brisas del ayer;"
+      ],
+      "inicio_ms": 32980,
+      "fin_ms": 43880
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "cual hierba es mi condición,",
+        "perece atardecer."
+      ],
+      "inicio_ms": 43880,
+      "fin_ms": 55180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mi vida bajo tu ala está,",
+        "seguro habitaré;"
+      ],
+      "inicio_ms": 55180,
+      "fin_ms": 65980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "tu Espíritu me ayudará",
+        "y en calma andaré."
+      ],
+      "inicio_ms": 65980,
+      "fin_ms": 77980
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Eterno Dios, mi Redentor,",
+        "confío solo en ti;"
+      ],
+      "inicio_ms": 77980,
+      "fin_ms": 89980
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "sé tú mi Guía, oh Señor,",
+        "en mi camino aquí."
+      ],
+      "inicio_ms": 89980,
+      "fin_ms": 105300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 107207
+}

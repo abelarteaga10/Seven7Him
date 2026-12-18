@@ -1,0 +1,114 @@
+{
+  "numero": 357,
+  "titulo": "Jesús, tú eres mi alegría",
+  "audio": "himnos audio/357JessTEresMiAlegra.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús, tú eres mi alegría,",
+        "Jesús, tú eres mi cantar.",
+        "Tú eres la senda más hermosa,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "por donde yo quiero caminar.",
+        "Jesús, tú eres primavera",
+        "que hace todo florecer."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tú eres la llama que me alumbra",
+        "y hace brillar todo mi ser."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Jesús, tú eres melodía,",
+        "la voz, el canto y la emoción.",
+        "Tú eres la fuerza que me inspira,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "el canto aunque haya aflicción.",
+        "Jesús, tú eres la esperanza",
+        "que da la paz al corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Jesús, tú eres la energía",
+        "que mueve la vida a la acción."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Jesús, tú eres mi camino,",
+        "verdad, vida y salvación.",
+        "Jesús, tú eres mi victoria,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "motivo de mi adoración.",
+        "Jesús, mi Salvador querido,",
+        "a ti dedico mi vivir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tú eres siempre mi sustento,",
+        "Jesús, tú eres todo en mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "numero": 437,
+  "titulo": "Tu presencia, Padre amado, da consuelo",
+  "audio": "himnos audio/437TuPresenciaPadreAmadoDaConsuelo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tu presencia, Padre amado,",
+        "da consuelo, trae paz.",
+        "Tu presencia, oh Señor,"
+      ],
+      "inicio_ms": 10980,
+      "fin_ms": 35980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "da seguridad al alma.",
+        "Tu presencia danos hoy."
+      ],
+      "inicio_ms": 35980,
+      "fin_ms": 56600
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 58723
+}

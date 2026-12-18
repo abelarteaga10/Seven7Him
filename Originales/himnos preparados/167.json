@@ -1,0 +1,144 @@
+{
+  "numero": 167,
+  "titulo": "¿Quién en deslumbrante gloria?",
+  "audio": "himnos audio/167quinEnDeslumbranteGloria.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Quién en deslumbrante gloria",
+        "con sus huestes está?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Quién con célica armadura",
+        "delante de ellos va?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Ve adelante, Señor, supremo Rey!",
+        "En gloria sublime y santa majestad.",
+        "¡Ve adelante, a la victoria, ve!,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "que cielo y tierra tuyos son,",
+        "Señor, supremo Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Canta, pueblo remanente,",
+        "presto salvo serás;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "pronto fin tendrán tus pruebas",
+        "si con el Rey estás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Ve adelante, Señor, supremo Rey!",
+        "En gloria sublime y santa majestad.",
+        "¡Ve adelante, a la victoria, ve!,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "que cielo y tierra tuyos son,",
+        "Señor, supremo Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Oh, ven pronto, santo día",
+        "de esplendor sin igual,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "cuando en hermosura vuelva",
+        "Jesús, Rey eternal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Ve adelante, Señor, supremo Rey!",
+        "En gloria sublime y santa majestad.",
+        "¡Ve adelante, a la victoria, ve!,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "que cielo y tierra tuyos son,",
+        "Señor, supremo Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

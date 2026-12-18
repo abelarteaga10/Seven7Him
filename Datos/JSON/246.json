@@ -1,0 +1,187 @@
+{
+  "numero": 246,
+  "titulo": "Te quiero, mi Señor",
+  "audio": "himnos audio/246TeQuieroMiSeor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Te quiero, mi Señor;",
+        "habita en mí,"
+      ],
+      "inicio_ms": 18480,
+      "fin_ms": 26780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y vencedor seré",
+        "por fe en ti."
+      ],
+      "inicio_ms": 26780,
+      "fin_ms": 34580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Te quiero, sí, te quiero;",
+        "siempre te anhelo;"
+      ],
+      "inicio_ms": 34580,
+      "fin_ms": 42980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "bendíceme, te ruego;",
+        "acudo a ti."
+      ],
+      "inicio_ms": 42980,
+      "fin_ms": 52480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Te quiero, ¡oh Jesús!,",
+        "mi Salvador."
+      ],
+      "inicio_ms": 52480,
+      "fin_ms": 61080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Oh!, hazme en verdad",
+        "tu servidor."
+      ],
+      "inicio_ms": 61080,
+      "fin_ms": 69580
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Te quiero, sí, te quiero;",
+        "siempre te anhelo;"
+      ],
+      "inicio_ms": 69580,
+      "fin_ms": 77980
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "bendíceme, te ruego;",
+        "acudo a ti."
+      ],
+      "inicio_ms": 77980,
+      "fin_ms": 87580
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tu voluntad, Señor,",
+        "enséñame;"
+      ],
+      "inicio_ms": 87580,
+      "fin_ms": 96780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y de tu gran amor,",
+        "¡oh!, cólmame."
+      ],
+      "inicio_ms": 96780,
+      "fin_ms": 104680
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Te quiero, sí, te quiero;",
+        "siempre te anhelo;"
+      ],
+      "inicio_ms": 104680,
+      "fin_ms": 113080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "bendíceme, te ruego;",
+        "acudo a ti."
+      ],
+      "inicio_ms": 113080,
+      "fin_ms": 122780
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¡Oh! mi gran Bienhechor,",
+        "en tentación"
+      ],
+      "inicio_ms": 122780,
+      "fin_ms": 129780
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "concédeme valor",
+        "y protección."
+      ],
+      "inicio_ms": 129780,
+      "fin_ms": 139380
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Te quiero, sí, te quiero;",
+        "siempre te anhelo;"
+      ],
+      "inicio_ms": 139380,
+      "fin_ms": 147980
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "bendíceme, te ruego;",
+        "acudo a ti."
+      ],
+      "inicio_ms": 147980,
+      "fin_ms": 161000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 162638
+}

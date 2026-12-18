@@ -1,0 +1,82 @@
+{
+  "numero": 472,
+  "titulo": "Jesús, mi guía es",
+  "audio": "himnos audio/472JessMiGuaEs.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús, mi guía es,",
+        "mi amigo y protector,",
+        "refugio de todo mal;"
+      ],
+      "inicio_ms": 23080,
+      "fin_ms": 39080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y cuando temor me da,",
+        "yo confío en él.",
+        "Yo confío en él;"
+      ],
+      "inicio_ms": 39080,
+      "fin_ms": 52580
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "aunque débil soy",
+        "me da su poder y su amor."
+      ],
+      "inicio_ms": 52580,
+      "fin_ms": 66080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Jesús, mi Redentor,",
+        "me guardas del temor,",
+        "y llenas mi corazón"
+      ],
+      "inicio_ms": 66080,
+      "fin_ms": 80780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "con cantos de salvación;",
+        "confiaré en ti.",
+        "Yo confío en ti;"
+      ],
+      "inicio_ms": 80780,
+      "fin_ms": 96980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "aunque débil soy",
+        "me das tu poder y tu amor.",
+        "Yo confío en ti."
+      ],
+      "inicio_ms": 96980,
+      "fin_ms": 115600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 118596
+}

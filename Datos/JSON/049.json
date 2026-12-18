@@ -1,0 +1,99 @@
+{
+  "numero": 49,
+  "titulo": "Cristo, ya la noche cierra",
+  "audio": "himnos audio/049CristoYaLaNocheCierra.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo, ya la noche cierra;",
+        "al turbado da solaz;"
+      ],
+      "inicio_ms": 13080,
+      "fin_ms": 26180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "nuestro error te confesamos;",
+        "da reposo, calma y paz."
+      ],
+      "inicio_ms": 26180,
+      "fin_ms": 39180
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando el enemigo asalte",
+        "y ande en torno destrucción,"
+      ],
+      "inicio_ms": 39180,
+      "fin_ms": 52880
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que tus ángeles, oh Padre,",
+        "den amparo y protección."
+      ],
+      "inicio_ms": 52880,
+      "fin_ms": 66780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Aunque lóbrega la noche,",
+        "siempre vernos tú podrás;"
+      ],
+      "inicio_ms": 66780,
+      "fin_ms": 80380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "vigilante, sin cansarte,",
+        "a tu pueblo guardarás."
+      ],
+      "inicio_ms": 80380,
+      "fin_ms": 93480
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Si la muerte nos alcanza",
+        "en el lecho nuestro aquí,"
+      ],
+      "inicio_ms": 93480,
+      "fin_ms": 106380
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "que Jesús en su gran día",
+        "nos despierte en gloria allí."
+      ],
+      "inicio_ms": 106380,
+      "fin_ms": 121600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 124447
+}

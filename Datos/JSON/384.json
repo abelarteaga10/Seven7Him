@@ -1,0 +1,187 @@
+{
+  "numero": 384,
+  "titulo": "El jardín de oración",
+  "audio": "himnos audio/384ElJardnDeOracin.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hay jardín memorable y hermoso,",
+        "do las rosas exhalan su olor;"
+      ],
+      "inicio_ms": 24080,
+      "fin_ms": 37680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "allí Cristo en santo reposo",
+        "levantó su plegaria de amor."
+      ],
+      "inicio_ms": 37680,
+      "fin_ms": 51180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Oh, qué bello jardín, el jardín de oración",
+        "donde el alma se encuentra con Dios."
+      ],
+      "inicio_ms": 51180,
+      "fin_ms": 65680
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Allí miro al Señor y escucho su voz,",
+        "en la hora de la oración."
+      ],
+      "inicio_ms": 65680,
+      "fin_ms": 78980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Un vergel de eternal primavera",
+        "porque Dios allí da bendición."
+      ],
+      "inicio_ms": 78980,
+      "fin_ms": 92680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Es el sitio do Cristo me espera,",
+        "el bendito rincón de oración."
+      ],
+      "inicio_ms": 92680,
+      "fin_ms": 106380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Oh, qué bello jardín, el jardín de oración",
+        "donde el alma se encuentra con Dios."
+      ],
+      "inicio_ms": 106380,
+      "fin_ms": 120980
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Allí miro al Señor y escucho su voz,",
+        "en la hora de la oración."
+      ],
+      "inicio_ms": 120980,
+      "fin_ms": 134680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Hay un huerto do Cristo me ofrece",
+        "mis penurias y cargas quitar."
+      ],
+      "inicio_ms": 134680,
+      "fin_ms": 148480
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Allí el gozo del cielo florece",
+        "y mi copa se ve rebosar."
+      ],
+      "inicio_ms": 148480,
+      "fin_ms": 161880
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Oh, qué bello jardín, el jardín de oración",
+        "donde el alma se encuentra con Dios."
+      ],
+      "inicio_ms": 161880,
+      "fin_ms": 175680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Allí miro al Señor y escucho su voz,",
+        "en la hora de la oración."
+      ],
+      "inicio_ms": 175680,
+      "fin_ms": 189780
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Es el sitio do Cristo te invita",
+        "a implorar su bondad y perdón."
+      ],
+      "inicio_ms": 189780,
+      "fin_ms": 204080
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Es allí donde el alma contrita",
+        "se recoge con fe y devoción."
+      ],
+      "inicio_ms": 204080,
+      "fin_ms": 216980
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Oh, qué bello jardín, el jardín de oración",
+        "donde el alma se encuentra con Dios."
+      ],
+      "inicio_ms": 216980,
+      "fin_ms": 231580
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Allí miro al Señor y escucho su voz,",
+        "en la hora de la oración."
+      ],
+      "inicio_ms": 231580,
+      "fin_ms": 248100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 250253
+}

@@ -1,0 +1,99 @@
+{
+  "numero": 198,
+  "titulo": "Desciende, Espíritu de amor",
+  "audio": "himnos audio/198DesciendeEsprituDeAmor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Desciende, Espíritu de amor,",
+        "Paloma celestial,"
+      ],
+      "inicio_ms": 15880,
+      "fin_ms": 29680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "promesa fiel del Salvador,",
+        "de gracia manantial."
+      ],
+      "inicio_ms": 29680,
+      "fin_ms": 44780
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Aviva nuestra escasa fe,",
+        "concédenos salud;"
+      ],
+      "inicio_ms": 44780,
+      "fin_ms": 58380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "benigno, guía nuestro pie",
+        "por sendas de virtud."
+      ],
+      "inicio_ms": 58380,
+      "fin_ms": 73480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Consuela nuestro corazón",
+        "y habita siempre en él;"
+      ],
+      "inicio_ms": 73480,
+      "fin_ms": 87280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "concédele el precioso don",
+        "de serte siempre fiel."
+      ],
+      "inicio_ms": 87280,
+      "fin_ms": 102580
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "A nuestro Padre, celestial;",
+        "al Hijo, autor del bien,"
+      ],
+      "inicio_ms": 102580,
+      "fin_ms": 116280
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y al Santo Espíritu eternal,",
+        "sea la gloria. Amén."
+      ],
+      "inicio_ms": 116280,
+      "fin_ms": 133900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 135941
+}

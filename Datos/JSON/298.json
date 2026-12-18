@@ -1,0 +1,143 @@
+{
+  "numero": 298,
+  "titulo": "Al Calvario, solo, Jesús ascendió",
+  "audio": "himnos audio/298AlCalvarioSoloJessAscendi.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Al Calvario, solo, Jesús ascendió",
+        "llevando pesada cruz,"
+      ],
+      "inicio_ms": 27280,
+      "fin_ms": 39380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y al morir en ella al mortal dejó",
+        "un fanal de gloriosa luz,"
+      ],
+      "inicio_ms": 39380,
+      "fin_ms": 51280
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "La cruz solo me guiará,",
+        "la cruz solo me guiará;"
+      ],
+      "inicio_ms": 51280,
+      "fin_ms": 63180
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "a mi hogar de paz y eterno amor,",
+        "la cruz solo me guiará,"
+      ],
+      "inicio_ms": 63180,
+      "fin_ms": 78180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En la cruz tan solo el alma hallará",
+        "la fuente de inspiración;"
+      ],
+      "inicio_ms": 78180,
+      "fin_ms": 90180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "nada grande y digno en el mundo habrá",
+        "que en la cruz no halle aprobación,"
+      ],
+      "inicio_ms": 90180,
+      "fin_ms": 102380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "La cruz solo me guiará,",
+        "la cruz solo me guiará;"
+      ],
+      "inicio_ms": 102380,
+      "fin_ms": 114180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "a mi hogar de paz y eterno amor,",
+        "la cruz solo me guiará,"
+      ],
+      "inicio_ms": 114180,
+      "fin_ms": 129080
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Yo por ella voy a mi hogar celestial,",
+        "el rumbo marcando está;"
+      ],
+      "inicio_ms": 129080,
+      "fin_ms": 141180
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "en mi oscura vida será el fanal",
+        "y a su luz mi alma siempre irá."
+      ],
+      "inicio_ms": 141180,
+      "fin_ms": 153180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "La cruz solo me guiará,",
+        "la cruz solo me guiará;"
+      ],
+      "inicio_ms": 153180,
+      "fin_ms": 165880
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "a mi hogar de paz y eterno amor,",
+        "la cruz solo me guiará,"
+      ],
+      "inicio_ms": 165880,
+      "fin_ms": 184000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 186462
+}

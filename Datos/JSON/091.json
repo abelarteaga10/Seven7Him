@@ -1,0 +1,113 @@
+{
+  "numero": 91,
+  "titulo": "¿Qué niño es este?",
+  "audio": "himnos audio/091queNioEsEste.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Qué niño es este",
+        "que yace en el regazo de María?"
+      ],
+      "inicio_ms": 12280,
+      "fin_ms": 23280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿A quien los ángeles cantan",
+        "mientras en vela están los pastores?"
+      ],
+      "inicio_ms": 23280,
+      "fin_ms": 36580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "El es Jesús, el Rey,",
+        "a quien cantaron los ángeles.",
+        "Dad, dad alabanza y honra al niño de María."
+      ],
+      "inicio_ms": 36580,
+      "fin_ms": 58780
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Por qué en pesebre humilde está",
+        "donde yacen bueyes y asnos?"
+      ],
+      "inicio_ms": 58780,
+      "fin_ms": 69980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Es por amor que el Verbo",
+        "se hizo hombre y vivió entre nosotros."
+      ],
+      "inicio_ms": 69980,
+      "fin_ms": 82480
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "El es Jesús, el Rey,",
+        "a quien cantaron los ángeles.",
+        "Dad, dad alabanza y honra al niño de María."
+      ],
+      "inicio_ms": 82480,
+      "fin_ms": 104980
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Traedle oro, incienso y mirra,",
+        "y dadle ricos presentes."
+      ],
+      "inicio_ms": 104980,
+      "fin_ms": 116180
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "El Rey de reyes la vida da;",
+        "entronadle en los corazones."
+      ],
+      "inicio_ms": 116180,
+      "fin_ms": 128180
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "El es Jesús, el Rey,",
+        "a quien cantaron los ángeles.",
+        "Dad, dad alabanza y honra al niño de María."
+      ],
+      "inicio_ms": 128180,
+      "fin_ms": 152500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 153652
+}

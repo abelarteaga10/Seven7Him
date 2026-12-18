@@ -1,0 +1,146 @@
+{
+  "numero": 51,
+  "titulo": "Nuestro sol se pone ya",
+  "audio": "himnos audio/051NuestroSolSePoneYa.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Nuestro sol se pone ya,",
+        "todo en calma quedará;",
+        "la plegaria levantad"
+      ],
+      "inicio_ms": 17980,
+      "fin_ms": 34680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que bendiga la bondad",
+        "de nuestro Dios."
+      ],
+      "inicio_ms": 34680,
+      "fin_ms": 47180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Santo, santo, santo, Señor Jehová!",
+        "Cielo y tierra de tu amor"
+      ],
+      "inicio_ms": 47180,
+      "fin_ms": 62480
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "llenos hoy están, Señor,",
+        "¡loor a ti!"
+      ],
+      "inicio_ms": 62480,
+      "fin_ms": 73680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Oh Señor!, tu protección",
+        "dale ahora al corazón;",
+        "dale aquella dulce paz"
+      ],
+      "inicio_ms": 73680,
+      "fin_ms": 90380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que a los tuyos siempre das",
+        "con plenitud."
+      ],
+      "inicio_ms": 90380,
+      "fin_ms": 101280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Santo, santo, santo, Señor Jehová!",
+        "Cielo y tierra de tu amor"
+      ],
+      "inicio_ms": 101280,
+      "fin_ms": 118280
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "llenos hoy están, Señor,",
+        "¡loor a ti!"
+      ],
+      "inicio_ms": 118280,
+      "fin_ms": 129480
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Oh Señor!, que al descansar",
+        "pueda en ti seguro estar,",
+        "y mañana, mi deber"
+      ],
+      "inicio_ms": 129480,
+      "fin_ms": 145980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "pueda alegre y fiel hacer",
+        "en tu loor."
+      ],
+      "inicio_ms": 145980,
+      "fin_ms": 157280
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Santo, santo, santo, Señor Jehová!",
+        "Cielo y tierra de tu amor"
+      ],
+      "inicio_ms": 157280,
+      "fin_ms": 174080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "llenos hoy están, Señor,",
+        "¡loor a ti!"
+      ],
+      "inicio_ms": 174080,
+      "fin_ms": 187800
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 190380
+}

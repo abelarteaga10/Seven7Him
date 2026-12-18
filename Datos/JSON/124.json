@@ -1,0 +1,143 @@
+{
+  "numero": 124,
+  "titulo": "Ama el Pastor sus ovejas",
+  "audio": "himnos audio/124AmaElPastorSusOvejas.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ama el Pastor sus ovejas con un amor paternal;",
+        "ama el Pastor su rebaño con un amor sin igual."
+      ],
+      "inicio_ms": 23480,
+      "fin_ms": 45380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ama el Pastor a las otras que descarriadas están,",
+        "y conmovido las busca por dondequiera que van."
+      ],
+      "inicio_ms": 45380,
+      "fin_ms": 70780
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por el desierto errabundas",
+        "las ve sufrir penas mil,"
+      ],
+      "inicio_ms": 70780,
+      "fin_ms": 81880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y en sus brazos las lleva,",
+        "tierno, de vuelta al redil."
+      ],
+      "inicio_ms": 81880,
+      "fin_ms": 94180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ama el Pastor sus corderos; ama muy tierno el Pastor",
+        "a los que errantes, heridos, se oye gemir de dolor."
+      ],
+      "inicio_ms": 94180,
+      "fin_ms": 117080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ved al Pastor conmovido por los collados buscar,",
+        "y los corderos en hombros vedlo llevando al hogar."
+      ],
+      "inicio_ms": 117080,
+      "fin_ms": 140880
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por el desierto errabundas",
+        "las ve sufrir penas mil,"
+      ],
+      "inicio_ms": 140880,
+      "fin_ms": 152280
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y en sus brazos las lleva,",
+        "tierno, de vuelta al redil."
+      ],
+      "inicio_ms": 152280,
+      "fin_ms": 164780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Son delicados tus pastos, tranquilas tus aguas son;",
+        "henos aquí, ¡oh Maestro!, Danos hoy tu bendición."
+      ],
+      "inicio_ms": 164780,
+      "fin_ms": 187680
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Haz que seamos fervientes, llénanos de santo amor",
+        "por las ovejas perdidas de tu redil, buen Pastor."
+      ],
+      "inicio_ms": 187680,
+      "fin_ms": 211580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por el desierto errabundas",
+        "las ve sufrir penas mil,"
+      ],
+      "inicio_ms": 211580,
+      "fin_ms": 223080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y en sus brazos las lleva,",
+        "tierno, de vuelta al redil."
+      ],
+      "inicio_ms": 223080,
+      "fin_ms": 237400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 239125
+}

@@ -1,0 +1,187 @@
+{
+  "numero": 150,
+  "titulo": "A Cristo doy mi canto",
+  "audio": "himnos audio/150ACristoDoyMiCanto.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A Cristo doy mi canto:",
+        "él salva el alma mía,"
+      ],
+      "inicio_ms": 18680,
+      "fin_ms": 26880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "me libra del quebranto",
+        "y con amor me guía."
+      ],
+      "inicio_ms": 26880,
+      "fin_ms": 35680
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ensalce pues mi canto",
+        "su sacrosanta historia."
+      ],
+      "inicio_ms": 35680,
+      "fin_ms": 43980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es hoy mi anhelo santo",
+        "mirar Jesús, tu gloria."
+      ],
+      "inicio_ms": 43980,
+      "fin_ms": 54080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Jamás dolor ni agravios",
+        "enlutarán mi mente;"
+      ],
+      "inicio_ms": 54080,
+      "fin_ms": 62480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "refréscanse mis labios",
+        "con aguas de su fuente."
+      ],
+      "inicio_ms": 62480,
+      "fin_ms": 70880
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ensalce pues mi canto",
+        "su sacrosanta historia."
+      ],
+      "inicio_ms": 70880,
+      "fin_ms": 79480
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es hoy mi anhelo santo",
+        "mirar Jesús, tu gloria."
+      ],
+      "inicio_ms": 79480,
+      "fin_ms": 89580
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Su amor me ha bendecido",
+        "y alegra el alma mía;"
+      ],
+      "inicio_ms": 89580,
+      "fin_ms": 97780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "su nombre es en mi oído",
+        "dulcísima armonía."
+      ],
+      "inicio_ms": 97780,
+      "fin_ms": 106380
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ensalce pues mi canto",
+        "su sacrosanta historia."
+      ],
+      "inicio_ms": 106380,
+      "fin_ms": 114980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es hoy mi anhelo santo",
+        "mirar Jesús, tu gloria."
+      ],
+      "inicio_ms": 114980,
+      "fin_ms": 127180
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Me gozo en alabarle;",
+        "y cuando deje el suelo,"
+      ],
+      "inicio_ms": 127180,
+      "fin_ms": 135880
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "por siempre he de exaltarle",
+        "con ángeles del cielo."
+      ],
+      "inicio_ms": 135880,
+      "fin_ms": 143680
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ensalce pues mi canto",
+        "su sacrosanta historia."
+      ],
+      "inicio_ms": 143680,
+      "fin_ms": 152580
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es hoy mi anhelo santo",
+        "mirar Jesús, tu gloria."
+      ],
+      "inicio_ms": 152580,
+      "fin_ms": 166000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 169221
+}

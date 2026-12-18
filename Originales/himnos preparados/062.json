@@ -1,0 +1,79 @@
+{
+  "numero": 62,
+  "titulo": "Santo, Santo, Santo, Santo es el Señor",
+  "audio": "himnos audio/062SantoSantoSantoSantoEsElSeor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Santo, Santo, Santo,",
+        "Santo es el Señor.",
+        "Santo, Santo, Santo,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Santo es nuestro Dios.",
+        "Todopoderoso",
+        "siempre reinará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Su dominio eterno",
+        "nunca pasará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Santo, Santo, Santo,",
+        "Santo es el Señor.",
+        "Santo, Santo, Santo,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Santo es nuestro Dios.",
+        "Digno es de gloria,",
+        "honra y poder."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Su grandiosa obra",
+        "brilla por doquier."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

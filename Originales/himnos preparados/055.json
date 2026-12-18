@@ -1,0 +1,141 @@
+{
+  "numero": 55,
+  "titulo": "Grande, Señor, es tu misericordia",
+  "audio": "himnos audio/055GrandeSeorEsTuMisericordia.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Grande, Señor, es tu misericordia;",
+        "nunca termina, ni cambia jamás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tu compasión y bondad no se agotan;",
+        "tal como has sido, por siempre serás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tú eres fiel, Señor, eternamente fiel;",
+        "cada mañana renuevas tu amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nada me falta, pues todo provees,",
+        "¡grande, Señor, es tu fidelidad!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El firmamento, el sol y la luna,",
+        "las estaciones con su esplendor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "todos demuestran tu misericordia,",
+        "y testifican de tu gran amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tú eres fiel, Señor, eternamente fiel;",
+        "cada mañana renuevas tu amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nada me falta, pues todo provees,",
+        "¡grande, Señor, es tu fidelidad!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tú me perdonas, me das paz y gozo;",
+        "con tu presencia me guías aquí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Fuerza, esperanza y más bendiciones",
+        "siempre derramas, Señor, sobre mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Tú eres fiel, Señor, eternamente fiel;",
+        "cada mañana renuevas tu amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nada me falta, pues todo provees,",
+        "¡grande, Señor, es tu fidelidad!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

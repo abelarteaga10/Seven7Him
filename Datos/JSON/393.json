@@ -1,0 +1,103 @@
+{
+  "numero": 393,
+  "titulo": "Mi fe contempla a ti",
+  "audio": "himnos audio/393MiFeContemplaATi.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mi fe contempla a ti,",
+        "Cordero celestial,"
+      ],
+      "inicio_ms": 11580,
+      "fin_ms": 23080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "mi Salvador.",
+        "Oye mi petición,",
+        "quita mi transgresión,"
+      ],
+      "inicio_ms": 23080,
+      "fin_ms": 37780
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "sea tu posesión",
+        "desde hoy, Señor."
+      ],
+      "inicio_ms": 37780,
+      "fin_ms": 48080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Al débil corazón",
+        "tu gracia pueda dar"
+      ],
+      "inicio_ms": 48080,
+      "fin_ms": 58480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "fe y valor.",
+        "Moriste tú por mí,",
+        "sea mi amor a ti"
+      ],
+      "inicio_ms": 58480,
+      "fin_ms": 74180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "puro y ferviente así,",
+        "cual vivo ardor."
+      ],
+      "inicio_ms": 74180,
+      "fin_ms": 85880
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Por senda oscura voy,",
+        "no veo en derredor;",
+        "mas me guiarás. Enjuga mi llorar,"
+      ],
+      "inicio_ms": 85880,
+      "fin_ms": 106980
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "mi noche haz brillar",
+        "y así no pueda errar",
+        "de ti jamás."
+      ],
+      "inicio_ms": 106980,
+      "fin_ms": 128600
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 131814
+}

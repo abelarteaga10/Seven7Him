@@ -1,0 +1,185 @@
+{
+  "numero": 518,
+  "titulo": "Jesús está buscando voluntarios hoy",
+  "audio": "himnos audio/518JessEstBuscandoVoluntariosHoy.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús está buscando voluntarios hoy,",
+        "que a la ruda lucha luego puedan ir;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿quién está dispuesto a escuchar su voz",
+        "siendo voluntario, listo a combatir?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "De Cristo voluntario tú puedes ser;",
+        "otros ya se alistan, hazlo tú;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo es nuestro Jefe, no hay por qué temer.",
+        "¿Quieres ser un voluntario de Jesús?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Nos cercan las tinieblas densas del error,",
+        "vamos sobre abismos hondos de maldad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "para destruirlas llama el Salvador",
+        "muchos voluntarios que amen la verdad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "De Cristo voluntario tú puedes ser;",
+        "otros ya se alistan, hazlo tú;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo es nuestro Jefe, no hay por qué temer.",
+        "¿Quieres ser un voluntario de Jesús?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La lucha es contra el vicio, la pereza, el mal,",
+        "contra la ignorancia de la Ley de Dios;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "es una campaña que no tiene igual;",
+        "¿quieres ir a ella, de Jesús en pos?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "De Cristo voluntario tú puedes ser;",
+        "otros ya se alistan, hazlo tú;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo es nuestro Jefe, no hay por qué temer.",
+        "¿Quieres ser un voluntario de Jesús?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "El triunfo significa que domine el bien,",
+        "que los hombres se amen, y que la verdad"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "reine en las conciencias, siendo su sostén,",
+        "y ha de ser, si ayudas, una realidad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "De Cristo voluntario tú puedes ser;",
+        "otros ya se alistan, hazlo tú;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo es nuestro Jefe, no hay por qué temer.",
+        "¿Quieres ser un voluntario de Jesús?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

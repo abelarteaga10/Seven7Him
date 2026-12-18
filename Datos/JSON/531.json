@@ -1,0 +1,55 @@
+{
+  "numero": 531,
+  "titulo": "La familia de Dios",
+  "audio": "himnos audio/531LaFamiliaDeDios.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Qué feliz! ¡Qué feliz! La familia de Dios.",
+        "Todos somos hermanos en el Señor."
+      ],
+      "inicio_ms": 11380,
+      "fin_ms": 29680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Grandes y chicos, no importa el color,",
+        "somos una familia, familia de Dios."
+      ],
+      "inicio_ms": 29680,
+      "fin_ms": 48780
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Soy feliz porque estoy en la iglesia de Dios!",
+        "Me limpió con su sangre mi Salvador."
+      ],
+      "inicio_ms": 48780,
+      "fin_ms": 66480
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo nos guía al hogar celestial;",
+        "somos una familia, familia de Dios."
+      ],
+      "inicio_ms": 66480,
+      "fin_ms": 86900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 89339
+}

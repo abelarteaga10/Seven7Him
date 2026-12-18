@@ -1,0 +1,32 @@
+{
+  "numero": 20,
+  "titulo": "A Dios, el Padre celestial",
+  "audio": "himnos audio/020ADiosElPadreCelestial.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A Dios, el Padre celestial;",
+        "al Hijo, nuestro Redentor;",
+        "al eternal Consolador,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "unidos, todos alabad.",
+        "Amén."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

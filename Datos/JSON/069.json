@@ -1,0 +1,187 @@
+{
+  "numero": 69,
+  "titulo": "Señor, mi Dios",
+  "audio": "himnos audio/069SeorMiDios.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Señor, mi Dios, al contemplar los cielos",
+        "y astros mil girando en derredor,"
+      ],
+      "inicio_ms": 15880,
+      "fin_ms": 27880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y al oírte en retumbantes truenos,",
+        "y al contemplar el sol en su esplendor,"
+      ],
+      "inicio_ms": 27880,
+      "fin_ms": 40180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Te amo y proclamo por tu gran poder:",
+        "cuán grande eres, ¡oh Jehová!"
+      ],
+      "inicio_ms": 40180,
+      "fin_ms": 52280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Te exalto a ti con toda mi alma y ser:",
+        "¡grande eres tú! ¡grande eres tú!"
+      ],
+      "inicio_ms": 52280,
+      "fin_ms": 66780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Al contemplar arroyos y florestas,",
+        "los pajarillos oigo en su cantar,"
+      ],
+      "inicio_ms": 66780,
+      "fin_ms": 78580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y alrededor percibo mil bellezas,",
+        "y brisa suave viene a refrescar."
+      ],
+      "inicio_ms": 78580,
+      "fin_ms": 91080
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Te amo y proclamo por tu gran poder:",
+        "cuán grande eres, ¡oh Jehová!"
+      ],
+      "inicio_ms": 91080,
+      "fin_ms": 103180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Te exalto a ti con toda mi alma y ser:",
+        "¡grande eres tú! ¡grande eres tú!"
+      ],
+      "inicio_ms": 103180,
+      "fin_ms": 117680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y cuando pienso en ti, Señor querido,",
+        "quien por mis culpas en penosa cruz"
+      ],
+      "inicio_ms": 117680,
+      "fin_ms": 129680
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "dolor sufriste que hombre no ha sufrido,",
+        "¡cuánto te quiero, amado y buen Jesús!"
+      ],
+      "inicio_ms": 129680,
+      "fin_ms": 141880
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Te amo y proclamo por tu gran poder:",
+        "cuán grande eres, ¡oh Jehová!"
+      ],
+      "inicio_ms": 141880,
+      "fin_ms": 153980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Te exalto a ti con toda mi alma y ser:",
+        "¡grande eres tú! ¡grande eres tú!"
+      ],
+      "inicio_ms": 153980,
+      "fin_ms": 168480
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Y cuando vengas en brillante gloria",
+        "me llevarás con gozo a mi hogar."
+      ],
+      "inicio_ms": 168480,
+      "fin_ms": 180380
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Te alabaré por darme la victoria;",
+        "tu gran poder y gloria he de cantar."
+      ],
+      "inicio_ms": 180380,
+      "fin_ms": 192580
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Te amo y proclamo por tu gran poder:",
+        "cuán grande eres, ¡oh Jehová!"
+      ],
+      "inicio_ms": 192580,
+      "fin_ms": 204980
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Te exalto a ti con toda mi alma y ser:",
+        "¡grande eres tú! ¡grande eres tú!"
+      ],
+      "inicio_ms": 204980,
+      "fin_ms": 221100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 225332
+}

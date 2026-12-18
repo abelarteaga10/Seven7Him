@@ -1,0 +1,147 @@
+{
+  "numero": 391,
+  "titulo": "¿Le importará a Jesús?",
+  "audio": "himnos audio/391leImportarAJess.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Le importará a Jesús",
+        "que esté doliente mi corazón?"
+      ],
+      "inicio_ms": 12280,
+      "fin_ms": 23080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Si ando en senda oscura de aflicción",
+        "¿puede darme consolación?"
+      ],
+      "inicio_ms": 23080,
+      "fin_ms": 41380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Le importa, sí; su corazón comparte ya mi dolor.",
+        "Sí, mis días tristes, mis noches negras",
+        "le importan al Señor."
+      ],
+      "inicio_ms": 41380,
+      "fin_ms": 61480
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Le importará que en oscuridad",
+        "camine con gran temor?"
+      ],
+      "inicio_ms": 61480,
+      "fin_ms": 73480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Al anochecer, en la lobreguez,",
+        "¿me acompañará el Salvador?"
+      ],
+      "inicio_ms": 73480,
+      "fin_ms": 91480
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Le importa, sí; su corazón comparte ya mi dolor.",
+        "Sí, mis días tristes, mis noches negras",
+        "le importan al Señor."
+      ],
+      "inicio_ms": 91480,
+      "fin_ms": 110680
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¿Le importará si mi voluntad",
+        "faltare en la prueba atroz;"
+      ],
+      "inicio_ms": 110680,
+      "fin_ms": 125480
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "si he cedido al mal, a la tentación,",
+        "y el llanto ahoga mi voz?"
+      ],
+      "inicio_ms": 125480,
+      "fin_ms": 140880
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Le importa, sí; su corazón comparte ya mi dolor.",
+        "Sí, mis días tristes, mis noches negras",
+        "le importan al Señor."
+      ],
+      "inicio_ms": 140880,
+      "fin_ms": 159080
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¿Le importará cuando diga \"adiós\"",
+        "al amigo más caro y fiel,"
+      ],
+      "inicio_ms": 159080,
+      "fin_ms": 172280
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y mi corazón lleno de aflicción",
+        "haya de apurar la hiel?"
+      ],
+      "inicio_ms": 172280,
+      "fin_ms": 190680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Le importa, sí; su corazón comparte ya mi dolor.",
+        "Sí, mis días tristes, mis noches negras",
+        "le importan al Señor."
+      ],
+      "inicio_ms": 190680,
+      "fin_ms": 216900
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 219899
+}

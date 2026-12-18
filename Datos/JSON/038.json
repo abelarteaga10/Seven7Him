@@ -1,0 +1,57 @@
+{
+  "numero": 38,
+  "titulo": "Que Dios te guarde",
+  "audio": "himnos audio/038QueDiosTeGuarde.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Que Dios te guarde dondequiera estés,",
+        "que te proteja con su tierno amor;",
+        "guíe tus pasos por doquiera vas;"
+      ],
+      "inicio_ms": 18280,
+      "fin_ms": 45680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que Dios te guarde al separarnos,",
+        "que Dios te guarde."
+      ],
+      "inicio_ms": 45680,
+      "fin_ms": 64080
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Que Dios te guarde, vele sobre ti,",
+        "que te acompañe, cuide tu andar.",
+        "Que cada día puedas ver su faz;"
+      ],
+      "inicio_ms": 64080,
+      "fin_ms": 91380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que Dios te guarde hasta encontrarnos,",
+        "que Dios te guarde."
+      ],
+      "inicio_ms": 91380,
+      "fin_ms": 111000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 113946
+}

@@ -1,0 +1,143 @@
+{
+  "numero": 319,
+  "titulo": "Cuando mi lucha termine al final",
+  "audio": "himnos audio/319CuandoMiLuchaTermineAlFinal.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuando mi lucha termine al final",
+        "y me halle salvo en la playa eternal,"
+      ],
+      "inicio_ms": 16780,
+      "fin_ms": 28880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "junto al que adoro, mi Rey celestial,",
+        "eterna gloria será para mí."
+      ],
+      "inicio_ms": 28880,
+      "fin_ms": 43980
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Gloria sin fin eso será,",
+        "gloria sin fin eso será."
+      ],
+      "inicio_ms": 43980,
+      "fin_ms": 54280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cuando por gracia su faz vea allí,",
+        "eterna gloria será para mí."
+      ],
+      "inicio_ms": 54280,
+      "fin_ms": 72880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando la gracia infinita me dé",
+        "bella morada en la casa del Rey,"
+      ],
+      "inicio_ms": 72880,
+      "fin_ms": 85780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "maravillado su rostro veré,",
+        "y eterna gloria será para mí."
+      ],
+      "inicio_ms": 85780,
+      "fin_ms": 99280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Gloria sin fin eso será,",
+        "gloria sin fin eso será."
+      ],
+      "inicio_ms": 99280,
+      "fin_ms": 110980
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cuando por gracia su faz vea allí,",
+        "eterna gloria será para mí."
+      ],
+      "inicio_ms": 110980,
+      "fin_ms": 128980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Encontraré a mis amados allá;",
+        "gozo cual río en redor correrá;"
+      ],
+      "inicio_ms": 128980,
+      "fin_ms": 140480
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "dulce sonrisa Jesús me dará,",
+        "eterna gloria será para mí."
+      ],
+      "inicio_ms": 140480,
+      "fin_ms": 154980
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Gloria sin fin eso será,",
+        "gloria sin fin eso será."
+      ],
+      "inicio_ms": 154980,
+      "fin_ms": 166280
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cuando por gracia su faz vea allí,",
+        "eterna gloria será para mí."
+      ],
+      "inicio_ms": 166280,
+      "fin_ms": 185400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 188291
+}

@@ -1,0 +1,97 @@
+{
+  "numero": 482,
+  "titulo": "Quiero cantar",
+  "audio": "himnos audio/482QuieroCantar.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Al transitar por este mundo oscuro,",
+        "puedo cantar, no importa la aflicción."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Al caminar, asciendo en el sendero,",
+        "porque mi hogar está en el más allá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Quiero cantar, seguir cantando alegre,",
+        "con fervor, confiando en su bondad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "hasta llegar a la Ciudad hermosa",
+        "que mi Señor fue a preparar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Lo terrenal es de valor escaso",
+        "al comprender que todo pasará;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y el dolor que nos preocupa tanto",
+        "sólo será recuerdo que pasó."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Quiero cantar, seguir cantando alegre,",
+        "con fervor, confiando en su bondad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "hasta llegar a la Ciudad hermosa",
+        "que mi Señor fue a preparar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

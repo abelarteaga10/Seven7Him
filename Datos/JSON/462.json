@@ -1,0 +1,99 @@
+{
+  "numero": 462,
+  "titulo": "Dame a Cristo",
+  "audio": "himnos audio/462DameACristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "De mañana al despertar,",
+        "de mañana al despertar,"
+      ],
+      "inicio_ms": 24880,
+      "fin_ms": 42280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "de mañana al despertar,",
+        "dame a Cristo."
+      ],
+      "inicio_ms": 42280,
+      "fin_ms": 60880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dame a Cristo,",
+        "dame a Cristo."
+      ],
+      "inicio_ms": 60880,
+      "fin_ms": 73680
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nada más quiero yo,",
+        "dame a Cristo."
+      ],
+      "inicio_ms": 73680,
+      "fin_ms": 90880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En la noche al descansar,",
+        "en la noche al descansar,"
+      ],
+      "inicio_ms": 90880,
+      "fin_ms": 108280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "en la noche al descansar,",
+        "dame a Cristo."
+      ],
+      "inicio_ms": 108280,
+      "fin_ms": 120580
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dame a Cristo,",
+        "dame a Cristo."
+      ],
+      "inicio_ms": 120580,
+      "fin_ms": 134580
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Nada más quiero yo,",
+        "dame a Cristo."
+      ],
+      "inicio_ms": 134580,
+      "fin_ms": 152100
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 154488
+}

@@ -1,0 +1,193 @@
+{
+  "numero": 593,
+  "titulo": "Hogar de mis recuerdos",
+  "audio": "himnos audio/593HogarDeMisRecuerdos.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hogar de mis recuerdos, a ti volver anhelo;",
+        "no hay sitio bajo el cielo más dulce que el hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Posara yo en palacios, corriendo el mundo entero,",
+        "a todos yo prefiero mi hogar, mi dulce hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "[1, 2 y 3:] ¡Mi hogar, mi hogar!",
+        "No hay sitio bajo el cielo",
+        "más dulce que mi hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "[4:] ¡Mi hogar, mi hogar!",
+        "Anhelo ir al cielo,",
+        "mi eterno y dulce hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Allí la luz del cielo desciende más serena;",
+        "de mil delicias llena la dicha del hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Allí las horas corren más breves y gozosas;",
+        "memorias muy dichosas nos hablan sin cesar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "[1, 2 y 3:] ¡Mi hogar, mi hogar!",
+        "No hay sitio bajo el cielo",
+        "más dulce que mi hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "[4:] ¡Mi hogar, mi hogar!",
+        "Anhelo ir al cielo,",
+        "mi eterno y dulce hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Más quiero que placeres que brinda tierra extraña,",
+        "volver a la cabaña de mi tranquilo hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Allí mis pajarillos me alegran con sus cantos;",
+        "allí con mil encantos está la dulce paz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "[1, 2 y 3:] ¡Mi hogar, mi hogar!",
+        "No hay sitio bajo el cielo",
+        "más dulce que mi hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "[4:] ¡Mi hogar, mi hogar!",
+        "Anhelo ir al cielo,",
+        "mi eterno y dulce hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Un día muy cercano iré al hogar celeste,",
+        "de dicha inefable, reposo y solaz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Allí no habrá más llanto, enfermedad, ni muerte;",
+        "rebosará mi mente de gozo, amor y paz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "[1, 2 y 3:] ¡Mi hogar, mi hogar!",
+        "No hay sitio bajo el cielo",
+        "más dulce que mi hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "[4:] ¡Mi hogar, mi hogar!",
+        "Anhelo ir al cielo,",
+        "mi eterno y dulce hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

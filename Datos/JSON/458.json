@@ -1,0 +1,143 @@
+{
+  "numero": 458,
+  "titulo": "Orad por mí",
+  "audio": "himnos audio/458OradPorM.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Orad por mí los que me amáis,",
+        "la vida es dura para mí."
+      ],
+      "inicio_ms": 16480,
+      "fin_ms": 31380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Será más suave si me dais",
+        "la fe en Jesús que yo perdí."
+      ],
+      "inicio_ms": 31380,
+      "fin_ms": 44880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al Cielo orad en mi favor,",
+        "que pueda yo vencer el mal;"
+      ],
+      "inicio_ms": 44880,
+      "fin_ms": 65680
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y ser, en Dios, un vencedor;",
+        "y de su luz ser un fanal."
+      ],
+      "inicio_ms": 65680,
+      "fin_ms": 78580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Orad por mí los que me amáis,",
+        "si sufro en medio del dolor."
+      ],
+      "inicio_ms": 78580,
+      "fin_ms": 93280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Orad por lo que más queráis,",
+        "que Dios me dé su gran valor."
+      ],
+      "inicio_ms": 93280,
+      "fin_ms": 109280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al Cielo orad en mi favor,",
+        "que pueda yo vencer el mal;"
+      ],
+      "inicio_ms": 109280,
+      "fin_ms": 127480
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y ser, en Dios, un vencedor;",
+        "y de su luz ser un fanal."
+      ],
+      "inicio_ms": 127480,
+      "fin_ms": 141680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Orad por mí los que me amáis,",
+        "así mi fe no flaqueará."
+      ],
+      "inicio_ms": 141680,
+      "fin_ms": 156780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Seré más fuerte si oráis,",
+        "y Dios mis pasos guardará."
+      ],
+      "inicio_ms": 156780,
+      "fin_ms": 172380
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al Cielo orad en mi favor,",
+        "que pueda yo vencer el mal;"
+      ],
+      "inicio_ms": 172380,
+      "fin_ms": 192680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y ser, en Dios, un vencedor;",
+        "y de su luz ser un fanal."
+      ],
+      "inicio_ms": 192680,
+      "fin_ms": 212400
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 214936
+}

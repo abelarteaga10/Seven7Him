@@ -1,0 +1,143 @@
+{
+  "numero": 218,
+  "titulo": "A Jesucristo ven sin tardar",
+  "audio": "himnos audio/218AJesucristoVenSinTardar.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A Jesucristo ven sin tardar,",
+        "que entre nosotros hoy él está;"
+      ],
+      "inicio_ms": 10880,
+      "fin_ms": 21380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y te convida con dulce afán,",
+        "tierno diciendo: \"Ven\"."
+      ],
+      "inicio_ms": 21380,
+      "fin_ms": 31980
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, cuán grata nuestra reunión,",
+        "cuando allá, Señor, en tu mansión,"
+      ],
+      "inicio_ms": 31980,
+      "fin_ms": 42880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "contigo estemos en comunión",
+        "gozando eterno bien!"
+      ],
+      "inicio_ms": 42880,
+      "fin_ms": 53580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Piensa que él solo puede colmar",
+        "tu triste pecho de gozo y paz;"
+      ],
+      "inicio_ms": 53580,
+      "fin_ms": 64380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y porque anhela tu bienestar,",
+        "vuelve a decirte: \"Ven\"."
+      ],
+      "inicio_ms": 64380,
+      "fin_ms": 75080
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, cuán grata nuestra reunión,",
+        "cuando allá, Señor, en tu mansión,"
+      ],
+      "inicio_ms": 75080,
+      "fin_ms": 85780
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "contigo estemos en comunión",
+        "gozando eterno bien!"
+      ],
+      "inicio_ms": 85780,
+      "fin_ms": 96680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Su voz escucha sin vacilar,",
+        "y grato acepta lo que hoy te da."
+      ],
+      "inicio_ms": 96680,
+      "fin_ms": 107480
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tal vez mañana no habrá lugar.",
+        "No te detengas; ven."
+      ],
+      "inicio_ms": 107480,
+      "fin_ms": 118080
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, cuán grata nuestra reunión,",
+        "cuando allá, Señor, en tu mansión,"
+      ],
+      "inicio_ms": 118080,
+      "fin_ms": 128880
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "contigo estemos en comunión",
+        "gozando eterno bien!"
+      ],
+      "inicio_ms": 128880,
+      "fin_ms": 140700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 142576
+}

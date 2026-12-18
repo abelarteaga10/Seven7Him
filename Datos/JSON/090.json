@@ -1,0 +1,231 @@
+{
+  "numero": 90,
+  "titulo": "Somos del oriente",
+  "audio": "himnos audio/090SomosDelOriente.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Somos del oriente los tres,",
+        "y venimos a adorar"
+      ],
+      "inicio_ms": 10080,
+      "fin_ms": 19080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "al bebé recién nacido,",
+        "que es Rey divinal."
+      ],
+      "inicio_ms": 19080,
+      "fin_ms": 26880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh!, bella estrella angelical,",
+        "tu fulgor nos guiará"
+      ],
+      "inicio_ms": 26880,
+      "fin_ms": 36980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "al lugar donde hallaremos",
+        "al Enviado celestial."
+      ],
+      "inicio_ms": 36980,
+      "fin_ms": 47080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Oro traigo para ofrendar",
+        "al nacido para reinar"
+      ],
+      "inicio_ms": 47080,
+      "fin_ms": 56080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y a sus plantas mi corona",
+        "quiero depositar."
+      ],
+      "inicio_ms": 56080,
+      "fin_ms": 64080
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh!, bella estrella angelical,",
+        "tu fulgor nos guiará"
+      ],
+      "inicio_ms": 64080,
+      "fin_ms": 74180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "al lugar donde hallaremos",
+        "al Enviado celestial."
+      ],
+      "inicio_ms": 74180,
+      "fin_ms": 84280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Llevo incienso para el Señor,",
+        "que también es el Mediador"
+      ],
+      "inicio_ms": 84280,
+      "fin_ms": 93280
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "entre el Padre y los mortales,",
+        "único intercesor."
+      ],
+      "inicio_ms": 93280,
+      "fin_ms": 101280
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh!, bella estrella angelical,",
+        "tu fulgor nos guiará"
+      ],
+      "inicio_ms": 101280,
+      "fin_ms": 111280
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "al lugar donde hallaremos",
+        "al Enviado celestial."
+      ],
+      "inicio_ms": 111280,
+      "fin_ms": 121380
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Mirra ofrezco para el dolor",
+        "del sufriente Salvador,"
+      ],
+      "inicio_ms": 121380,
+      "fin_ms": 130480
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "que en cruenta cruz su sangre",
+        "dio por el pecador."
+      ],
+      "inicio_ms": 130480,
+      "fin_ms": 138280
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh!, bella estrella angelical,",
+        "tu fulgor nos guiará"
+      ],
+      "inicio_ms": 138280,
+      "fin_ms": 148480
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "al lugar donde hallaremos",
+        "al Enviado celestial."
+      ],
+      "inicio_ms": 148480,
+      "fin_ms": 158580
+    },
+    {
+      "orden": 17,
+      "tipo": "estrofa",
+      "estrofa": 5,
+      "lineas": [
+        "Ved la gloria de Emanuel,",
+        "sacerdote, Rey, Redentor."
+      ],
+      "inicio_ms": 158580,
+      "fin_ms": 168780
+    },
+    {
+      "orden": 18,
+      "tipo": "estrofa",
+      "estrofa": 5,
+      "lineas": [
+        "Aleluya, tierra y cielo,",
+        "canten su gran amor."
+      ],
+      "inicio_ms": 168780,
+      "fin_ms": 175580
+    },
+    {
+      "orden": 19,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh!, bella estrella angelical,",
+        "tu fulgor nos guiará"
+      ],
+      "inicio_ms": 175580,
+      "fin_ms": 185580
+    },
+    {
+      "orden": 20,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "al lugar donde hallaremos",
+        "al Enviado celestial."
+      ],
+      "inicio_ms": 185580,
+      "fin_ms": 197600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 199419
+}

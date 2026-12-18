@@ -1,0 +1,141 @@
+{
+  "numero": 262,
+  "titulo": "Los tesoros del mundo",
+  "audio": "himnos audio/262LosTesorosDelMundo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Los tesoros del mundo no deseo juntar.",
+        "Quiero entrar en tu aprisco, en tu célico hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En el libro del reino que en los cielos está,",
+        "dime, Cristo benigno, ¿se halla mi nombre allá?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Se halla mi nombre allá?",
+        "¿Se halla mi nombre allá?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En el libro del reino",
+        "¿se halla mi nombre allá?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mis pecados son muchos cual la arena del mar;",
+        "mas, Jesús, en tu sangre, me los puedes lavar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "He aquí tus promesas, las que escritas están:",
+        "\"Aunque rojos cual grana como nieve serán\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Se halla mi nombre allá?",
+        "¿Se halla mi nombre allá?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En el libro del reino",
+        "¿se halla mi nombre allá?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En la bella ciudad con sus mansiones de luz,",
+        "do los santificados andarán con Jesús,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "donde el mal no entra nunca, donde el bien reinará,",
+        "dime, Cristo benigno, ¿se halla mi nombre allá?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Se halla mi nombre allá?",
+        "¿Se halla mi nombre allá?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "En el libro del reino",
+        "¿se halla mi nombre allá?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

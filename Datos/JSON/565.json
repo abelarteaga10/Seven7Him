@@ -1,0 +1,143 @@
+{
+  "numero": 565,
+  "titulo": "¡Ve, ve oh Sion!",
+  "audio": "himnos audio/565veVeOhSin.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Ve, ve oh Sion!, tu gran destino cumple;",
+        "que Dios es luz al mundo proclamad;"
+      ],
+      "inicio_ms": 21180,
+      "fin_ms": 39080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que el Hacedor de las naciones quiere",
+        "que nadie muera en densa oscuridad."
+      ],
+      "inicio_ms": 39080,
+      "fin_ms": 67280
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Alegres nuevas al mundo dad,",
+        "nuevas de redención, de amor y libertad."
+      ],
+      "inicio_ms": 67280,
+      "fin_ms": 87380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ve cuántos miles yacen todavía",
+        "en las oscuras cárceles del mal;"
+      ],
+      "inicio_ms": 87380,
+      "fin_ms": 110280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "no saben que de Cristo la agonía",
+        "fue para darles vida celestial."
+      ],
+      "inicio_ms": 110280,
+      "fin_ms": 132780
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Alegres nuevas al mundo dad,",
+        "nuevas de redención, de amor y libertad."
+      ],
+      "inicio_ms": 132780,
+      "fin_ms": 154980
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Es tu deber que salves de la muerte",
+        "las almas por las cuales él murió."
+      ],
+      "inicio_ms": 154980,
+      "fin_ms": 176980
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Sé fiel, si no culpable quieres verte",
+        "de que se pierda lo que Dios compró."
+      ],
+      "inicio_ms": 176980,
+      "fin_ms": 199280
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Alegres nuevas al mundo dad,",
+        "nuevas de redención, de amor y libertad."
+      ],
+      "inicio_ms": 199280,
+      "fin_ms": 220080
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Tus hijos manda con el gran mensaje;",
+        "con tu caudal impulso a ellos da."
+      ],
+      "inicio_ms": 220080,
+      "fin_ms": 238580
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "En oración sustenta, fiel, sus almas,",
+        "que cuanto gastes Cristo pagará."
+      ],
+      "inicio_ms": 238580,
+      "fin_ms": 257980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Alegres nuevas al mundo dad,",
+        "nuevas de redención, de amor y libertad."
+      ],
+      "inicio_ms": 257980,
+      "fin_ms": 279100
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 281078
+}

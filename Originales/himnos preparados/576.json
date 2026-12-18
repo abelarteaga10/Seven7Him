@@ -1,0 +1,105 @@
+{
+  "numero": 576,
+  "titulo": "Proclamo hoy que soy cristiano",
+  "audio": "himnos audio/576ProclamoHoyQueSoyCristiano.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Proclamo hoy que soy cristiano,",
+        "jamás su nombre negaré.",
+        "Proclamo hoy que soy cristiano;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "con Jesucristo doquiera iré.",
+        "Proclamo hoy que es poderoso,",
+        "formó en mi alma un nuevo ser."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Fía en él, que a todos salva;",
+        "murió por mí, sí, también por ti.",
+        "Proclamo hoy su amor eterno;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "ninguno como mi Jesús.",
+        "Le doy mi vida para siempre.",
+        "A Cristo sigo sin vacilar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Proclamo hoy que vuelve pronto,",
+        "pues su promesa cumplirá.",
+        "Debemos todos prepararnos,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "con gran fervor y con devoción.",
+        "Oh, mi hermano, vuelve Cristo,",
+        "nos trae solo, dicha inmortal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Más allá de nuestros sueños,",
+        "un mundo nuevo será sin fin.",
+        "Proclama tú que eres cristiano,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "jamás su nombre has de negar.",
+        "Proclama, sí, que eres cristiano,",
+        "vive por Cristo, tu Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

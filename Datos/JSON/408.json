@@ -1,0 +1,187 @@
+{
+  "numero": 408,
+  "titulo": "Cristo me ayuda por él a vivir",
+  "audio": "himnos audio/408CristoMeAyudaPorlAVivir.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo me ayuda por él a vivir,",
+        "Cristo me ayuda por él a morir."
+      ],
+      "inicio_ms": 28280,
+      "fin_ms": 35980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hasta que llegue su gloria a ver,",
+        "cada momento le entrego mi ser."
+      ],
+      "inicio_ms": 35980,
+      "fin_ms": 51080
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cada momento la vida me da;",
+        "cada momento conmigo él está."
+      ],
+      "inicio_ms": 51080,
+      "fin_ms": 66280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Hasta que llegue su gloria a ver,",
+        "cada momento le entrego mi ser."
+      ],
+      "inicio_ms": 66280,
+      "fin_ms": 83080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Siento pesares? Muy cerca él está.",
+        "¿Siento dolores? Alivio me da."
+      ],
+      "inicio_ms": 83080,
+      "fin_ms": 96980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Tenso aflicciones? Me muestra su amor;",
+        "cada momento me guarda el Señor."
+      ],
+      "inicio_ms": 96980,
+      "fin_ms": 111980
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cada momento la vida me da;",
+        "cada momento conmigo él está."
+      ],
+      "inicio_ms": 111980,
+      "fin_ms": 127080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Hasta que llegue su gloria a ver,",
+        "cada momento le entrego mi ser."
+      ],
+      "inicio_ms": 127080,
+      "fin_ms": 142780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¿Tengo amarguras? o ¿tengo temor?",
+        "¿Tengo tristezas? Me inspira valor."
+      ],
+      "inicio_ms": 142780,
+      "fin_ms": 157980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¿Tengo conflictos o penas aquí?",
+        "Cada momento se acuerda de mí."
+      ],
+      "inicio_ms": 157980,
+      "fin_ms": 173080
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cada momento la vida me da;",
+        "cada momento conmigo él está."
+      ],
+      "inicio_ms": 173080,
+      "fin_ms": 186980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Hasta que llegue su gloria a ver,",
+        "cada momento le entrego mi ser."
+      ],
+      "inicio_ms": 186980,
+      "fin_ms": 203780
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¿Tengo flaquezas? o ¿débil estoy?",
+        "Cristo me dice: \"Tu amparo yo soy\"."
+      ],
+      "inicio_ms": 203780,
+      "fin_ms": 218880
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cada momento, en sombra o en luz,",
+        "siempre anda junto conmigo Jesús."
+      ],
+      "inicio_ms": 218880,
+      "fin_ms": 233880
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cada momento la vida me da;",
+        "cada momento conmigo él está."
+      ],
+      "inicio_ms": 233880,
+      "fin_ms": 249080
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Hasta que llegue su gloria a ver,",
+        "cada momento le entrego mi ser."
+      ],
+      "inicio_ms": 249080,
+      "fin_ms": 269600
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 271935
+}

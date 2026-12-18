@@ -1,0 +1,55 @@
+{
+  "numero": 59,
+  "titulo": "Mirad qué amor",
+  "audio": "himnos audio/059MiradQuAmor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mirad qué amor nos ha dado el Padre",
+        "al hacernos hijos de Dios;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "mirad qué amor nos ha dado el Padre",
+        "al hacernos hijos de Dios;",
+        "para ser llamados hijos de Dios;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "para ser llamados hijos de Dios.",
+        "Mirad qué amor nos ha dado el Padre",
+        "al hacernos hijos de Dios;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "mirad qué amor nos ha dado el Padre",
+        "al hacernos hijos de Dios."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

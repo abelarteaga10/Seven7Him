@@ -1,0 +1,143 @@
+{
+  "numero": 268,
+  "titulo": "Puedo oír tu voz llamando",
+  "audio": "himnos audio/268PuedoOrTuVozLlamando.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Puedo oír tu voz llamando,",
+        "suavemente susurrando,"
+      ],
+      "inicio_ms": 16680,
+      "fin_ms": 32080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que a mi alma está hablando:",
+        "\"Trae tu cruz y ven en pos de mí\"."
+      ],
+      "inicio_ms": 32080,
+      "fin_ms": 48180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Seguiré do tú me guíes,",
+        "seguiré do tú me guíes,"
+      ],
+      "inicio_ms": 48180,
+      "fin_ms": 64480
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "seguiré do tú me guíes;",
+        "dondequiera, fiel, te seguiré."
+      ],
+      "inicio_ms": 64480,
+      "fin_ms": 80280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Sufriré por ti, Maestro.",
+        "Si el camino es siniestro"
+      ],
+      "inicio_ms": 80280,
+      "fin_ms": 95380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "tú serás refugio nuestro;",
+        "moriré contigo, mi Jesús."
+      ],
+      "inicio_ms": 95380,
+      "fin_ms": 112580
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Seguiré do tú me guíes,",
+        "seguiré do tú me guíes,"
+      ],
+      "inicio_ms": 112580,
+      "fin_ms": 127780
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "seguiré do tú me guíes;",
+        "dondequiera, fiel, te seguiré."
+      ],
+      "inicio_ms": 127780,
+      "fin_ms": 143680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Me darás la gracia y gloria",
+        "de obtener la gran victoria,"
+      ],
+      "inicio_ms": 143680,
+      "fin_ms": 159080
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y contar la dulce historia:",
+        "que por mí Jesús su vida dio."
+      ],
+      "inicio_ms": 159080,
+      "fin_ms": 175180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Seguiré do tú me guíes,",
+        "seguiré do tú me guíes,"
+      ],
+      "inicio_ms": 175180,
+      "fin_ms": 191080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "seguiré do tú me guíes;",
+        "dondequiera, fiel, te seguiré."
+      ],
+      "inicio_ms": 191080,
+      "fin_ms": 209000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 210913
+}

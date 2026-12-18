@@ -1,0 +1,57 @@
+{
+  "productName": "Seven7Him",
+  "version": "4.0.1",
+  "identifier": "com.arteaga.seven7him",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:5173",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Seven7Him \u00b7 Himnario",
+        "width": 1230,
+        "height": 780,
+        "minWidth": 820,
+        "minHeight": 560
+      },
+      {
+        "label": "screen",
+        "title": "Seven7Him \u00b7 Proyecci\u00f3n",
+        "url": "index.html#screen",
+        "visible": false,
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "security": {
+      "assetProtocol": {
+        "enable": true,
+        "scope": [
+          "$RESOURCE/audio/**"
+        ]
+      },
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "icons/icon.ico"
+    ],
+    "resources": [
+      "audio/*",
+      "fondos/*",
+      "motor/*",
+      "Instrumentales/*",
+      "Biblioteca/*",
+      "carpetas.txt"
+    ]
+  }
+}

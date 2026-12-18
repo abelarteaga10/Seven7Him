@@ -1,0 +1,143 @@
+{
+  "numero": 178,
+  "titulo": "Contemplé la gloria",
+  "audio": "himnos audio/178ContemplLaGloria.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Contemplé la gloria del regreso de mi Salvador,",
+        "que a su paso va pisando el lagar del detractor;"
+      ],
+      "inicio_ms": 11280,
+      "fin_ms": 22280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "con su espada refulgente, como gran conquistador,",
+        "avanza vencedor."
+      ],
+      "inicio_ms": 22280,
+      "fin_ms": 33580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Gloria, gloria, aleluya!",
+        "¡Gloria, gloria, aleluya!"
+      ],
+      "inicio_ms": 33580,
+      "fin_ms": 44880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Gloria, gloria, aleluya!",
+        "Venciendo, ven, Jesús."
+      ],
+      "inicio_ms": 44880,
+      "fin_ms": 53480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cual el lirio de los valles Cristo vino a nacer,",
+        "para revelar del Padre el poder transformador;"
+      ],
+      "inicio_ms": 53480,
+      "fin_ms": 63180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "él murió para salvarnos, anunciemos por doquier,",
+        "que avanza vencedor."
+      ],
+      "inicio_ms": 63180,
+      "fin_ms": 76180
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Gloria, gloria, aleluya!",
+        "¡Gloria, gloria, aleluya!"
+      ],
+      "inicio_ms": 76180,
+      "fin_ms": 87980
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Gloria, gloria, aleluya!",
+        "Venciendo, ven, Jesús."
+      ],
+      "inicio_ms": 87980,
+      "fin_ms": 95980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Ha sonado la trompeta que jamás se rendirá,",
+        "ha juzgado a los mortales su divino tribunal."
+      ],
+      "inicio_ms": 95980,
+      "fin_ms": 106580
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Respondamos prestamente al Señor que nos dará",
+        "victoria eterna!"
+      ],
+      "inicio_ms": 106580,
+      "fin_ms": 117280
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Gloria, gloria, aleluya!",
+        "¡Gloria, gloria, aleluya!"
+      ],
+      "inicio_ms": 117280,
+      "fin_ms": 131680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Gloria, gloria, aleluya!",
+        "Venciendo, ven, Jesús."
+      ],
+      "inicio_ms": 131680,
+      "fin_ms": 139200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 141427
+}

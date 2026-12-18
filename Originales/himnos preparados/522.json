@@ -1,0 +1,141 @@
+{
+  "numero": 522,
+  "titulo": "Suenen las palabras",
+  "audio": "himnos audio/522SuenenLasPalabras.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Suenen las palabras del buen Salvador:",
+        "\"¡Oh!, traedme el diezmo al granero\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Aclamad a Cristo Dueño y Creador,",
+        "dadle lo mejor primero."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "\"Oh, traedme el diezmo al granero,",
+        "probadme hoy\", dice Jehová;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "quien sobre tierras y dinero,",
+        "bendiciones abundantes pondrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo nuevamente vuelve a decir:",
+        "\"Con el diezmo y liberal ofrenda,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "muchos el mensaje hoy podrán oír",
+        "y hallarán la santa senda\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "\"Oh, traedme el diezmo al granero,",
+        "probadme hoy\", dice Jehová;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "quien sobre tierras y dinero,",
+        "bendiciones abundantes pondrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dad a Dios mejor y más completo don:",
+        "vuestra vida entera y vuestra hacienda."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Entregad a Cristo hoy el corazón,",
+        "que es la más preciosa ofrenda."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "\"Oh, traedme el diezmo al granero,",
+        "probadme hoy\", dice Jehová;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "quien sobre tierras y dinero,",
+        "bendiciones abundantes pondrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "numero": 528,
+  "titulo": "Por montañas, muy cansado",
+  "audio": "himnos audio/528PorMontaasMuyCansado.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Por montañas, muy cansado, el rebaño caminó.",
+        "Por desiertos ha vagado, duras pruebas soportó."
+      ],
+      "inicio_ms": 20680,
+      "fin_ms": 44380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "El clarín está llamando firme y fiel, con clara voz:",
+        "fe, unión y amor abunden, haya gozo y canción."
+      ],
+      "inicio_ms": 44380,
+      "fin_ms": 78380
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "La verdad sus mentes colma en su senda al proseguir.",
+        "Tus mandatos atesoran en sus vidas, al cumplir."
+      ],
+      "inicio_ms": 78380,
+      "fin_ms": 102580
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tu Palabra para ellos es más dulce que la miel;",
+        "tus preceptos obedecen, pues desean serte fiel."
+      ],
+      "inicio_ms": 102580,
+      "fin_ms": 128180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En la luz de tu pureza, en la bella y gran Ciudad,",
+        "trasponiendo sus portales, los que amas estarán."
+      ],
+      "inicio_ms": 128180,
+      "fin_ms": 152280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Oh, cuán dulce es la promesa: el dolor no existirá;",
+        "solo paz y alegría do tus hijos reinarán!"
+      ],
+      "inicio_ms": 152280,
+      "fin_ms": 177280
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Pronto te contemplaremos, en las nubes volverás.",
+        "Los salvados, jubilosos, tu victoria cantarán."
+      ],
+      "inicio_ms": 177280,
+      "fin_ms": 209080
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¡Cuánto ansío tu venida! ¡Ven, Jesús, no tardes más!",
+        "¡Cuán bendita es la esperanza: pronto vamos al hogar!"
+      ],
+      "inicio_ms": 209080,
+      "fin_ms": 236500
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 239125
+}

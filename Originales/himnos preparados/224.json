@@ -1,0 +1,97 @@
+{
+  "numero": 224,
+  "titulo": "Oí la voz del buen Jesús",
+  "audio": "himnos audio/224OLaVozDelBuenJess.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oí la voz del buen Jesús: \"Sígueme, sígueme, sígueme.",
+        "Te guiaré a eterna luz. Sígueme, sígueme, sígueme."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Por ti la Ley toda cumplí, por ti la amarga hiel bebí,",
+        "por ti la muerte cruel sufrí. Sígueme, sígueme, sígueme\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "\"Oh, deja atrás el vil pecado. Sígueme, sígueme, sígueme.",
+        "Hogar celeste he preparado. Sígueme, sígueme, sígueme."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Oh, cuántas veces te llamé, y quebraste tú mi santa Ley,",
+        "mas fiador por ti quedé. Sígueme, sígueme, sígueme\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "\"En mí tú puedes descansar. Sígueme, sígueme, sígueme.",
+        "Tus penas ven a entregar. Sígueme, sígueme, sígueme."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Yo soy tu Dios, tu Salvador; y te amo mucho, pecador.",
+        "Ya deja todo tu temor. Sígueme, sígueme, sígueme\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Sí, mi Jesús, te seguiré. Seguiré, seguiré, seguiré.",
+        "Por ti yo todo dejaré. Dejaré, dejaré, dejaré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Muy débil soy y sin valor; sin ti no puedo andar, Señor.",
+        "Mas lléname de tu vigor. Seguiré, seguiré, seguiré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

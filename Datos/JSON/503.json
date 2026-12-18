@@ -1,0 +1,99 @@
+{
+  "numero": 503,
+  "titulo": "Oh Dios, que deseas la vida",
+  "audio": "himnos audio/503OhDiosQueDeseasLaVida.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oh Dios, que deseas la vida y el bien",
+        "de todos tus hijos mortales;"
+      ],
+      "inicio_ms": 8180,
+      "fin_ms": 24280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Señor, fortalece a los que están",
+        "luchando con la muerte cruel."
+      ],
+      "inicio_ms": 24280,
+      "fin_ms": 40280
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Haz fuertes sus manos y su corazón",
+        "en contra de la enfermedad;"
+      ],
+      "inicio_ms": 40280,
+      "fin_ms": 56280
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que puedan bregar por el bienestar",
+        "de toda la humanidad."
+      ],
+      "inicio_ms": 56280,
+      "fin_ms": 72080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Al sanar al enfermo y calmar el dolor,",
+        "impartan, Señor, tu amor;"
+      ],
+      "inicio_ms": 72080,
+      "fin_ms": 88280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "prediquen tu gracia y tu poder,",
+        "que brinda salud eternal."
+      ],
+      "inicio_ms": 88280,
+      "fin_ms": 106380
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Concédeles sabiduría y valor,",
+        "revélales tu voluntad."
+      ],
+      "inicio_ms": 106380,
+      "fin_ms": 120280
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Que al consagrar sus vidas a ti,",
+        "compartan tu gozo al servir."
+      ],
+      "inicio_ms": 120280,
+      "fin_ms": 140300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 142367
+}

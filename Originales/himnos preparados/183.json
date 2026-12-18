@@ -1,0 +1,97 @@
+{
+  "numero": 183,
+  "titulo": "No me olvidé de ti",
+  "audio": "himnos audio/183NoMeOlvidDeTi.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Si las pruebas de esta vida debilitan ya tu fe,",
+        "y en tu mente surgen dudas de que venga otra vez."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mira hoy hacia el Calvario, a la cruz donde sufrí,",
+        "¿Qué más prueba quieres que esta: Te amé hasta morir?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Aunque pienses que demoro y sientas que me atraso,",
+        "un día prometí volver y pronto lo cumpliré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Aunque pienses que demoro y sientas que me atraso,",
+        "yo no me olvidé de ti, vendré otra vez."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Te parece que podría olvidarme de cumplir,",
+        "si en la historia de este mundo rojas huellas ya dejé?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si una madre se olvidara de su hijo alguna vez,",
+        "aun así jamás pensaría olvidarme yo de ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Aunque pienses que demoro y sientas que me atraso,",
+        "un día prometí volver y pronto lo cumpliré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Aunque pienses que demoro y sientas que me atraso,",
+        "yo no me olvidé de ti, vendré otra vez."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

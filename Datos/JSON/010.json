@@ -1,0 +1,77 @@
+{
+  "numero": 10,
+  "titulo": "Alaba al Dios de Abraham",
+  "audio": "himnos audio/010AlabaAlDiosDeAbraham.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Alaba al Dios de Abraham, quien reina con honor;",
+        "quien es anciano eterno y gran Dios de amor."
+      ],
+      "inicio_ms": 11380,
+      "fin_ms": 33280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Yo soy el gran Jehová proclama a gran voz.",
+        "Me inclino y bendigo el nombre del santo Dios."
+      ],
+      "inicio_ms": 33280,
+      "fin_ms": 54480
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Alaba al Dios de Abraham, quien reina en majestad.",
+        "Me elevo y busco el gozo que a su diestra va."
+      ],
+      "inicio_ms": 54480,
+      "fin_ms": 75780
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "La fama y el poder todo esto lo dejé.",
+        "Él es mi parte, torre y escudo que yo busqué."
+      ],
+      "inicio_ms": 75780,
+      "fin_ms": 97580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Triunfante multitud las gracias todos dan.",
+        "Al Padre, Hijo, Espíritu, cantando están."
+      ],
+      "inicio_ms": 97580,
+      "fin_ms": 118980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Alaba al Dios de Abraham, Señor del gran confín.",
+        "Pues suyo es el poder, majestad y loor sin fin."
+      ],
+      "inicio_ms": 118980,
+      "fin_ms": 142900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 145345
+}

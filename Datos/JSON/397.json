@@ -1,0 +1,99 @@
+{
+  "numero": 397,
+  "titulo": "Oh buen Señor, velada está",
+  "audio": "himnos audio/397OhBuenSeorVeladaEst.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oh buen Señor, velada está",
+        "tu santa forma aquí,"
+      ],
+      "inicio_ms": 15480,
+      "fin_ms": 29280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "pues el pecado, oh Jehová,",
+        "te esconde hoy de mí."
+      ],
+      "inicio_ms": 29280,
+      "fin_ms": 43180
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Aunque no te distingo hoy,",
+        "sé que conmigo estás;"
+      ],
+      "inicio_ms": 43180,
+      "fin_ms": 56180
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y si en afán o lucha estoy,",
+        "tu auxilio me darás."
+      ],
+      "inicio_ms": 56180,
+      "fin_ms": 70880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Como un sueño nocturnal,",
+        "dorada ensoñación,"
+      ],
+      "inicio_ms": 70880,
+      "fin_ms": 84580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "es tu presencia sin igual",
+        "la más feliz visión."
+      ],
+      "inicio_ms": 84580,
+      "fin_ms": 98580
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Tu forma puedo percibir",
+        "en alas de la fe;"
+      ],
+      "inicio_ms": 98580,
+      "fin_ms": 111780
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "con tu influencia en mi vivir,",
+        "confiado andaré."
+      ],
+      "inicio_ms": 111780,
+      "fin_ms": 127900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 130978
+}

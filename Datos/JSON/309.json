@@ -1,0 +1,116 @@
+{
+  "numero": 309,
+  "titulo": "La voz de Jesús",
+  "audio": "himnos audio/309LaVozDeJess.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Escuché muy dulce y llena de amor",
+        "la divina voz de Jesús:",
+        "\"Oh, querido hijo, yo soy tu Salvador;"
+      ],
+      "inicio_ms": 14880,
+      "fin_ms": 36580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "deja el mundo y ven hacia la luz\".",
+        "Renuncié al mundo, a Cristo me entregué,",
+        "lo invité a mi corazón;"
+      ],
+      "inicio_ms": 36580,
+      "fin_ms": 58380
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y tan solo entonces su dulce paz gocé,",
+        "pues en él hallé salvación."
+      ],
+      "inicio_ms": 58380,
+      "fin_ms": 73880
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Siento la ternura en su voz, al decir:",
+        "\"Alcanzaste pleno perdón;",
+        "di a todos que muy feliz es tu vivir,"
+      ],
+      "inicio_ms": 73880,
+      "fin_ms": 95780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y que al mundo ofrezco salvación\".",
+        "Consagrado a él, mi deseo es anunciar",
+        "su incomparable amor;"
+      ],
+      "inicio_ms": 95780,
+      "fin_ms": 117780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y que por su gracia él quiere aceptar",
+        "hasta al más vil pecador."
+      ],
+      "inicio_ms": 117780,
+      "fin_ms": 133280
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tengo la dichosa esperanza de oír",
+        "esa bella voz, musical;",
+        "cuando salvo esté en eterno porvenir,"
+      ],
+      "inicio_ms": 133280,
+      "fin_ms": 155080
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "en la hermosa Patria celestial.",
+        "Al eterno hogar finalmente partiré;",
+        "dejaré este mundo atrás."
+      ],
+      "inicio_ms": 155080,
+      "fin_ms": 176780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Con los santos ángeles pronto viviré",
+        "y oiré la voz de Jesús."
+      ],
+      "inicio_ms": 176780,
+      "fin_ms": 195000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 197329
+}

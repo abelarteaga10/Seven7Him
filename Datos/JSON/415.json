@@ -1,0 +1,143 @@
+{
+  "numero": 415,
+  "titulo": "Salvo en los tiernos brazos",
+  "audio": "himnos audio/415SalvoEnLosTiernosBrazos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Salvo en los tiernos brazos de mi Jesús seré,",
+        "y en su amoroso pecho siempre reposaré."
+      ],
+      "inicio_ms": 9780,
+      "fin_ms": 29280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Este es sin duda el eco de celestial canción,",
+        "que de inefable gozo llena mi corazón."
+      ],
+      "inicio_ms": 29280,
+      "fin_ms": 49780
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salvo en los tiernos brazos",
+        "de mi Jesús seré,"
+      ],
+      "inicio_ms": 49780,
+      "fin_ms": 59580
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y en su amoroso pecho",
+        "siempre reposaré."
+      ],
+      "inicio_ms": 59580,
+      "fin_ms": 70080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En sus amantes brazos hallo solicitud;",
+        "líbrame de tristeza, líbrame de inquietud."
+      ],
+      "inicio_ms": 70080,
+      "fin_ms": 89780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Y si vinieren pruebas, fáciles pasarán;",
+        "lágrimas si vertiere, pronto se enjugarán."
+      ],
+      "inicio_ms": 89780,
+      "fin_ms": 110280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salvo en los tiernos brazos",
+        "de mi Jesús seré,"
+      ],
+      "inicio_ms": 110280,
+      "fin_ms": 120280
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y en su amoroso pecho",
+        "siempre reposaré."
+      ],
+      "inicio_ms": 120280,
+      "fin_ms": 130580
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y cruzaré la noche lóbrega, sin temor,",
+        "hasta que venga el día de perennal fulgor."
+      ],
+      "inicio_ms": 130580,
+      "fin_ms": 150080
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Cuán placentero entonces con él será morar,",
+        "y en la mansión de gloria siempre con él reinar!"
+      ],
+      "inicio_ms": 150080,
+      "fin_ms": 169880
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salvo en los tiernos brazos",
+        "de mi Jesús seré,"
+      ],
+      "inicio_ms": 169880,
+      "fin_ms": 179780
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y en su amoroso pecho",
+        "siempre reposaré."
+      ],
+      "inicio_ms": 179780,
+      "fin_ms": 192600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 195291
+}

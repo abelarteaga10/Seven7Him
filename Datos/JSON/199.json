@@ -1,0 +1,110 @@
+{
+  "numero": 199,
+  "titulo": "Movidos por tu Espíritu",
+  "audio": "himnos audio/199MovidosPorTuEspritu.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Movidos por tu Espíritu, Señor,",
+        "podemos alcanzar consagración,"
+      ],
+      "inicio_ms": 15280,
+      "fin_ms": 27380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "lanzarnos a los campos con fervor",
+        "sirviéndote con gozo y devoción."
+      ],
+      "inicio_ms": 27380,
+      "fin_ms": 38380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Muévenos, Señor; muévenos, Señor.",
+        "Muévanos tu Espíritu, Señor."
+      ],
+      "inicio_ms": 38380,
+      "fin_ms": 49680
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El mundo necesita tu poder,",
+        "vencer al enemigo, conquistar"
+      ],
+      "inicio_ms": 49680,
+      "fin_ms": 60780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "el Reino de justicia y conocer",
+        "al que tiene virtud para salvar."
+      ],
+      "inicio_ms": 60780,
+      "fin_ms": 72280
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Muévenos, Señor; muévenos, Señor.",
+        "Muévanos tu Espíritu, Señor."
+      ],
+      "inicio_ms": 72280,
+      "fin_ms": 83980
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tu iglesia está despierta y en pie,",
+        "ungida con tu Espíritu de amor."
+      ],
+      "inicio_ms": 83980,
+      "fin_ms": 95580
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Unidos marcharemos por la fe",
+        "en Cristo nuestro amante Redentor."
+      ],
+      "inicio_ms": 95580,
+      "fin_ms": 106580
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Muévenos, Señor; muévenos, Señor.",
+        "Muévanos tu Espíritu, Señor."
+      ],
+      "inicio_ms": 106580,
+      "fin_ms": 119900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 122044
+}

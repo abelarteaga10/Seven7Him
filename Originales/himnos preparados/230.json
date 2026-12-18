@@ -1,0 +1,33 @@
+{
+  "numero": 230,
+  "titulo": "Abre tu corazón",
+  "audio": "himnos audio/230AbreTuCorazn.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Abre tu corazón, abre tu corazón.",
+        "Jesús entrará, y él te salvará",
+        "si abres tu corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Abro mi corazón, abro mi corazón.",
+        "Ven, entra, Jesús; dame gozo y luz,",
+        "te abro mi corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

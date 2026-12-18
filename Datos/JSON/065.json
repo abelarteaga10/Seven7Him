@@ -1,0 +1,77 @@
+{
+  "numero": 65,
+  "titulo": "El mundo es de mi Dios",
+  "audio": "himnos audio/065ElMundoEsDeMiDios.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "El mundo es de mi Dios; su eterna posesión.",
+        "Eleva a Dios su dulce voz la entera creación."
+      ],
+      "inicio_ms": 15280,
+      "fin_ms": 37380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "El mundo es de mi Dios; conforta así pensar.",
+        "Él hizo el sol y el arrebol, la tierra, cielo y mar."
+      ],
+      "inicio_ms": 37380,
+      "fin_ms": 61080
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El mundo es de mi Dios; escucho alegre son",
+        "del ruiseñor, que al Creador eleva su canción."
+      ],
+      "inicio_ms": 61080,
+      "fin_ms": 84080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El mundo es de mi Dios; y en todo mi redor",
+        "las flores mil con voz sutil declaran fiel su amor."
+      ],
+      "inicio_ms": 84080,
+      "fin_ms": 106880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "El mundo es de mi Dios; jamás lo olvidaré.",
+        "Aunque infernal parezca el mal, mi Padre Dios es Rey."
+      ],
+      "inicio_ms": 106880,
+      "fin_ms": 129480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "El mundo es de mi Dios; y al Salvador Jesús",
+        "hará vencer, por su poder, con la obra de la cruz."
+      ],
+      "inicio_ms": 129480,
+      "fin_ms": 154100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 156369
+}

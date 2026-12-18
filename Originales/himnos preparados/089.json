@@ -1,0 +1,114 @@
+{
+  "numero": 89,
+  "titulo": "Cristianos, alegraos hoy",
+  "audio": "himnos audio/089CristianosAlegraosHoy.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristianos, alegraos hoy",
+        "con alma, corazón y voz.",
+        "Ha nacido hoy Jesús,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "presten todos atención.",
+        "Buey y asno acompañan",
+        "al bebé en el mesón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo ya nació,",
+        "Cristo ya nació."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristianos, alegraos hoy",
+        "con alma, corazón y voz.",
+        "Escuchad la bendición,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "fue por esto que él nació.",
+        "Las ventanas de los cielos",
+        "al nacer él las abrió."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo ya nació,",
+        "Cristo ya nació."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cristianos, alegraos hoy",
+        "con alma, corazón y voz.",
+        "No más miedo a morir:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "él nos vino a salvar.",
+        "Él nos llama a todos hoy,",
+        "la vida eterna quiere dar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cristo ya nació,",
+        "Cristo ya nació."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

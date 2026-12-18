@@ -1,0 +1,44 @@
+{
+  "numero": 30,
+  "titulo": "Abre mis ojos",
+  "audio": "himnos audio/030AbreMisOjos.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Abre mis ojos,",
+        "Jesús, quiero verte,",
+        "conmigo tenerte,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "decir que te amo.",
+        "Abre mi oído,",
+        "hoy quiero escucharte."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Abre mis ojos",
+        "para contemplarte!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

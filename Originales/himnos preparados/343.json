@@ -1,0 +1,81 @@
+{
+  "numero": 343,
+  "titulo": "Quiero llegar a ser parte del cielo",
+  "audio": "himnos audio/343QuieroLlegarASerParteDelCielo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Quiero llegar a ser parte del cielo",
+        "y estar preparado aquel día glorioso,",
+        "cantando con los salvados"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y extenderle los brazos a mi Señor.",
+        "Yo quiero estar cuando aparezca en las nubes",
+        "y extenderle los brazos a mi Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No habrá más muerte ni dolor",
+        "en el hogar celestial;",
+        "Cristo, con su amor,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "el llanto borrará.",
+        "Cerca está el día del Señor.",
+        "¡Oh! ¡Qué gozo será estar allí!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Quiero llegar a ser parte del cielo",
+        "y estar preparado aquel día glorioso,",
+        "cantando con los salvados"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y extenderle los brazos a mi Señor.",
+        "Yo quiero estar cuando aparezca en las nubes",
+        "y extenderle los brazos a mi Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

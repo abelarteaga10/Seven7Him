@@ -1,0 +1,44 @@
+{
+  "numero": 130,
+  "titulo": "Cristo, Cristo, Cristo",
+  "audio": "himnos audio/130CristoCristoCristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo, Cristo, Cristo;",
+        "otro nombre no hay igual.",
+        "Santo, tierno, puro;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "tú llevaste la cruz por mí.",
+        "Cristo, Cristo, Cristo,",
+        "cielo y tierra te alabarán."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Rey de reyes, sublime Señor,",
+        "no hay otro igual a ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

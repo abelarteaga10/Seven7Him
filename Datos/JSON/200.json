@@ -1,0 +1,143 @@
+{
+  "numero": 200,
+  "titulo": "Bautízanos hoy",
+  "audio": "himnos audio/200BautzanosHoy.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Bautízanos hoy",
+        "con tu gran poder;"
+      ],
+      "inicio_ms": 15480,
+      "fin_ms": 22880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "tu amor nos renueve,",
+        "acércate hoy."
+      ],
+      "inicio_ms": 22880,
+      "fin_ms": 30280
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Humildes pedimos",
+        "a ti, Salvador,"
+      ],
+      "inicio_ms": 30280,
+      "fin_ms": 37680
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "que el Espíritu Santo",
+        "descienda aquí hoy."
+      ],
+      "inicio_ms": 37680,
+      "fin_ms": 45580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Indignos del don,",
+        "confiamos en ti."
+      ],
+      "inicio_ms": 45580,
+      "fin_ms": 53080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Oh, lava y limpia",
+        "hoy nuestra maldad!"
+      ],
+      "inicio_ms": 53080,
+      "fin_ms": 60280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Humildes pedimos",
+        "a ti, Salvador,"
+      ],
+      "inicio_ms": 60280,
+      "fin_ms": 67780
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "que el Espíritu Santo",
+        "descienda aquí hoy."
+      ],
+      "inicio_ms": 67780,
+      "fin_ms": 75980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Paloma de amor,",
+        "desciende aquí,"
+      ],
+      "inicio_ms": 75980,
+      "fin_ms": 84580
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "otorga a tu pueblo",
+        "tu gran bendición."
+      ],
+      "inicio_ms": 84580,
+      "fin_ms": 91880
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Humildes pedimos",
+        "a ti, Salvador,"
+      ],
+      "inicio_ms": 91880,
+      "fin_ms": 98080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "que el Espíritu Santo",
+        "descienda aquí hoy."
+      ],
+      "inicio_ms": 98080,
+      "fin_ms": 109800
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 112065
+}

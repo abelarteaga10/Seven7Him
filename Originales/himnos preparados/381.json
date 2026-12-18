@@ -1,0 +1,31 @@
+{
+  "numero": 381,
+  "titulo": "De mañana veo su faz",
+  "audio": "himnos audio/381DeMaanaVeoSuFaz.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "De mañana, veo su faz;",
+        "en la tarde, me da solaz"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "siendo oscuro, su voz da luz;",
+        "por doquiera yo voy con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

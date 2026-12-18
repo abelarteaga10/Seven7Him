@@ -1,0 +1,57 @@
+{
+  "numero": 123,
+  "titulo": "¡Cuánto nos ama Jesús!",
+  "audio": "himnos audio/123cuntoNosAmaJess.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Cuánto Jesús te ama a ti!",
+        "¡Cuánto me ama él a mí!",
+        "Su vida dio, no podía dar más."
+      ],
+      "inicio_ms": 16580,
+      "fin_ms": 41780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh, cuánto te ama! ¡Oh, cuánto me ama!",
+        "¡Cuánto nos ama Jesús!"
+      ],
+      "inicio_ms": 41780,
+      "fin_ms": 58580
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En el Calvario murió,",
+        "su sangre allí derramó,",
+        "el buen Jesús, nos compró en la cruz."
+      ],
+      "inicio_ms": 58580,
+      "fin_ms": 83580
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Oh, cuánto te ama! ¡Oh, cuánto me ama!",
+        "¡Cuánto nos ama Jesús!"
+      ],
+      "inicio_ms": 83580,
+      "fin_ms": 103000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 104699
+}

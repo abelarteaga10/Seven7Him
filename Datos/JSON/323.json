@@ -1,0 +1,187 @@
+{
+  "numero": 323,
+  "titulo": "He de conocerle entonces",
+  "audio": "himnos audio/323HeDeConocerleEntonces.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuando aquí los afanes de mi vida cesen ya",
+        "y amanezca bella aurora celestial,"
+      ],
+      "inicio_ms": 14280,
+      "fin_ms": 27580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en las playas eternas mi llegada esperará",
+        "el Señor con bienvenida paternal."
+      ],
+      "inicio_ms": 27580,
+      "fin_ms": 40580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "He de conocerle entonces,",
+        "redimido, a su lado cuando esté;"
+      ],
+      "inicio_ms": 40580,
+      "fin_ms": 53780
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "por las señas de los clavos",
+        "en sus manos a Jesús conoceré."
+      ],
+      "inicio_ms": 53780,
+      "fin_ms": 67280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Oh!, qué gozo supremo cuando pueda ver su faz",
+        "y en eterna vida estar con mi Señor;"
+      ],
+      "inicio_ms": 67280,
+      "fin_ms": 80580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "de su lado ya nunca me podrán quitar jamás",
+        "los halagos de mi artero tentador."
+      ],
+      "inicio_ms": 80580,
+      "fin_ms": 93580
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "He de conocerle entonces,",
+        "redimido, a su lado cuando esté;"
+      ],
+      "inicio_ms": 93580,
+      "fin_ms": 106780
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "por las señas de los clavos",
+        "en sus manos a Jesús conoceré."
+      ],
+      "inicio_ms": 106780,
+      "fin_ms": 120380
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "He de ver a los míos que en la tierra ya perdí",
+        "cuando en brazos de la muerte los dejé;"
+      ],
+      "inicio_ms": 120380,
+      "fin_ms": 133080
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y aunque de ellos entonces con dolor me despedí,",
+        "junto al trono de Jesús los hallaré."
+      ],
+      "inicio_ms": 133080,
+      "fin_ms": 146380
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "He de conocerle entonces,",
+        "redimido, a su lado cuando esté;"
+      ],
+      "inicio_ms": 146380,
+      "fin_ms": 159580
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "por las señas de los clavos",
+        "en sus manos a Jesús conoceré."
+      ],
+      "inicio_ms": 159580,
+      "fin_ms": 173080
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Al entrar por las puertas, en la célica ciudad,",
+        "me uniré con los que allá triunfantes van;"
+      ],
+      "inicio_ms": 173080,
+      "fin_ms": 186180
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y del himno que alabe de mi Dios la majestad,",
+        "los acentos por los siglos sonarán."
+      ],
+      "inicio_ms": 186180,
+      "fin_ms": 199380
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "He de conocerle entonces,",
+        "redimido, a su lado cuando esté;"
+      ],
+      "inicio_ms": 199380,
+      "fin_ms": 212580
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "por las señas de los clavos",
+        "en sus manos a Jesús conoceré."
+      ],
+      "inicio_ms": 212580,
+      "fin_ms": 227900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 229982
+}

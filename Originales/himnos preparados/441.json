@@ -1,0 +1,75 @@
+{
+  "numero": 441,
+  "titulo": "Jesús, te necesito",
+  "audio": "himnos audio/441JessTeNecesito.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús, te necesito, pues soy tan pobre y vil;",
+        "recorro, peregrino, un mundo muy hostil."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tu amor será mi apoyo; me anima ver tu faz;",
+        "en medio del peligro descanso en tu paz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Jesús, te necesito, anhelo a ti servir;",
+        "amargas aflicciones tú puedes compartir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tu Espíritu me ayuda en cada tentación,",
+        "me da en cada prueba consuelo y salvación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Jesús, te necesito; muy pronto te veré,",
+        "y en calles celestiales contigo andaré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y con los redimidos elevaré mi voz",
+        "cantándote loores, mi Salvador, mi Dios."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

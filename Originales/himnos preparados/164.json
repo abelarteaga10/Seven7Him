@@ -1,0 +1,149 @@
+{
+  "numero": 164,
+  "titulo": "Jesús pronto volverá",
+  "audio": "himnos audio/164JessProntoVolver.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús pronto volverá",
+        "al mundo con gran poder.",
+        "Promesa nos dio; y la cumplirá;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "su rostro podremos ver.",
+        "En gloria y majestad",
+        "vendrá nuestro Salvador,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "pues señales por doquier",
+        "anuncian al Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Muy pronto el Señor vendrá,",
+        "y el pueblo que le esperó,",
+        "del vil tentador librado será,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "por Cristo, quien lo salvó.",
+        "Sus hijos disfrutarán",
+        "de Cristo la comunión,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y por siempre gozarán",
+        "su eterna salvación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Del norte y del sur vendrán",
+        "trofeos del Redentor.",
+        "Las islas del mar sus joyas darán"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "que adornen al Salvador.",
+        "Los santos con él irán",
+        "las bodas a celebrar,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y por siempre gozarán",
+        "en su feliz hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Muy pronto Jesús vendrá",
+        "y el mal llegará a su fin:",
+        "con gran majestad su voz sonará"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "gloriosa por el confín.",
+        "Los ángeles tocarán",
+        "trompeta de salvación"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y los santos vivirán",
+        "su eterna redención."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

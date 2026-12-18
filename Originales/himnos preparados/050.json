@@ -1,0 +1,150 @@
+{
+  "numero": 50,
+  "titulo": "Baja el sol",
+  "audio": "himnos audio/050BajaElSol.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Baja el sol tras las montañas, y la tarde ya llegó;",
+        "calma y quieta cae la noche; otro día terminó;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "ya se fue con sus problemas, viene otro anochecer;",
+        "más cercano está el día cuando a Cristo he de ver."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Más cerca estoy,",
+        "más cerca estoy",
+        "de mi hogar,",
+        "mi hogar celestial;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "más cerca del Edén",
+        "adonde pronto iré,",
+        "donde el gozo es eternal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Muy cansado el peregrino ve el fin del día llegar,",
+        "porque del trabajo arduo otra vez va a descansar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tal la vida en este mundo, que me toca afrontar,",
+        "y las sombras de la noche sé que pronto he de probar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Más cerca estoy,",
+        "más cerca estoy",
+        "de mi hogar,",
+        "mi hogar celestial;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "más cerca del Edén",
+        "adonde pronto iré,",
+        "donde el gozo es eternal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Otro día en el viaje a mi hogar, el celestial;",
+        "ya más cerca está el río claro como el cristal;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "ya el cielo se aclara, puedo ver su áurea luz;",
+        "cada día más me acerco a la patria de Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Más cerca estoy,",
+        "más cerca estoy",
+        "de mi hogar,",
+        "mi hogar celestial;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "más cerca del Edén",
+        "adonde pronto iré,",
+        "donde el gozo es eternal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

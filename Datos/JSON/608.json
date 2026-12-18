@@ -1,0 +1,187 @@
+{
+  "numero": 608,
+  "titulo": "Corazones siempre alegres",
+  "audio": "himnos audio/608CorazonesSiempreAlegres.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Corazones siempre alegres,",
+        "rebosando gratitud,"
+      ],
+      "inicio_ms": 19680,
+      "fin_ms": 28480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "somos los que a Dios amamos,",
+        "redimida juventud."
+      ],
+      "inicio_ms": 28480,
+      "fin_ms": 37780
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Siempre alegres vamos todos,",
+        "llenos de felicidad;"
+      ],
+      "inicio_ms": 37780,
+      "fin_ms": 46080
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "hermosísimo es el camino,",
+        "hacia la eternidad."
+      ],
+      "inicio_ms": 46080,
+      "fin_ms": 56780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Dios nos guía de la mano;",
+        "nos ampara su poder;"
+      ],
+      "inicio_ms": 56780,
+      "fin_ms": 65580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "es su brazo poderoso",
+        "y nos quiere defender."
+      ],
+      "inicio_ms": 65580,
+      "fin_ms": 74280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Siempre alegres vamos todos,",
+        "llenos de felicidad;"
+      ],
+      "inicio_ms": 74280,
+      "fin_ms": 83080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "hermosísimo es el camino,",
+        "hacia la eternidad."
+      ],
+      "inicio_ms": 83080,
+      "fin_ms": 92780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Si en la lucha desmayamos",
+        "o nos sitia la maldad,"
+      ],
+      "inicio_ms": 92780,
+      "fin_ms": 101480
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "con su gracia nos anima,",
+        "nos levanta su bondad."
+      ],
+      "inicio_ms": 101480,
+      "fin_ms": 110180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Siempre alegres vamos todos,",
+        "llenos de felicidad;"
+      ],
+      "inicio_ms": 110180,
+      "fin_ms": 119380
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "hermosísimo es el camino,",
+        "hacia la eternidad."
+      ],
+      "inicio_ms": 119380,
+      "fin_ms": 129580
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Con sus fuerzas llevaremos",
+        "muy gozosos nuestra cruz;"
+      ],
+      "inicio_ms": 129580,
+      "fin_ms": 138480
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "victoriosos cantaremos",
+        "en la gloria de su luz."
+      ],
+      "inicio_ms": 138480,
+      "fin_ms": 147780
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Siempre alegres vamos todos,",
+        "llenos de felicidad;"
+      ],
+      "inicio_ms": 147780,
+      "fin_ms": 155980
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "hermosísimo es el camino,",
+        "hacia la eternidad."
+      ],
+      "inicio_ms": 155980,
+      "fin_ms": 167600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 170371
+}

@@ -1,0 +1,101 @@
+{
+  "numero": 170,
+  "titulo": "La segunda venida de Cristo",
+  "audio": "himnos audio/170LaSegundaVenidaDeCristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "La segunda venida de Cristo un suceso imponente será,",
+        "tan grandioso cual nunca fue visto; más glorioso jamás se verá.",
+        "De los cielos el Hijo del hombre en la gloria del Padre vendrá;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "\"Verdadero y Fiel\" es su nombre, y el cetro del reino tendrá,",
+        "\"Verdadero y Fiel\" es su nombre, y el cetro del reino tendrá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cual relámpago, luce del este una nube con luz de crisol,",
+        "cuyo brillo, que alcanza al oeste, sobrepuja los rayos del sol;",
+        "es la hueste de ángeles santos, refulgentes de gloria y luz,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que escoltan y loan con cantos al invicto y glorioso Jesús,",
+        "que escoltan y loan con cantos al invicto y glorioso Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Los impíos de miedo se espantan y perecen al ver al Señor;",
+        "mas los justos las manos levantan hacia Cristo, su buen Redentor.",
+        "Contemplando sus gratos fulgores, le aclaman con férvida voz:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "\"Rey de reyes, Señor de señores; mil hosannas al Hijo de Dios\",",
+        "\"Rey de reyes, Señor de señores; mil hosannas al Hijo de Dios\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Del sepulcro los lazos quebranta que ataban al pobre mortal;",
+        "a sus santos Jesús los levanta revestidos de luz inmortal.",
+        "Y los lleva consigo al cielo, los corona y palmas les da,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y entonces disfrutan sin velo la presencia del Dios Jehová,",
+        "y entonces disfrutan sin velo la presencia del Dios Jehová."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

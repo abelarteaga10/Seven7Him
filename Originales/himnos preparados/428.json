@@ -1,0 +1,55 @@
+{
+  "numero": 428,
+  "titulo": "Su oveja soy",
+  "audio": "himnos audio/428SuOvejaSoy.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Junto a aguas tranquilas",
+        "me apacienta Jesús;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "juntos andamos al atardecer.",
+        "Todos somos ovejas",
+        "de su tierno redil;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "su oveja soy.",
+        "Aguas hay, protección,",
+        "cuando estoy con el Señor Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Soledad, aflicción,",
+        "ya no temo con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

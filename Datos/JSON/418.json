@@ -1,0 +1,143 @@
+{
+  "numero": 418,
+  "titulo": "Padre, yo vengo a ti",
+  "audio": "himnos audio/418PadreYoVengoATi.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Padre, yo vengo a ti; solo hay en ti poder.",
+        "Protégeme, Señor, mi ayudador."
+      ],
+      "inicio_ms": 5980,
+      "fin_ms": 27080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sombras tan solo aquí, más densas hoy que ayer,",
+        "me cercan, mas me harás un vencedor."
+      ],
+      "inicio_ms": 27080,
+      "fin_ms": 47880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Padre, yo vengo a ti,",
+        "oye mi voz;"
+      ],
+      "inicio_ms": 47880,
+      "fin_ms": 58880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "confío solo en ti,",
+        "dame tu amor."
+      ],
+      "inicio_ms": 58880,
+      "fin_ms": 74480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ampárame, Señor; dame tu dulce amor.",
+        "Aleja el mal de mí, dame tu paz."
+      ],
+      "inicio_ms": 74480,
+      "fin_ms": 93780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Oh, Padre, líbrame de todo cruel dolor,",
+        "y en el cielo al fin vea tu faz!"
+      ],
+      "inicio_ms": 93780,
+      "fin_ms": 114980
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Padre, yo vengo a ti,",
+        "oye mi voz;"
+      ],
+      "inicio_ms": 114980,
+      "fin_ms": 125580
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "confío solo en ti,",
+        "dame tu amor."
+      ],
+      "inicio_ms": 125580,
+      "fin_ms": 139480
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Padre, yo vengo a ti; dame tu bendición.",
+        "Confío en ti, Señor; sé mi sostén."
+      ],
+      "inicio_ms": 139480,
+      "fin_ms": 160780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tu gracia y tu poder llenen mi corazón.",
+        "Guíame por tu amor al santo Edén."
+      ],
+      "inicio_ms": 160780,
+      "fin_ms": 183480
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Padre, yo vengo a ti,",
+        "oye mi voz;"
+      ],
+      "inicio_ms": 183480,
+      "fin_ms": 192680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "confío solo en ti,",
+        "dame tu amor."
+      ],
+      "inicio_ms": 192680,
+      "fin_ms": 216300
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 222668
+}

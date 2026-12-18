@@ -1,0 +1,187 @@
+{
+  "numero": 258,
+  "titulo": "Tú dejaste tu trono",
+  "audio": "himnos audio/258TDejasteTuTrono.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tú dejaste tu trono y corona por mí",
+        "al venir a Belén a nacer;"
+      ],
+      "inicio_ms": 14380,
+      "fin_ms": 26780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "mas a ti no fue dado el entrar en mesón,",
+        "y en pesebre te hicieron nacer."
+      ],
+      "inicio_ms": 26780,
+      "fin_ms": 39480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ven a mi corazón, oh Cristo,",
+        "pues en él hay lugar para ti."
+      ],
+      "inicio_ms": 39480,
+      "fin_ms": 52380
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ven a mi corazón, oh Cristo, ven,",
+        "pues en él hay lugar para ti."
+      ],
+      "inicio_ms": 52380,
+      "fin_ms": 66180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En el cielo las huestes gloriosas te dan",
+        "alabanza y seráfico honor,"
+      ],
+      "inicio_ms": 66180,
+      "fin_ms": 79880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "mas humilde viniste a la tierra a sufrir",
+        "por salvar al más vil pecador."
+      ],
+      "inicio_ms": 79880,
+      "fin_ms": 92180
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ven a mi corazón, oh Cristo,",
+        "pues en él hay lugar para ti."
+      ],
+      "inicio_ms": 92180,
+      "fin_ms": 105080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ven a mi corazón, oh Cristo, ven,",
+        "pues en él hay lugar para ti."
+      ],
+      "inicio_ms": 105080,
+      "fin_ms": 119480
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tú viniste, Señor, con tu gran bendición,",
+        "para dar libertad y salud;"
+      ],
+      "inicio_ms": 119480,
+      "fin_ms": 133780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "mas con saña furiosa te hicieron morir",
+        "aunque vieron tu amor y virtud."
+      ],
+      "inicio_ms": 133780,
+      "fin_ms": 146280
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ven a mi corazón, oh Cristo,",
+        "pues en él hay lugar para ti."
+      ],
+      "inicio_ms": 146280,
+      "fin_ms": 159480
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ven a mi corazón, oh Cristo, ven,",
+        "pues en él hay lugar para ti."
+      ],
+      "inicio_ms": 159480,
+      "fin_ms": 174180
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Alabanzas sublimes los cielos darán",
+        "cuando vengas glorioso de allí,"
+      ],
+      "inicio_ms": 174180,
+      "fin_ms": 187480
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y tu voz entre nubes dirá: \"Ven a mí,",
+        "que a mi lado hay lugar para ti\"."
+      ],
+      "inicio_ms": 187480,
+      "fin_ms": 200080
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ven a mi corazón, oh Cristo,",
+        "pues en él hay lugar para ti."
+      ],
+      "inicio_ms": 200080,
+      "fin_ms": 212980
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ven a mi corazón, oh Cristo, ven,",
+        "pues en él hay lugar para ti."
+      ],
+      "inicio_ms": 212980,
+      "fin_ms": 233400
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 236774
+}

@@ -1,0 +1,97 @@
+{
+  "numero": 27,
+  "titulo": "¡Oh Pastor divino, escucha!",
+  "audio": "himnos audio/027ohpastorDivinoEscucha.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh Pastor divino!, escucha",
+        "a los que en este buen lugar,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "como ovejas, congregados te venimos a buscar.",
+        "Ven, oh Cristo; ven, oh Cristo, tu rebaño a apacentar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Al perdido en el pecado,",
+        "su peligro harás sentir;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "llama al pobre seducido, déjale tu voz oír.",
+        "Al enfermo, al enfermo, pronto dígnate acudir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Guía al triste y fatigado",
+        "al aprisco del Señor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "cría al tierno corderito a tu lado, buen Pastor,",
+        "con los pastos, con los pastos de celeste y dulce amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¡Oh Jesús!, escucha el ruego",
+        "y esta humilde petición."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Ven a henchir a tu rebaño de sincera devoción.",
+        "Cantaremos, cantaremos tu benigna protección."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

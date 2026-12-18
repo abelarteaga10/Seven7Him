@@ -1,0 +1,141 @@
+{
+  "numero": 336,
+  "titulo": "Del bello país he leído",
+  "audio": "himnos audio/336DelBelloPasHeLedo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Del bello país he leído, y su hermosa ciudad capital,",
+        "cuyas calles gloriosas son de oro, y de jaspe es su muro eternal;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "por el río las aguas de vida fluyen con perennal claridad;",
+        "mas en cuanto a toda su gloria no se ha dicho aún la mitad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No se ha dicho aún la mitad;",
+        "no se ha dicho aún la mitad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "de la Santa Ciudad tan gloriosa,",
+        "no se ha dicho aún la mitad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Leí de aquellas mansiones que el Maestro fue a preparar,",
+        "do los santos que aquí fueron fieles van por siempre jamás a gozar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "no habrá muerte, dolor, ni pecado, sino reina la inmortalidad;",
+        "mas en cuanto a su excelsa grandeza no se ha dicho aún la mitad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No se ha dicho aún la mitad;",
+        "no se ha dicho aún la mitad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "de la Santa Ciudad tan gloriosa,",
+        "no se ha dicho aún la mitad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Leí de Jesús el benigno, que al más vil pecador limpiará;",
+        "cómo paz y perdón le confiere al que humilde buscándolos va."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "He leído que él nos protege, que se apiada de nuestra orfandad;",
+        "mas de tanta bondad pregonada no se ha dicho aún la mitad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No se ha dicho aún la mitad;",
+        "no se ha dicho aún la mitad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "de la Santa Ciudad tan gloriosa,",
+        "no se ha dicho aún la mitad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

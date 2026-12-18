@@ -1,0 +1,116 @@
+{
+  "numero": 574,
+  "titulo": "Testimonio",
+  "audio": "himnos audio/574Testimonio.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En mi vivir voy a decir que Cristo",
+        "murió por mí en la cruz y me salvó.",
+        "En mi vivir voy a decir que Cristo"
+      ],
+      "inicio_ms": 20080,
+      "fin_ms": 33980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "me prometió que pronto volverá.",
+        "Al cantar lleno de felicidad,",
+        "mi vivir mostrará quién es Jesús."
+      ],
+      "inicio_ms": 33980,
+      "fin_ms": 48480
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Al cantar lleno de felicidad,",
+        "quiero ser la razón de vida y luz."
+      ],
+      "inicio_ms": 48480,
+      "fin_ms": 59280
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En mi hablar voy a contar que Cristo",
+        "murió por mí en la cruz y me salvó.",
+        "En mi hablar voy a contar que Cristo"
+      ],
+      "inicio_ms": 59280,
+      "fin_ms": 72880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "me prometió que pronto volverá.",
+        "Al cantar lleno de felicidad,",
+        "mi hablar contará quién es Jesús."
+      ],
+      "inicio_ms": 72880,
+      "fin_ms": 87780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Al cantar lleno de felicidad,",
+        "quiero ser la razón de vida y luz."
+      ],
+      "inicio_ms": 87780,
+      "fin_ms": 98380
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En mi reír voy a mostrar que Cristo",
+        "murió por mí en la cruz y me salvó.",
+        "En mi reír vaya mostrar que Cristo"
+      ],
+      "inicio_ms": 98380,
+      "fin_ms": 112380
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "me prometió que pronto volverá.",
+        "Al cantar lleno de felicidad,",
+        "mi reír mostrará quién es Jesús."
+      ],
+      "inicio_ms": 112380,
+      "fin_ms": 126980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Al cantar lleno de felicidad,",
+        "quiero ser la razón de vida y luz."
+      ],
+      "inicio_ms": 126980,
+      "fin_ms": 140700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 142106
+}

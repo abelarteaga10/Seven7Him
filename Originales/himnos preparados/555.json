@@ -1,0 +1,144 @@
+{
+  "numero": 555,
+  "titulo": "Hoy gozoso medito",
+  "audio": "himnos audio/555HoyGozosoMedito.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hoy gozoso medito en la tierra mejor",
+        "do al ponerse mi sol llegaré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuando me halle por gracia con Cristo el Señor,",
+        "¿la corona de estrellas tendré?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Una bella corona de estrellas tendré",
+        "por las almas que a Cristo llevé?",
+        "Cuando llegue al hogar"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "de la dicha sin par,",
+        "¿la corona de estrellas tendré?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "De la fuerza de Dios esperando el poder,",
+        "trabajar quiero siempre y orar"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "por las almas, y al fin, cual estrellas, saber",
+        "que en mis sienes irán a brillar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Una bella corona de estrellas tendré",
+        "por las almas que a Cristo llevé?",
+        "Cuando llegue al hogar"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "de la dicha sin par,",
+        "¿la corona de estrellas tendré?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Oh!, qué gozo en los cielos será para mí",
+        "vivas gemas poner a sus pies;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y tener en mi frente corona allí,",
+        "con sus joyas de gran brillantez."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Una bella corona de estrellas tendré",
+        "por las almas que a Cristo llevé?",
+        "Cuando llegue al hogar"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "de la dicha sin par,",
+        "¿la corona de estrellas tendré?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

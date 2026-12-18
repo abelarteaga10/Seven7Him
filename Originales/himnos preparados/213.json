@@ -1,0 +1,111 @@
+{
+  "numero": 213,
+  "titulo": "Tierno y amante, Jesús nos invita",
+  "audio": "himnos audio/213TiernoYAmanteJessNosInvita.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tierno y amante, Jesús nos invita.",
+        "Llámate a ti, y a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mírale allá en la puerta esperando;",
+        "aguarda a ti y a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Venid, venid, tristes, cansados, venid!",
+        "Tierno y amante, Jesús nos invita:",
+        "¡Oh, pecadores, venid!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Sigue llamando; ¿por qué dilatamos?",
+        "Llámate a ti, y a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Tantas mercedes en poco tendremos?",
+        "Ámate a ti y a mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Venid, venid, tristes, cansados, venid!",
+        "Tierno y amante, Jesús nos invita:",
+        "¡Oh, pecadores, venid!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Oh, maravilla de amor prometido",
+        "tanto a ti como a mí!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Ven y recibe el perdón ofrecido,",
+        "dado de gracia a ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Venid, venid, tristes, cansados, venid!",
+        "Tierno y amante, Jesús nos invita:",
+        "¡Oh, pecadores, venid!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

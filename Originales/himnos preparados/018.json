@@ -1,0 +1,75 @@
+{
+  "numero": 18,
+  "titulo": "Load al Padre",
+  "audio": "himnos audio/018LoadAlPadre.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Load al Padre por su gracia eterna;",
+        "quien tiernamente cuida de sus hijos."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ángeles, alabad. Alabadle, cielos.",
+        "Load a Jehová."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Load al Hijo, Salvador amante,",
+        "que compasivo vela por sus hijos."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ancianos, jóvenes, padres, niños alabad",
+        "a Cristo el Redentor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Load al Santo Espíritu divino,",
+        "que fue enviado para bendecirnos."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Que tu presencia llene nuestras vidas,",
+        "Santo Consolador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

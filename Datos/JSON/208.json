@@ -1,0 +1,59 @@
+{
+  "numero": 208,
+  "titulo": "¡Santa Biblia!",
+  "audio": "himnos audio/208santaBiblia.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Santa Biblia!, para mí eres un tesoro aquí.",
+        "Tú contienes con verdad la divina voluntad;",
+        "tú me dices lo que soy, de quién vine y a quién voy."
+      ],
+      "inicio_ms": 12180,
+      "fin_ms": 41880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tú reprendes mi dudar; tú me exhortas sin cesar.",
+        "Eres faro que a mi pie va guiando, por la fe,",
+        "a las fuentes del amor del benigno Salvador."
+      ],
+      "inicio_ms": 41880,
+      "fin_ms": 72280
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Eres la infalible voz del Espíritu de Dios,",
+        "que vigor al alma da cuando en aflicción está.",
+        "Tú me enseñas a triunfar de la muerte y el pecar."
+      ],
+      "inicio_ms": 72280,
+      "fin_ms": 102380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Por tu santa letra sé que con Cristo reinaré.",
+        "Yo, que tan indigno soy, por tu luz al cielo voy.",
+        "¡Santa Biblia!, para mí eres un tesoro aquí."
+      ],
+      "inicio_ms": 102380,
+      "fin_ms": 134500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 136673
+}

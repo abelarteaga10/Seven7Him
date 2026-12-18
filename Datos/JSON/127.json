@@ -1,0 +1,77 @@
+{
+  "numero": 127,
+  "titulo": "Cristo, nombre dulce",
+  "audio": "himnos audio/127CristoNombreDulce.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo, nombre dulce para mí;",
+        "Cristo, escuchas siempre mi oración."
+      ],
+      "inicio_ms": 27180,
+      "fin_ms": 39180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oh, Cristo, tú me levantas si caí;",
+        "es muy dulce tu nombre, mi Jesús."
+      ],
+      "inicio_ms": 39180,
+      "fin_ms": 55280
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo, alabarte es mi placer,",
+        "Cristo, primero y último eres tú."
+      ],
+      "inicio_ms": 55280,
+      "fin_ms": 66580
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "oh, Cristo, por mí moriste en la cruz;",
+        "es muy dulce tu nombre, mi Jesús."
+      ],
+      "inicio_ms": 66580,
+      "fin_ms": 83280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cristo, eres Rey que volverá;",
+        "Cristo, necesitamos tu amor."
+      ],
+      "inicio_ms": 83280,
+      "fin_ms": 93780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Oh, Cristo, a ti cantamos con fervor;",
+        "es muy dulce tu nombre, mi Jesús."
+      ],
+      "inicio_ms": 93780,
+      "fin_ms": 110200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 113162
+}

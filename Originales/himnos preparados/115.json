@@ -1,0 +1,55 @@
+{
+  "numero": 115,
+  "titulo": "¡Oh, cuán grande amor!",
+  "audio": "himnos audio/115ohCunGrandeAmor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh, cuán grande amor!",
+        "¡Oh, cuán grande amor!",
+        "¡Oh, qué maravilla!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Es mío, Señor,",
+        "¡qué maravilla de amor!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Oh, cuán grande amor!",
+        "¡Tan grande es, Señor,",
+        "que a mi alma cautiva"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "para el Salvador!",
+        "¡Qué maravilla de amor!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

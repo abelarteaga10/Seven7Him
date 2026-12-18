@@ -1,0 +1,153 @@
+{
+  "numero": 399,
+  "titulo": "En estos tiempos",
+  "audio": "himnos audio/399EnEstosTiempos.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En estos tiempos necesitas",
+        "un Salvador, un ancla firme."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Debes tener seguridad",
+        "de que tu ancla en la Roca esté."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "La Roca es Cristo,",
+        "no hay otra igual;",
+        "la Roca es Cristo,",
+        "no hay otra igual."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "[1 y 2:] Debes tener seguridad",
+        "de que tu ancla en la Roca esté.",
+        "[3:] Seguro estoy, seguro estoy,",
+        "sé que mi ancla en la Roca está."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En estos tiempos necesitas",
+        "la Santa Biblia, la Palabra."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Debes tener seguridad",
+        "de que tu ancla en la Roca esté."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "La Roca es Cristo,",
+        "no hay otra igual;",
+        "la Roca es Cristo,",
+        "no hay otra igual."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "[1 y 2:] Debes tener seguridad",
+        "de que tu ancla en la Roca esté.",
+        "[3:] Seguro estoy, seguro estoy,",
+        "sé que mi ancla en la Roca está."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En estos tiempos sé que tengo",
+        "un Salvador, un ancla firme."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Seguro estoy, seguro estoy,",
+        "sé que mi ancla en la Roca está."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "La Roca es Cristo,",
+        "no hay otra igual;",
+        "la Roca es Cristo,",
+        "no hay otra igual."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "[1 y 2:] Debes tener seguridad",
+        "de que tu ancla en la Roca esté.",
+        "[3:] Seguro estoy, seguro estoy,",
+        "sé que mi ancla en la Roca está."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

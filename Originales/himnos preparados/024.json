@@ -1,0 +1,75 @@
+{
+  "numero": 24,
+  "titulo": "Imploramos tu presencia",
+  "audio": "himnos audio/024ImploramosTuPresencia.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Imploramos tu presencia,",
+        "Santo Espíritu de Dios;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "nos avive tu influencia,",
+        "fe y amor auméntanos."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Da a las mentes luz divina",
+        "y tu gracia al corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Nuestro pecho a Dios inclina",
+        "en sincera devoción."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Que del Dios bendito tenga",
+        "nuestro culto aceptación,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y que sobre todos venga",
+        "en raudales bendición."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

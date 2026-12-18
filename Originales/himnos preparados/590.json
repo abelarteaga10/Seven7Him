@@ -1,0 +1,101 @@
+{
+  "numero": 590,
+  "titulo": "Guía a ti, Señor",
+  "audio": "himnos audio/590GuaATSeor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Guía a ti, Señor, guía a ti",
+        "los hijos tiernos que me has dado a mí.",
+        "¡Oh, por tu grande amor, guíalos, Dios, a ti!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Guíalos, Dios, a ti,",
+        "guíalos, sí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando del mundo vean el esplendor,",
+        "entonces guárdalos del tentador.",
+        "De sus engaños ¡oh, guíalos, Dios, a ti!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Guíalos, Dios, a ti,",
+        "guíalos, sí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Los niños a salvar vino Jesús,",
+        "y anduvo sin pecar hasta la cruz.",
+        "Suplico por tu amor: ¡guíalos, Dios, a ti!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Guíalos, Dios, a ti,",
+        "guíalos, sí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Aunque me falte fe quiero creer",
+        "que este precioso don quieres tener:",
+        "tiernos de corazón, hoy los devuelvo a ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Guíalos, Dios, a ti,",
+        "guíalos, sí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

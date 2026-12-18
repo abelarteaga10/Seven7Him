@@ -1,0 +1,143 @@
+{
+  "numero": 136,
+  "titulo": "¡Oh, cuánto amo a Cristo!",
+  "audio": "himnos audio/136ohCuntoAmoACristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Su nombre hermoso yo anhelo oír",
+        "y siempre quiero alabar."
+      ],
+      "inicio_ms": 8880,
+      "fin_ms": 17280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Es dulce son en mi corazón,",
+        "me llena de gozo y paz."
+      ],
+      "inicio_ms": 17280,
+      "fin_ms": 26180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Oh, cuánto amo a Cristo!"
+      ],
+      "inicio_ms": 26180,
+      "fin_ms": 36980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Primero Jesús me amó!"
+      ],
+      "inicio_ms": 36980,
+      "fin_ms": 43280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Me habla de su inmenso amor",
+        "y de su muerte en la cruz."
+      ],
+      "inicio_ms": 43280,
+      "fin_ms": 51480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Su sangre Cristo vertió por mí,",
+        "por darme la salvación."
+      ],
+      "inicio_ms": 51480,
+      "fin_ms": 60680
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Oh, cuánto amo a Cristo!"
+      ],
+      "inicio_ms": 60680,
+      "fin_ms": 71480
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Primero Jesús me amó!"
+      ],
+      "inicio_ms": 71480,
+      "fin_ms": 77780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Su nombre me habla de gran bondad.",
+        "Él siente mi aflicción."
+      ],
+      "inicio_ms": 77780,
+      "fin_ms": 86680
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Comprende penas, dolor, temor,",
+        "cual nadie jamás podrá."
+      ],
+      "inicio_ms": 86680,
+      "fin_ms": 95180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Oh, cuánto amo a Cristo!"
+      ],
+      "inicio_ms": 95180,
+      "fin_ms": 104380
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, cuánto amo a Cristo!",
+        "¡Primero Jesús me amó!"
+      ],
+      "inicio_ms": 104380,
+      "fin_ms": 113500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 115566
+}

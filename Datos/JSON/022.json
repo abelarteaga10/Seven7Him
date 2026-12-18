@@ -1,0 +1,46 @@
+{
+  "numero": 22,
+  "titulo": "Jehová está en su santo templo",
+  "audio": "himnos audio/022JehovEstEnSuSantoTemplo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jehová está en su santo templo,",
+        "Jehová está en su santo templo;",
+        "seamos reverentes,"
+      ],
+      "inicio_ms": 13780,
+      "fin_ms": 42880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "seamos reverentes",
+        "ante el Señor.",
+        "¡Silencio!, ¡silencio!,"
+      ],
+      "inicio_ms": 42880,
+      "fin_ms": 65180
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "ante el Señor.",
+        "Amén."
+      ],
+      "inicio_ms": 65180,
+      "fin_ms": 84300
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 86309
+}

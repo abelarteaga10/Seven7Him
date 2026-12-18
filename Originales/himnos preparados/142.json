@@ -1,0 +1,144 @@
+{
+  "numero": 142,
+  "titulo": "Venid, cantad de gozo en plenitud",
+  "audio": "himnos audio/142VenidCantadDeGozoEnPlenitud.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Venid, cantad, de gozo en plenitud,",
+        "y dad loor al que su sangre dio;",
+        "en ella luego nos lavó,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "de nuestra lepra nos limpió,",
+        "y así libronos de la esclavitud."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él nos libró de culpabilidad,",
+        "y redimionos por la eternidad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "con ángeles del cielo nos igualó;",
+        "precioso Salvador el que por nos murió."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El Dios de amor, que vino acá a sufrir",
+        "llevando en sí por nos la maldición,",
+        "en vez de eterna perdición,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "nos proporciona salvación,",
+        "que sin él nadie puede conseguir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él nos libró de culpabilidad,",
+        "y redimionos por la eternidad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "con ángeles del cielo nos igualó;",
+        "precioso Salvador el que por nos murió."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Honor y gloria en todo su esplendor",
+        "serán el fin de quien siga a Jesús.",
+        "Si toma en pos de él su cruz"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y es guiado por su luz,",
+        "tendrá el sello de su Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él nos libró de culpabilidad,",
+        "y redimionos por la eternidad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "con ángeles del cielo nos igualó;",
+        "precioso Salvador el que por nos murió."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "numero": 371,
+  "titulo": "Jesús te ama",
+  "audio": "himnos audio/371JessTeAma.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Gracias te doy por darme esperanza",
+        "que muy pronto volverás."
+      ],
+      "inicio_ms": 13980,
+      "fin_ms": 27480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Gracias te doy por tu sacrificio",
+        "que me dio la salvación."
+      ],
+      "inicio_ms": 27480,
+      "fin_ms": 40880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús te ama, Jesús en la cruz lo demostró.",
+        "Jesús hoy te invita: Dame tu corazón."
+      ],
+      "inicio_ms": 40880,
+      "fin_ms": 65380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Gracias te doy por darte alabanza",
+        "y feliz poder cantar."
+      ],
+      "inicio_ms": 65380,
+      "fin_ms": 81680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Gracias te doy por la vida eterna",
+        "que en breve he de gozar."
+      ],
+      "inicio_ms": 81680,
+      "fin_ms": 98580
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús te ama, Jesús en la cruz lo demostró.",
+        "Jesús hoy te invita: Dame tu corazón."
+      ],
+      "inicio_ms": 98580,
+      "fin_ms": 124300
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 126642
+}

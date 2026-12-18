@@ -1,0 +1,83 @@
+{
+  "numero": 452,
+  "titulo": "Contigo quiero andar",
+  "audio": "himnos audio/452ContigoQuieroAndar.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Contigo quiero andar, oh Dios,",
+        "tal como Enoc, en pos de ti.",
+        "Mi temblorosa mano ten;"
+      ],
+      "inicio_ms": 15580,
+      "fin_ms": 41880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "tu voz ya calme el vaivén.",
+        "La senda oscura al transitar,",
+        "Jesús, contigo quiero andar."
+      ],
+      "inicio_ms": 41880,
+      "fin_ms": 63180
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No puedo solo andar, Señor:",
+        "tormentas rugen en redor,",
+        "rodéanme engaños mil,"
+      ],
+      "inicio_ms": 63180,
+      "fin_ms": 89780
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "me acosa el enemigo vil.",
+        "¡Oh, calma el borrascoso mar!",
+        "Jesús, contigo quiero andar."
+      ],
+      "inicio_ms": 89780,
+      "fin_ms": 110580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mi mano ten, pues; de hoy en mas,",
+        "del mundo el mal dejando atrás,",
+        "valiente seguiré tu luz,"
+      ],
+      "inicio_ms": 110580,
+      "fin_ms": 139980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "con la bandera de la cruz.",
+        "Espero en Sion poder entrar,",
+        "do yo contigo quiero andar."
+      ],
+      "inicio_ms": 139980,
+      "fin_ms": 162100
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 165512
+}

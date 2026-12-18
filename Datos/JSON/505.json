@@ -1,0 +1,99 @@
+{
+  "numero": 505,
+  "titulo": "Hijo del reino",
+  "audio": "himnos audio/505HijoDelReino.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hijo del reino, ¿por qué estás durmiendo,",
+        "cuando a la vista se halla tu hogar?"
+      ],
+      "inicio_ms": 14180,
+      "fin_ms": 25880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Presto levántate, ciñe tus armas;",
+        "en el conflicto tendrás que luchar."
+      ],
+      "inicio_ms": 25880,
+      "fin_ms": 38780
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hijo del reino, ¿por qué tardas tanto,",
+        "cuando delante el premio se ve?"
+      ],
+      "inicio_ms": 38780,
+      "fin_ms": 50180
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Álzate, vístete, Cristo se acerca;",
+        "sal a su encuentro, recibe a tu Rey."
+      ],
+      "inicio_ms": 50180,
+      "fin_ms": 63080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "No sigas más tras placeres mundanos:",
+        "ves que su encanto pasando se va;"
+      ],
+      "inicio_ms": 63080,
+      "fin_ms": 74680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "rompe los lazos con que estás atado;",
+        "a Cristo acude, que te amparará."
+      ],
+      "inicio_ms": 74680,
+      "fin_ms": 87680
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Fija tu vista constante en el Cielo;",
+        "pasa la noche de tribulación;"
+      ],
+      "inicio_ms": 87680,
+      "fin_ms": 99080
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "sobre las cúspides ya rompe el alba;",
+        "¡hijo del reino, prorrumpe en canción!"
+      ],
+      "inicio_ms": 99080,
+      "fin_ms": 115600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 120268
+}

@@ -1,0 +1,81 @@
+{
+  "numero": 19,
+  "titulo": "Padre nuestro",
+  "audio": "himnos audio/019PadreNuestro.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Padre nuestro, Padre nuestro,",
+        "te alabamos porque eres",
+        "nuestro Padre."
+      ],
+      "inicio_ms": 15880,
+      "fin_ms": 29380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Elevamos nuestras mentes",
+        "como signo de amor.",
+        "Padre nuestro, Padre nuestro."
+      ],
+      "inicio_ms": 29380,
+      "fin_ms": 44080
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Jesucristo, Jesucristo,",
+        "gracias por tu muerte",
+        "cruenta en el Calvario."
+      ],
+      "inicio_ms": 44080,
+      "fin_ms": 57980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Elevamos nuestras voces",
+        "como signo de amor. Jesucristo, Jesucristo."
+      ],
+      "inicio_ms": 57980,
+      "fin_ms": 71380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Santo Espíritu, Santo Espíritu;",
+        "llena nuestros corazones plenamente.",
+        "Consagramos nuestras vidas"
+      ],
+      "inicio_ms": 71380,
+      "fin_ms": 88180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "como signo de amor.",
+        "Santo Espíritu, Santo Espíritu."
+      ],
+      "inicio_ms": 88180,
+      "fin_ms": 100700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 104908
+}

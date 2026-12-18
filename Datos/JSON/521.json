@@ -1,0 +1,143 @@
+{
+  "numero": 521,
+  "titulo": "Al Cristo ved",
+  "audio": "himnos audio/521AlCristoVed.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Al Cristo ved, de Dios el Hijo eterno;",
+        "ved al Señor, el grande Creador;"
+      ],
+      "inicio_ms": 20080,
+      "fin_ms": 36980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "todo abandona por vivir cual siervo,",
+        "del mal rodeado y presa del dolor."
+      ],
+      "inicio_ms": 36980,
+      "fin_ms": 54380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por ti todo esto",
+        "hizo Jesús;"
+      ],
+      "inicio_ms": 54380,
+      "fin_ms": 62980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿cómo respondes",
+        "a su divino amor?"
+      ],
+      "inicio_ms": 62980,
+      "fin_ms": 73280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En oración tu alma hoy derrama",
+        "ante su trono por el pecador;"
+      ],
+      "inicio_ms": 73280,
+      "fin_ms": 90380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "lleva la luz de su Palabra santa",
+        "a los que ignoran el divino amor."
+      ],
+      "inicio_ms": 90380,
+      "fin_ms": 108680
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por ti todo esto",
+        "hizo Jesús;"
+      ],
+      "inicio_ms": 108680,
+      "fin_ms": 116180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿cómo respondes",
+        "a su divino amor?"
+      ],
+      "inicio_ms": 116180,
+      "fin_ms": 126280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Consagra fiel tus bienes, mayordomo,",
+        "que del Señor manejas el caudal,"
+      ],
+      "inicio_ms": 126280,
+      "fin_ms": 143380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "para que puedan por el mundo todo",
+        "salvarse almas del poder del mal."
+      ],
+      "inicio_ms": 143380,
+      "fin_ms": 160680
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por ti todo esto",
+        "hizo Jesús;"
+      ],
+      "inicio_ms": 160680,
+      "fin_ms": 169080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿cómo respondes",
+        "a su divino amor?"
+      ],
+      "inicio_ms": 169080,
+      "fin_ms": 181600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 184738
+}

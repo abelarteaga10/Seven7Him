@@ -1,0 +1,147 @@
+{
+  "numero": 333,
+  "titulo": "Aunque en esta vida",
+  "audio": "himnos audio/333AunqueEnEstaVida.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Aunque en esta vida fáltenme riquezas,",
+        "sé que allá en la gloria tengo mi mansión."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Alma tan perdida entre las pobrezas,",
+        "de mi Jesucristo tuvo compasión."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar bello hogar",
+        "más allá del sol."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar, bello hogar",
+        "más allá del sol."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Así por el mundo yo voy caminando,",
+        "pruebas me rodean y hay tentación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Pero Jesucristo, que me está probando,",
+        "llevarame salvo hasta su mansión,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar bello hogar",
+        "más allá del sol."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar, bello hogar",
+        "más allá del sol."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cristo a cada raza del linaje humano",
+        "puede impartirle plena salvación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y una bella casa hecha por su mano",
+        "fue a prepararle a la santa Sion."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar bello hogar",
+        "más allá del sol."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Más allá del sol, más allá del sol,",
+        "yo tengo un hogar, hogar, bello hogar",
+        "más allá del sol."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

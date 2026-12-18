@@ -1,0 +1,99 @@
+{
+  "numero": 249,
+  "titulo": "Tal como soy",
+  "audio": "himnos audio/249TalComoSoy.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tal como soy de pecador,",
+        "sin otra fianza que tu amor,"
+      ],
+      "inicio_ms": 15080,
+      "fin_ms": 33780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "a tu llamado vengo a ti,",
+        "Cordero de Dios, heme aquí."
+      ],
+      "inicio_ms": 33780,
+      "fin_ms": 49080
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tal como soy, buscando paz,",
+        "en mi desgracia y mal tenaz,"
+      ],
+      "inicio_ms": 49080,
+      "fin_ms": 66180
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "combate rudo siento en mí",
+        "Cordero de Dios, heme aquí."
+      ],
+      "inicio_ms": 66180,
+      "fin_ms": 81580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tal como soy, con mi maldad,",
+        "miseria, pena y ceguedad,"
+      ],
+      "inicio_ms": 81580,
+      "fin_ms": 101780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "pues hay remedio pleno en ti,",
+        "Cordero de Dios, heme aquí."
+      ],
+      "inicio_ms": 101780,
+      "fin_ms": 115780
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Tal como soy, me aceptarás;",
+        "perdón y alivio me darás,"
+      ],
+      "inicio_ms": 115780,
+      "fin_ms": 136980
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "pues tu promesa ya creí,",
+        "Cordero de Dios, heme aquí."
+      ],
+      "inicio_ms": 136980,
+      "fin_ms": 162400
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 164833
+}

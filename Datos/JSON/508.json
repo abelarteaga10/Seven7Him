@@ -1,0 +1,143 @@
+{
+  "numero": 508,
+  "titulo": "Contendamos siempre por nuestra fe",
+  "audio": "himnos audio/508ContendamosSiemprePorNuestraFe.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Contendamos siempre por nuestra fe,",
+        "aunque ruja el mundo en derredor;"
+      ],
+      "inicio_ms": 32680,
+      "fin_ms": 43580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "nunca el tentador nos podrá vencer,",
+        "pues nos librará el Señor."
+      ],
+      "inicio_ms": 43580,
+      "fin_ms": 54080
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Si vencemos aquí, reinaremos allí,",
+        "en la gloria celestial;"
+      ],
+      "inicio_ms": 54080,
+      "fin_ms": 64980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "si llevamos la cruz por amor de Jesús,",
+        "la corona él nos dará."
+      ],
+      "inicio_ms": 64980,
+      "fin_ms": 79480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No seamos tibios de corazón,",
+        "ni dejemos nunca el primer amor;"
+      ],
+      "inicio_ms": 79480,
+      "fin_ms": 90280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "mantengamos firme la profesión",
+        "de la fe del Salvador."
+      ],
+      "inicio_ms": 90280,
+      "fin_ms": 100780
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Si vencemos aquí, reinaremos allí,",
+        "en la gloria celestial;"
+      ],
+      "inicio_ms": 100780,
+      "fin_ms": 111580
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "si llevamos la cruz por amor de Jesús,",
+        "la corona él nos dará."
+      ],
+      "inicio_ms": 111580,
+      "fin_ms": 124780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Procuremos todos la santidad,",
+        "sin la cual ninguno verá al Señor;"
+      ],
+      "inicio_ms": 124780,
+      "fin_ms": 135680
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "gozo, paz y eterna felicidad",
+        "Cristo da al vencedor."
+      ],
+      "inicio_ms": 135680,
+      "fin_ms": 145980
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Si vencemos aquí, reinaremos allí,",
+        "en la gloria celestial;"
+      ],
+      "inicio_ms": 145980,
+      "fin_ms": 157380
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "si llevamos la cruz por amor de Jesús,",
+        "la corona él nos dará."
+      ],
+      "inicio_ms": 157380,
+      "fin_ms": 173500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 175909
+}

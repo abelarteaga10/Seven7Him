@@ -1,0 +1,111 @@
+{
+  "numero": 60,
+  "titulo": "¡Santo! ¡Santo! ¡Santo! Tu gloria llena",
+  "audio": "himnos audio/060santosantosantoTuGloriaLlena.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Te bendecimos, te adoramos,",
+        "glorificamos tu nombre, oh Dios."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh, Rey del cielo, oye clemente",
+        "nuestra ferviente y humilde voz!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Santo! ¡Santo! ¡Santo!",
+        "Tu gloria llena cielo y tierra.",
+        "¡Hosanna, hosanna, gloria a Dios!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Perdona al hombre la falta impía;",
+        "mira a tu Hijo, mi Redentor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ferviente entonces el alma mía",
+        "pueda alabarte con todo amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Santo! ¡Santo! ¡Santo!",
+        "Tu gloria llena cielo y tierra.",
+        "¡Hosanna, hosanna, gloria a Dios!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dignos seamos de bendecirte,",
+        "limpias las almas de todo mal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cielos y tierra cantan tu nombre,",
+        "¡oh Dios, oh Padre, Rey celestial!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Santo! ¡Santo! ¡Santo!",
+        "Tu gloria llena cielo y tierra.",
+        "¡Hosanna, hosanna, gloria a Dios!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

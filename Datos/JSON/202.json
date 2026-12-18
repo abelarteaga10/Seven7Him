@@ -1,0 +1,99 @@
+{
+  "numero": 202,
+  "titulo": "Danos el fuego",
+  "audio": "himnos audio/202DanosElFuego.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Danos el fuego que ardió",
+        "en hombres tales cual Daniel,"
+      ],
+      "inicio_ms": 16580,
+      "fin_ms": 31780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que en rudas pruebas lo guardó",
+        "y lo mantuvo siempre fiel."
+      ],
+      "inicio_ms": 31780,
+      "fin_ms": 56380
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Danos la llama que animó",
+        "la fe potente de Abraham,"
+      ],
+      "inicio_ms": 56380,
+      "fin_ms": 69980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que a Pablo un gran valor le dio,",
+        "y amor profundo al joven Juan."
+      ],
+      "inicio_ms": 69980,
+      "fin_ms": 89680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Danos del cielo la virtud,",
+        "la que a Elías dio poder."
+      ],
+      "inicio_ms": 89680,
+      "fin_ms": 105080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Danos tu divinal salud,",
+        "tu fe y tu gracia a conocer."
+      ],
+      "inicio_ms": 105080,
+      "fin_ms": 128280
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Pronto en la nubes volverás;",
+        "necesitamos más fervor;"
+      ],
+      "inicio_ms": 128280,
+      "fin_ms": 143680
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y te imploramos además:",
+        "Danos tu Espíritu, Señor."
+      ],
+      "inicio_ms": 143680,
+      "fin_ms": 163700
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 165878
+}

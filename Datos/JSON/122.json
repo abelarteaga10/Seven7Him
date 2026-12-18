@@ -1,0 +1,116 @@
+{
+  "numero": 122,
+  "titulo": "Divino pastor",
+  "audio": "himnos audio/122DivinoPastor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Divino Pastor, yo sé de tu amor;",
+        "vagaste en la noche por mí.",
+        "El mundo es hostil. prefiero el redil."
+      ],
+      "inicio_ms": 12880,
+      "fin_ms": 32080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Pastor, yo te seguiré.",
+        "Tu luz resplandece en mi senda aquí;",
+        "tu gloria hasta cuando regreses por mí."
+      ],
+      "inicio_ms": 32080,
+      "fin_ms": 51980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En pastos de paz, por valles de amor,",
+        "Pastor, yo te seguiré."
+      ],
+      "inicio_ms": 51980,
+      "fin_ms": 64680
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Divino Pastor, yo sé de tu amor;",
+        "subiste al Calvario por mí.",
+        "La gracia y la Ley contemplo con fe;"
+      ],
+      "inicio_ms": 64680,
+      "fin_ms": 83580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "se unieron en cruenta cruz.",
+        "La vida tú diste en rescate por mí,",
+        "angustia sufriste por darme perdón."
+      ],
+      "inicio_ms": 83580,
+      "fin_ms": 103480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Atrás dejaré el mundo tan vil;",
+        "Pastor, yo te seguiré."
+      ],
+      "inicio_ms": 103480,
+      "fin_ms": 115680
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Divino Pastor, yo sé de tu amor.",
+        "\"Oh, sígueme\", dice tu voz.",
+        "Yo quiero vivir tu santa verdad,"
+      ],
+      "inicio_ms": 115680,
+      "fin_ms": 134880
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "alumbra mi senda aquí.",
+        "Cuán grande es tu amor por tu tierno redil,",
+        "a aguas tranquilas nos conducirás."
+      ],
+      "inicio_ms": 134880,
+      "fin_ms": 154280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Un solo redil y un solo Señor,",
+        "Pastor, yo te seguiré."
+      ],
+      "inicio_ms": 154280,
+      "fin_ms": 171600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 173662
+}

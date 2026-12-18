@@ -1,0 +1,143 @@
+{
+  "numero": 15,
+  "titulo": "Loámoste, ¡oh Dios!",
+  "audio": "himnos audio/015LomosteohDios.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Loámoste, ¡Oh Dios!,",
+        "con alegre canción,"
+      ],
+      "inicio_ms": 10380,
+      "fin_ms": 17180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "porque en Cristo tu Hijo",
+        "nos diste perdón."
+      ],
+      "inicio_ms": 17180,
+      "fin_ms": 25080
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Aleluya! Te alabamos.",
+        "¡Cuán grande es tu amor!"
+      ],
+      "inicio_ms": 25080,
+      "fin_ms": 32180
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Aleluya! Te adoramos,",
+        "bendito Señor."
+      ],
+      "inicio_ms": 32180,
+      "fin_ms": 40880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "A ti, oh Señor,",
+        "que tu trono de luz"
+      ],
+      "inicio_ms": 40880,
+      "fin_ms": 47980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "has dejado por darnos",
+        "perdón en la cruz."
+      ],
+      "inicio_ms": 47980,
+      "fin_ms": 55280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Aleluya! Te alabamos.",
+        "¡Cuán grande es tu amor!"
+      ],
+      "inicio_ms": 55280,
+      "fin_ms": 62380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Aleluya! Te adoramos,",
+        "bendito Señor."
+      ],
+      "inicio_ms": 62380,
+      "fin_ms": 73180
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Te damos loor,",
+        "santo Consolador,"
+      ],
+      "inicio_ms": 73180,
+      "fin_ms": 80980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "que nos llenas de gozo",
+        "y santo valor."
+      ],
+      "inicio_ms": 80980,
+      "fin_ms": 87580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Aleluya! Te alabamos.",
+        "¡Cuán grande es tu amor!"
+      ],
+      "inicio_ms": 87580,
+      "fin_ms": 95380
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Aleluya! Te adoramos,",
+        "bendito Señor."
+      ],
+      "inicio_ms": 95380,
+      "fin_ms": 106500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 109558
+}

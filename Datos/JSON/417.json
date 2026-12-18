@@ -1,0 +1,107 @@
+{
+  "numero": 417,
+  "titulo": "Dame la fe de mi Jesús",
+  "audio": "himnos audio/417DameLaFeDeMiJess.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dame la fe de mi Jesús,",
+        "es mi oración, oh buen Señor:",
+        "la fe que al alma da la paz,"
+      ],
+      "inicio_ms": 17380,
+      "fin_ms": 36680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "la fe que salva de temor;",
+        "fe de los santos galardón,",
+        "gloriosa fe de salvación."
+      ],
+      "inicio_ms": 36680,
+      "fin_ms": 59080
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Dame la fe que trae poder,",
+        "que a los demonios da terror;",
+        "que fieras no podrán vencer,"
+      ],
+      "inicio_ms": 59080,
+      "fin_ms": 78880
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "ni dominarla el opresor;",
+        "fe de los santos galardón,",
+        "gloriosa fe de salvación."
+      ],
+      "inicio_ms": 78880,
+      "fin_ms": 101380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dame la fe que vencerá,",
+        "bendita fe de mi Jesús.",
+        "Dame la fe que fijará"
+      ],
+      "inicio_ms": 101380,
+      "fin_ms": 120080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "mi vista en su divina cruz;",
+        "fe de los santos galardón,",
+        "gloriosa fe de salvación."
+      ],
+      "inicio_ms": 120080,
+      "fin_ms": 140080
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Dame la fe que da el valor,",
+        "que ayuda al débil a triunfar,",
+        "que todo sufre con amor"
+      ],
+      "inicio_ms": 140080,
+      "fin_ms": 161480
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y puede en el dolor cantar;",
+        "fe de los santos galardón,",
+        "gloriosa fe de salvación."
+      ],
+      "inicio_ms": 161480,
+      "fin_ms": 186000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 189179
+}

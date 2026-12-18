@@ -1,0 +1,97 @@
+{
+  "numero": 67,
+  "titulo": "¡Señor, yo te conozco!",
+  "audio": "himnos audio/067seorYoTeConozco.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Señor, yo te conozco! La noche azul, serena,",
+        "me dice desde lejos: \"Tu Dios se esconde allí\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Pero la noche oscura, la de nublados llena,",
+        "me dice más pujante: \"Tu Dios se acerca a ti\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Te acercas, sí; conozco las orlas de tu manto",
+        "en esa ardiente nube con que ceñido estás;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "el resplandor conozco de tu semblante santo",
+        "cuando al cruzar el éter, relampagueando vas."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Conozco de tus pasos las invisibles huellas",
+        "del repentino trueno en el crujiente son;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "las chispas de tu carro conozco en las centellas,",
+        "tu aliento en el rugido del rápido aquilón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¡Señor!, yo te conozco; mi corazón te adora;",
+        "mi espíritu de hinojos ante tus pies está;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "pero mi lengua calla, porque mi mente ignora",
+        "los cánticos que llegan al grande Jehová."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

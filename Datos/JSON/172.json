@@ -1,0 +1,187 @@
+{
+  "numero": 172,
+  "titulo": "Promesa dulce",
+  "audio": "himnos audio/172PromesaDulce.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Promesa dulce: \"Yo vendré,",
+        "y a los que sufren salvaré\"."
+      ],
+      "inicio_ms": 21080,
+      "fin_ms": 31580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Responde mi alma: \"Presto ven;",
+        "ansioso esperaré\"."
+      ],
+      "inicio_ms": 31580,
+      "fin_ms": 42180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Ven, Señor, mi Redentor!",
+        "¡Ven, Señor, mi Redentor!"
+      ],
+      "inicio_ms": 42180,
+      "fin_ms": 52080
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Responde mi alma: \"¡Presto ven,",
+        "Señor, mi Redentor!\""
+      ],
+      "inicio_ms": 52080,
+      "fin_ms": 63380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Los santos vuelven a vivir,",
+        "al cielo todos subirán;"
+      ],
+      "inicio_ms": 63380,
+      "fin_ms": 73080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y en tierra atado años mil",
+        "ha de quedar Satán."
+      ],
+      "inicio_ms": 73080,
+      "fin_ms": 84980
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Ven, Señor, mi Redentor!",
+        "¡Ven, Señor, mi Redentor!"
+      ],
+      "inicio_ms": 84980,
+      "fin_ms": 94280
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Responde mi alma: \"¡Presto ven,",
+        "Señor, mi Redentor!\""
+      ],
+      "inicio_ms": 94280,
+      "fin_ms": 105480
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Desciende entonces la ciudad,",
+        "los malos levantados son"
+      ],
+      "inicio_ms": 105480,
+      "fin_ms": 115380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "a oír el fallo de su Juez:",
+        "\"Eterna perdición\"."
+      ],
+      "inicio_ms": 115380,
+      "fin_ms": 127080
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Ven, Señor, mi Redentor!",
+        "¡Ven, Señor, mi Redentor!"
+      ],
+      "inicio_ms": 127080,
+      "fin_ms": 136380
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Responde mi alma: \"¡Presto ven,",
+        "Señor, mi Redentor!\""
+      ],
+      "inicio_ms": 136380,
+      "fin_ms": 147680
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "El nuevo Edén florecerá",
+        "en hermosura celestial;"
+      ],
+      "inicio_ms": 147680,
+      "fin_ms": 158380
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "jamás la muerte turbará",
+        "la playa inmortal."
+      ],
+      "inicio_ms": 158380,
+      "fin_ms": 168680
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Ven, Señor, mi Redentor!",
+        "¡Ven, Señor, mi Redentor!"
+      ],
+      "inicio_ms": 168680,
+      "fin_ms": 179380
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Responde mi alma: \"¡Presto ven,",
+        "Señor, mi Redentor!\""
+      ],
+      "inicio_ms": 179380,
+      "fin_ms": 193500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 195918
+}

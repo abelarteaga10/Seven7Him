@@ -1,0 +1,75 @@
+{
+  "numero": 88,
+  "titulo": "Oh, aldehuela de Belén",
+  "audio": "himnos audio/088OhAldehuelaDeBeln.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oh, aldehuela de Belén, afortunada tú,",
+        "pues en tus campos brilla hoy la sempiterna luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "El Hijo tan deseado con santa expectación,",
+        "el anunciado Salvador, en ti, Belén, nació."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Calladamente Dios nos da su incomparable don;",
+        "así también impartirá sus bendiciones hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ningún oído, acaso, perciba su venir;",
+        "mas el de humilde corazón lo habrá de recibir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Oh, santo Niño de Belén, desciende con tu paz;",
+        "en nuestras almas nace hoy, limpiando todo mal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Los ángeles del cielo te anuncian al nacer:",
+        "¡Ven con nosotros a morar, oh Cristo, Emanuel!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

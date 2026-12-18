@@ -1,0 +1,158 @@
+{
+  "numero": 209,
+  "titulo": "La Biblia nos habla de Cristo",
+  "audio": "himnos audio/209LaBibliaNosHablaDeCristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [
+    "Coro muy largo: revisar legibilidad"
+  ],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "La Biblia nos habla de Cristo",
+        "y de su muerte en la cruz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Su santa Palabra ha dicho",
+        "que él pronto vuelve en luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Te hallas listo a encontrar al Señor?",
+        "¿Lo haces todo con fe, con amor?",
+        "¿Has peleado por fe la batalla del bien?",
+        "¿Pueden otros a Cristo en ti ver?",
+        "¿Eres fiel por doquiera que vas?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Puedes tú contemplarlo en su faz",
+        "y triunfante decir:",
+        "\"Este es mi Dios\"?",
+        "¿Puedes tú encontrar al Señor?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No anheles el bien de esta vida,",
+        "pues ella se pasará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Entrégate a él sin medida,",
+        "que hoy llamando está."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Te hallas listo a encontrar al Señor?",
+        "¿Lo haces todo con fe, con amor?",
+        "¿Has peleado por fe la batalla del bien?",
+        "¿Pueden otros a Cristo en ti ver?",
+        "¿Eres fiel por doquiera que vas?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Puedes tú contemplarlo en su faz",
+        "y triunfante decir:",
+        "\"Este es mi Dios\"?",
+        "¿Puedes tú encontrar al Señor?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "No dejes que pase más tiempo",
+        "sin entregarte a Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Alístate, pues el Maestro",
+        "muy pronto vuelve en luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Te hallas listo a encontrar al Señor?",
+        "¿Lo haces todo con fe, con amor?",
+        "¿Has peleado por fe la batalla del bien?",
+        "¿Pueden otros a Cristo en ti ver?",
+        "¿Eres fiel por doquiera que vas?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Puedes tú contemplarlo en su faz",
+        "y triunfante decir:",
+        "\"Este es mi Dios\"?",
+        "¿Puedes tú encontrar al Señor?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

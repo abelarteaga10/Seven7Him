@@ -1,0 +1,153 @@
+{
+  "numero": 274,
+  "titulo": "¿Qué te daré, Maestro?",
+  "audio": "himnos audio/274quTeDarMaestro.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Qué te daré, Maestro?",
+        "Moriste tú por mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Menos daré de lo que me das",
+        "o todo te entregaré?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mi Salvador Jesús,",
+        "te diste tú por mí.",
+        "Tu hogar dejaste allá",
+        "para morir aquí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Qué te daré, Maestro?",
+        "te diste tú por mí.",
+        "No la mitad, mas todo mi ser,",
+        "entregaré a ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Qué te daré, Maestro?",
+        "Me redimiste tú."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Poco es mi don, mas lo entregaré,",
+        "Señor, bajo tu control."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mi Salvador Jesús,",
+        "te diste tú por mí.",
+        "Tu hogar dejaste allá",
+        "para morir aquí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Qué te daré, Maestro?",
+        "te diste tú por mí.",
+        "No la mitad, mas todo mi ser,",
+        "entregaré a ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¿Qué te daré, Maestro?",
+        "Mi gran benefactor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Todo mi tiempo y bienes daré,",
+        "a ti pertenecerán."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mi Salvador Jesús,",
+        "te diste tú por mí.",
+        "Tu hogar dejaste allá",
+        "para morir aquí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Qué te daré, Maestro?",
+        "te diste tú por mí.",
+        "No la mitad, mas todo mi ser,",
+        "entregaré a ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

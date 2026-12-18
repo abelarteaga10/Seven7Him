@@ -1,0 +1,98 @@
+{
+  "numero": 2,
+  "titulo": "Da gloria al Señor",
+  "audio": "himnos audio/002DaGloriaAlSeor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Da gloria al Señor, de rodillas adórale",
+        "en la hermosura de su santidad,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "tu plena obediencia cual oro ofreciéndole",
+        "con el incienso de grata humildad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "La carga del mal deposita hoy a sus pies,",
+        "la llevará sobre su corazón;",
+        "tus penas te quitará,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "limpiando tus lágrimas,",
+        "guiando tus pies a mayor bendición."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En sus santos atrios adonde convídate,",
+        "aunque eres pobre no temas entrar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "la firme, constante fe y el puro, sencillo amor:",
+        "tales ofrendas pon sobre el altar"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Y cuando tus dones le entregues a tu Señor,",
+        "por su Hijo amado los aceptará;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y tras noche lúgubre habrá aurora espléndida:",
+        "gozo, alegría y paz te dará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

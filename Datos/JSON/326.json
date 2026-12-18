@@ -1,0 +1,187 @@
+{
+  "numero": 326,
+  "titulo": "Un día yo he de faltar",
+  "audio": "himnos audio/326UnDaYoHeDeFaltar.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Un día yo he de faltar",
+        "de mi lugar en esta grey;"
+      ],
+      "inicio_ms": 11980,
+      "fin_ms": 22580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "mas ¡oh, qué gozo al despertar",
+        "en el palacio de mi Rey!"
+      ],
+      "inicio_ms": 22580,
+      "fin_ms": 33080
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Y cara a cara le veré,",
+        "y viviré con él allí,"
+      ],
+      "inicio_ms": 33080,
+      "fin_ms": 43280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y para siempre cantaré:",
+        "\"Salvado por su gracia fui\"."
+      ],
+      "inicio_ms": 43280,
+      "fin_ms": 55180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Un día a mí la muerte atroz",
+        "vendrá, mas cuándo, no lo sé;"
+      ],
+      "inicio_ms": 55180,
+      "fin_ms": 65780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "solo esto sé, que con mi Dios",
+        "un sitio yo feliz tendré."
+      ],
+      "inicio_ms": 65780,
+      "fin_ms": 75980
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Y cara a cara le veré,",
+        "y viviré con él allí,"
+      ],
+      "inicio_ms": 75980,
+      "fin_ms": 86580
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y para siempre cantaré:",
+        "\"Salvado por su gracia fui\"."
+      ],
+      "inicio_ms": 86580,
+      "fin_ms": 98480
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Un día yo, tal como el sol,",
+        "mi ocaso y fin tendré también;"
+      ],
+      "inicio_ms": 98480,
+      "fin_ms": 109080
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "mas cuando venga el Salvador,",
+        "su voz dirá: \"Ven, hijo, ven\"."
+      ],
+      "inicio_ms": 109080,
+      "fin_ms": 119380
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Y cara a cara le veré,",
+        "y viviré con él allí,"
+      ],
+      "inicio_ms": 119380,
+      "fin_ms": 129780
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y para siempre cantaré:",
+        "\"Salvado por su gracia fui\"."
+      ],
+      "inicio_ms": 129780,
+      "fin_ms": 141780
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "El día fausto aguardo yo,",
+        "y sé que pronto llegará;"
+      ],
+      "inicio_ms": 141780,
+      "fin_ms": 152180
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "vendrá en su gloria mi Señor",
+        "y a su mansión me llevará."
+      ],
+      "inicio_ms": 152180,
+      "fin_ms": 162480
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Y cara a cara le veré,",
+        "y viviré con él allí,"
+      ],
+      "inicio_ms": 162480,
+      "fin_ms": 172980
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y para siempre cantaré:",
+        "\"Salvado por su gracia fui\"."
+      ],
+      "inicio_ms": 172980,
+      "fin_ms": 185900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 188761
+}

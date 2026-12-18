@@ -1,0 +1,107 @@
+{
+  "numero": 416,
+  "titulo": "¡Oh!, tenga yo la ardiente fe",
+  "audio": "himnos audio/416ohTengaYoLaArdienteFe.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh!, tenga yo la ardiente fe",
+        "que ante enemigos mil",
+        "no temblará ni aun cuando esté,"
+      ],
+      "inicio_ms": 9580,
+      "fin_ms": 25180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "ni aun cuando esté",
+        "en la miseria vil,",
+        "en la miseria vil."
+      ],
+      "inicio_ms": 25180,
+      "fin_ms": 40480
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tal fe, que no se quejará",
+        "ni bajo corrección,",
+        "en hora amarga afirmará,"
+      ],
+      "inicio_ms": 40480,
+      "fin_ms": 55980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "afirmará",
+        "en Dios el corazón,",
+        "en Dios el corazón."
+      ],
+      "inicio_ms": 55980,
+      "fin_ms": 71180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Refulge más si hay tempestad",
+        "rugiendo en derredor,",
+        "y cruzará la oscuridad,"
+      ],
+      "inicio_ms": 71180,
+      "fin_ms": 84980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "la oscuridad",
+        "sin dudas ni temor,",
+        "sin dudas ni temor."
+      ],
+      "inicio_ms": 84980,
+      "fin_ms": 102180
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Oh, dame a mí, Señor, tal fe,",
+        "y, venga bien o mal,",
+        "estando aquí gustar podré,"
+      ],
+      "inicio_ms": 102180,
+      "fin_ms": 117680
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "gustar podré",
+        "la dicha celestial,",
+        "la dicha celestial."
+      ],
+      "inicio_ms": 117680,
+      "fin_ms": 134100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 136620
+}

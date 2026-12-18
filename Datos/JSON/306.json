@@ -1,0 +1,187 @@
+{
+  "numero": 306,
+  "titulo": "Llegó Jesús",
+  "audio": "himnos audio/306LlegJess.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Muy solitario, junto al sendero,",
+        "un pobre ciego mendigaba pan;"
+      ],
+      "inicio_ms": 13780,
+      "fin_ms": 26080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "iba sin rumbo a tientas, en tinieblas.",
+        "Llegó Jesús, y al ciego vista dio."
+      ],
+      "inicio_ms": 26080,
+      "fin_ms": 38380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Llegó Jesús, y huyó el enemigo;",
+        "llegó Jesús, el llanto a enjugar;"
+      ],
+      "inicio_ms": 38380,
+      "fin_ms": 50880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "se irán las sombras y entrará su gloria",
+        "si a Jesús entrada quieres dar."
+      ],
+      "inicio_ms": 50880,
+      "fin_ms": 64280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Atormentado por el enemigo",
+        "entre las tumbas iba un hombre vil;"
+      ],
+      "inicio_ms": 64280,
+      "fin_ms": 76680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "su cuerpo el templo era del demonio.",
+        "Llegó Jesús, y al diablo derrotó."
+      ],
+      "inicio_ms": 76680,
+      "fin_ms": 88980
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Llegó Jesús, y huyó el enemigo;",
+        "llegó Jesús, el llanto a enjugar;"
+      ],
+      "inicio_ms": 88980,
+      "fin_ms": 101480
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "se irán las sombras y entrará su gloria",
+        "si a Jesús entrada quieres dar."
+      ],
+      "inicio_ms": 101480,
+      "fin_ms": 114580
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "\"Inmundo soy\", clamaba el leproso;",
+        "el sordomudo no podía hablar;"
+      ],
+      "inicio_ms": 114580,
+      "fin_ms": 126980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "la fiebre alzó la víctima en sus garras.",
+        "Llegó Jesús, la raza a libertar."
+      ],
+      "inicio_ms": 126980,
+      "fin_ms": 139380
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Llegó Jesús, y huyó el enemigo;",
+        "llegó Jesús, el llanto a enjugar;"
+      ],
+      "inicio_ms": 139380,
+      "fin_ms": 151780
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "se irán las sombras y entrará su gloria",
+        "si a Jesús entrada quieres dar."
+      ],
+      "inicio_ms": 151780,
+      "fin_ms": 164680
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Así los hombres de hoy son incapaces",
+        "de dominar sus vicios, su temor;"
+      ],
+      "inicio_ms": 164680,
+      "fin_ms": 176980
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "el corazón lo tienen quebrantado.",
+        "Jesús les brinda el bálsamo de amor."
+      ],
+      "inicio_ms": 176980,
+      "fin_ms": 189780
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Llegó Jesús, y huyó el enemigo;",
+        "llegó Jesús, el llanto a enjugar;"
+      ],
+      "inicio_ms": 189780,
+      "fin_ms": 201980
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "se irán las sombras y entrará su gloria",
+        "si a Jesús entrada quieres dar."
+      ],
+      "inicio_ms": 201980,
+      "fin_ms": 216500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 218697
+}

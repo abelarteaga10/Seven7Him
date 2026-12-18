@@ -1,0 +1,143 @@
+{
+  "numero": 147,
+  "titulo": "A Dios sea gloria",
+  "audio": "himnos audio/147ADiosSeaGloria.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A Dios sea gloria, es el Creador,",
+        "y amó tanto al mundo que a su Hijo dio,"
+      ],
+      "inicio_ms": 18080,
+      "fin_ms": 33480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "quien puso su vida muriendo en la cruz",
+        "y abrió los portales de gloria y luz."
+      ],
+      "inicio_ms": 33480,
+      "fin_ms": 49280
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Exaltad a Jesús! Es el Rey y Señor.",
+        "¡Alabad a Jesús! Es el buen Salvador."
+      ],
+      "inicio_ms": 49280,
+      "fin_ms": 64380
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Load sobre todos su nombre inmortal.",
+        "Él salva a sus hijos del yugo del mal."
+      ],
+      "inicio_ms": 64380,
+      "fin_ms": 80280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cantad a su gloria, pues Hijo es de Dios.",
+        "Su amor inefable a todos nos dio."
+      ],
+      "inicio_ms": 80280,
+      "fin_ms": 95380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Contad hoy la historia de la redención;",
+        "que todos los pueblos entonen canción."
+      ],
+      "inicio_ms": 95380,
+      "fin_ms": 111480
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Exaltad a Jesús! Es el Rey y Señor.",
+        "¡Alabad a Jesús! Es el buen Salvador."
+      ],
+      "inicio_ms": 111480,
+      "fin_ms": 127080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Load sobre todos su nombre inmortal.",
+        "Él salva a sus hijos del yugo del mal."
+      ],
+      "inicio_ms": 127080,
+      "fin_ms": 143580
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Ya sea en el canto o en dulce oración,",
+        "load al sublime y fiel Redentor."
+      ],
+      "inicio_ms": 143580,
+      "fin_ms": 160280
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Que joven y anciano proclamen su amor;",
+        "que sordos y mudos le rindan loor."
+      ],
+      "inicio_ms": 160280,
+      "fin_ms": 176280
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Exaltad a Jesús! Es el Rey y Señor.",
+        "¡Alabad a Jesús! Es el buen Salvador."
+      ],
+      "inicio_ms": 176280,
+      "fin_ms": 192180
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Load sobre todos su nombre inmortal.",
+        "Él salva a sus hijos del yugo del mal."
+      ],
+      "inicio_ms": 192180,
+      "fin_ms": 217200
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 220317
+}

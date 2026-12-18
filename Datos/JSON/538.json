@@ -1,0 +1,77 @@
+{
+  "numero": 538,
+  "titulo": "Hoy es día de reposo",
+  "audio": "himnos audio/538HoyEsDaDeReposo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hoy es día de reposo, día santo de solaz;",
+        "es el día venturoso que nos trae dulce paz."
+      ],
+      "inicio_ms": 11080,
+      "fin_ms": 32580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Es el día señalado con el sello del amor;",
+        "nuestro Dios lo ha designado: es el día del Señor."
+      ],
+      "inicio_ms": 32580,
+      "fin_ms": 53980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hoy cantamos de alegría al Autor del santo don,",
+        "que nos da el festivo día y se goza en el perdón."
+      ],
+      "inicio_ms": 53980,
+      "fin_ms": 75380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Aceptemos, pues, con gusto el descanso semanal,",
+        "esperando el día augusto del reposo celestial."
+      ],
+      "inicio_ms": 75380,
+      "fin_ms": 97080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Los que a ti nos acercamos por Jesús, Dios de verdad,",
+        "hoy alegres proclamamos tu justicia y tu bondad."
+      ],
+      "inicio_ms": 97080,
+      "fin_ms": 117280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En los fastos de la historia siempre se celebrará",
+        "este día, y su memoria por los siglos durará."
+      ],
+      "inicio_ms": 117280,
+      "fin_ms": 140400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 143151
+}

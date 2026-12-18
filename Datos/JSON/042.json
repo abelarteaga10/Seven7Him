@@ -1,0 +1,34 @@
+{
+  "numero": 42,
+  "titulo": "Queda, Señor",
+  "audio": "himnos audio/042QuedaSeor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Queda, Señor, en este corazón;",
+        "dame tu paz y lléname de amor;",
+        "que tu influencia permanezca en mí;"
+      ],
+      "inicio_ms": 16680,
+      "fin_ms": 49480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "viva por siempre con tu bendición.",
+        "Amén."
+      ],
+      "inicio_ms": 49480,
+      "fin_ms": 63600
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 65933
+}

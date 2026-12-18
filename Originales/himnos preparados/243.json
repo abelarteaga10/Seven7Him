@@ -1,0 +1,101 @@
+{
+  "numero": 243,
+  "titulo": "Entrego todo a Cristo",
+  "audio": "himnos audio/243EntregoTodoACristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Todo mi vil pecado",
+        "dejo ante mi Jesús;",
+        "él lleva toda carga,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "liberación me da,",
+        "liberación me da."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mis culpas traigo a Cristo,",
+        "vengo a lavar mi mal;",
+        "en su preciosa sangre,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "cual nieve quedará,",
+        "cual nieve quedará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Le entrego mi miseria,",
+        "su plenitud me da;",
+        "él sana mi alma enferma,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y redención me da,",
+        "y redención me da."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Yo quiero ser cual Cristo,",
+        "con humildad vivir;",
+        "yo anhelo estar con Cristo,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "siempre vivir con él.",
+        "siempre vivir con él."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

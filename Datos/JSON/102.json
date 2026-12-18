@@ -1,0 +1,143 @@
+{
+  "numero": 102,
+  "titulo": "Cordero de Dios",
+  "audio": "himnos audio/102CorderoDeDios.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hijo de Dios, eterno Rey;",
+        "desde su trono descendió"
+      ],
+      "inicio_ms": 14580,
+      "fin_ms": 27080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "para pisar un suelo vil",
+        "y cual Cordero perecer."
+      ],
+      "inicio_ms": 27080,
+      "fin_ms": 39280
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, Salvador! ¡Mi Salvador!",
+        "Cordero santo de mi Dios."
+      ],
+      "inicio_ms": 39280,
+      "fin_ms": 51280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Quien me lavó de mi maldad",
+        "es el Cordero, mi Señor."
+      ],
+      "inicio_ms": 51280,
+      "fin_ms": 64780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En una cruz, clavado fue",
+        "por una turba infame y cruel."
+      ],
+      "inicio_ms": 64780,
+      "fin_ms": 77280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Sacrificaron sin piedad",
+        "a mi Jesús, Cordero fiel."
+      ],
+      "inicio_ms": 77280,
+      "fin_ms": 90080
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, Salvador! ¡Mi Salvador!",
+        "Cordero santo de mi Dios."
+      ],
+      "inicio_ms": 90080,
+      "fin_ms": 101180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Quien me lavó de mi maldad",
+        "es el Cordero, mi Señor."
+      ],
+      "inicio_ms": 101180,
+      "fin_ms": 114780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Yo, mi Jesús, soy pecador;",
+        "pero tu gracia me salvó."
+      ],
+      "inicio_ms": 114780,
+      "fin_ms": 126980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "De hoy en más te seguiré;",
+        "soy tu cordero, mi Señor."
+      ],
+      "inicio_ms": 126980,
+      "fin_ms": 139280
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, Salvador! ¡Mi Salvador!",
+        "Cordero santo de mi Dios."
+      ],
+      "inicio_ms": 139280,
+      "fin_ms": 151380
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Quien me lavó de mi maldad",
+        "es el Cordero, mi Señor."
+      ],
+      "inicio_ms": 151380,
+      "fin_ms": 167700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 170162
+}

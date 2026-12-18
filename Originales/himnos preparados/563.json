@@ -1,0 +1,75 @@
+{
+  "numero": 563,
+  "titulo": "Escuchad, Jesús nos dice",
+  "audio": "himnos audio/563EscuchadJessNosDice.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Escuchad, Jesús nos dice: \"¿Quiénes van a trabajar?",
+        "Campos blancos hoy aguardan que los vayan a segar\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Él nos llama, cariñoso, nos constriñe con su amor.",
+        "¿Quién responde a su llamada: \"Heme aquí, voy yo, Señor\"?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si por tierras o por mares no pudieres transitar,",
+        "puedes encontrar hambrientos en tu puerta que auxiliar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si careces de riquezas, lo que dio la viuda da;",
+        "pues si por Jesús lo dieres, él te recompensará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Si como elocuente apóstol no pudieres predicar,",
+        "puedes de Jesús decirles cuánto al hombre supo amar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Si no logras que sus culpas reconozca el pecador,",
+        "conducir los niños puedes al benigno Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

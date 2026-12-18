@@ -1,0 +1,77 @@
+{
+  "numero": 260,
+  "titulo": "Junto a la cruz de Cristo",
+  "audio": "himnos audio/260JuntoALaCruzDeCristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Junto a la cruz de Cristo anhelo siempre estar,",
+        "refugio y sombra en la Roca puedo encontrar."
+      ],
+      "inicio_ms": 12480,
+      "fin_ms": 33980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En medio del desierto aquí, allí encuentro hogar",
+        "do del calor y del trajín yo puedo descansar."
+      ],
+      "inicio_ms": 33980,
+      "fin_ms": 56880
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Bendita cruz de Cristo, a veces veo en ti",
+        "la misma forma en fiel visión del que sufrió por mí;"
+      ],
+      "inicio_ms": 56880,
+      "fin_ms": 78180
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "hoy mi contrito corazón confiesa la verdad",
+        "de tu asombrosa redención y de mi indignidad."
+      ],
+      "inicio_ms": 78180,
+      "fin_ms": 101480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Oh, Cristo, en ti he hallado completa y dulce paz;",
+        "no busco bendición mayor que la de ver tu faz;"
+      ],
+      "inicio_ms": 101480,
+      "fin_ms": 123080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "sin atractivo el mundo está, pues ando en tu luz;",
+        "avergonzado de mi mal, mi gloria es ya la cruz."
+      ],
+      "inicio_ms": 123080,
+      "fin_ms": 147400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 149211
+}

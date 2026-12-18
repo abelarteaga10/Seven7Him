@@ -1,0 +1,141 @@
+{
+  "numero": 339,
+  "titulo": "A veces oigo un himno",
+  "audio": "himnos audio/339AVecesOigoUnHimno.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A veces oigo un himno cual yo jamás oí:",
+        "es cántico divino, igual no conocí;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "es santa melodía que expresa tierno amor;",
+        "es célica armonía que exalta al Creador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, música divina!",
+        "¡Oh, canto del Edén!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es eco de la bella,",
+        "feliz Jerusalén."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Qué dulce paz yo gozo oyendo un canto tal!",
+        "El mundo tenebroso olvido y todo mal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Más dulce que las voces del viento y del mar",
+        "es el cantar que llega del trono celestial."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, música divina!",
+        "¡Oh, canto del Edén!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es eco de la bella,",
+        "feliz Jerusalén."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "El cántico sublime cual sueño llega a mí;",
+        "paréceme su ritmo cual brisas del jardín."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Dichoso pensamiento!: Salvado yo seré,",
+        "y con los redimidos el himno entonaré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, música divina!",
+        "¡Oh, canto del Edén!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es eco de la bella,",
+        "feliz Jerusalén."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

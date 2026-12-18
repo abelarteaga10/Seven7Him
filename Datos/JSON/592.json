@@ -1,0 +1,77 @@
+{
+  "numero": 592,
+  "titulo": "Si Dios está, ¡feliz hogar!",
+  "audio": "himnos audio/592SiDiosEstfelizHogar.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Si Dios está, ¡feliz hogar!",
+        "Su gran amor nos da."
+      ],
+      "inicio_ms": 15980,
+      "fin_ms": 32080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Un solo anhelo allí habrá:",
+        "la dicha celestial."
+      ],
+      "inicio_ms": 32080,
+      "fin_ms": 48680
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si Cristo está, ¡feliz hogar!",
+        "Los niños cantarán"
+      ],
+      "inicio_ms": 48680,
+      "fin_ms": 64780
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y los adultos hablarán",
+        "del Nombre sin igual."
+      ],
+      "inicio_ms": 64780,
+      "fin_ms": 81580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Pido, Señor, tu bendición",
+        "sobre mi humilde hogar,"
+      ],
+      "inicio_ms": 81580,
+      "fin_ms": 97780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "para que reine tu amor",
+        "hasta la eternidad."
+      ],
+      "inicio_ms": 97780,
+      "fin_ms": 115900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 117603
+}

@@ -1,0 +1,147 @@
+{
+  "numero": 477,
+  "titulo": "Los que aman al Señor",
+  "audio": "himnos audio/477LosQueAmanAlSeor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Los que aman al Señor",
+        "eleven su canción,",
+        "que en dulces notas de loor,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que en dulces notas de loor,",
+        "ascienda a su mansión,",
+        "ascienda a su mansión."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A Sion caminamos,",
+        "nuestra ciudad tan gloriosa;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "marchando todos cantamos",
+        "de Dios y la bella mansión."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Unida está, oh Dios,",
+        "tu fiel y amada grey;",
+        "y cantan todos a una voz,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y cantan todos a una voz,",
+        "los hijos del gran Rey,",
+        "los hijos del gran Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A Sion caminamos,",
+        "nuestra ciudad tan gloriosa;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "marchando todos cantamos",
+        "de Dios y la bella mansión."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cantemos con fervor,",
+        "dejemos el pesar,",
+        "marchemos libres de temor,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "marchemos libres de temor,",
+        "al más feliz hogar,",
+        "al más feliz hogar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A Sion caminamos,",
+        "nuestra ciudad tan gloriosa;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "marchando todos cantamos",
+        "de Dios y la bella mansión."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

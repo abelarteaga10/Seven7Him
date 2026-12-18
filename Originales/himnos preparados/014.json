@@ -1,0 +1,101 @@
+{
+  "numero": 14,
+  "titulo": "Engrandecido sea Dios",
+  "audio": "himnos audio/014EngrandecidoSeaDios.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Engrandecido sea Dios",
+        "en esta ocasión.",
+        "Alegres, juntos a una voz"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "dad gloria, gloria, gloria",
+        "al Dios eternal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Durante el día que pasó,",
+        "la mano del Señor",
+        "de muchos males nos salvó:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "dad gloria, gloria, gloria",
+        "al Dios eternal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Él hasta aquí nos ayudó,",
+        "y siempre proveerá.",
+        "Con gratitud, placer y amor"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "dad gloria, gloria, gloria",
+        "al Dios eternal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "A otras almas salva, ¡oh Dios!",
+        "Despiértalas, Señor;",
+        "escucha nuestra petición,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y salva, salva, salva,",
+        "salva al pecador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

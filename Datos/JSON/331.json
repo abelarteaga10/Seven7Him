@@ -1,0 +1,101 @@
+{
+  "numero": 331,
+  "titulo": "La mañana gloriosa",
+  "audio": "himnos audio/331LaMaanaGloriosa.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuán gloriosa será la mañana",
+        "cuando venga Jesús el Salvador;"
+      ],
+      "inicio_ms": 14480,
+      "fin_ms": 24280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "cuando todos, unidos como hermanos,",
+        "bienvenida daremos al Señor."
+      ],
+      "inicio_ms": 24280,
+      "fin_ms": 34180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No habrá necesidad de la luz el resplandor;",
+        "ni el sol dará su luz, ni tampoco su calor.",
+        "Allí llanto no habrá, ni tristeza, ni dolor;"
+      ],
+      "inicio_ms": 34180,
+      "fin_ms": 49880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "porque entonces Jesús, el Rey del cielo,",
+        "para siempre será el Consolador."
+      ],
+      "inicio_ms": 49880,
+      "fin_ms": 60280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Esperamos la mañana gloriosa",
+        "para dar la bienvenida al Dios de amor."
+      ],
+      "inicio_ms": 60280,
+      "fin_ms": 69980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Donde todo será color de rosa,",
+        "en la santa presencia del Señor."
+      ],
+      "inicio_ms": 69980,
+      "fin_ms": 80280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "No habrá necesidad de la luz el resplandor;",
+        "ni el sol dará su luz, ni tampoco su calor.",
+        "Allí llanto no habrá, ni tristeza, ni dolor;"
+      ],
+      "inicio_ms": 80280,
+      "fin_ms": 95480
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "porque entonces Jesús, el Rey del cielo,",
+        "para siempre será el Consolador."
+      ],
+      "inicio_ms": 95480,
+      "fin_ms": 107900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 109610
+}

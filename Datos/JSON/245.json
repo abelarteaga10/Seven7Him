@@ -1,0 +1,99 @@
+{
+  "numero": 245,
+  "titulo": "Cúmplase, oh Cristo, tu voluntad",
+  "audio": "himnos audio/245CmplaseOhCristoTuVoluntad.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cúmplase, oh Cristo, tu voluntad.",
+        "Solo tú puedes mi alma salvar."
+      ],
+      "inicio_ms": 14080,
+      "fin_ms": 27880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cual alfarero, para tu honor",
+        "vasija útil hazme, Señor."
+      ],
+      "inicio_ms": 27880,
+      "fin_ms": 41980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cúmplase, oh Cristo, tu voluntad.",
+        "Quita de mi alma toda maldad."
+      ],
+      "inicio_ms": 41980,
+      "fin_ms": 55780
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cual blanca nieve hazla fulgir,",
+        "y fiel y humilde hazme vivir."
+      ],
+      "inicio_ms": 55780,
+      "fin_ms": 69980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cúmplase, oh Cristo, tu voluntad.",
+        "Toda dolencia puedes sanar;"
+      ],
+      "inicio_ms": 69980,
+      "fin_ms": 83580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "cuitas, pesares, con tu poder",
+        "quieres hacerlos desvanecer."
+      ],
+      "inicio_ms": 83580,
+      "fin_ms": 97780
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cúmplase, oh Cristo, tu voluntad.",
+        "Mora en mi alma, dame tu paz,"
+      ],
+      "inicio_ms": 97780,
+      "fin_ms": 111480
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "para que el mundo vea tu amor,",
+        "tu obra perfecta, buen Salvador."
+      ],
+      "inicio_ms": 111480,
+      "fin_ms": 128000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 131030
+}

@@ -1,0 +1,110 @@
+{
+  "numero": 490,
+  "titulo": "Mejor que los sacrificios",
+  "audio": "himnos audio/490MejorQueLosSacrificios.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mejor que los sacrificios es obedecer;",
+        "la Ley guardar y atender a Dios, que ofrendar."
+      ],
+      "inicio_ms": 17780,
+      "fin_ms": 33980
+    },
+    {
+      "orden": 2,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vuelve al Señor; será bondadoso.",
+        "Camina en sus Mandamientos."
+      ],
+      "inicio_ms": 33980,
+      "fin_ms": 51880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mejor que los sacrificios es obedecer;",
+        "la Ley guardar y atender a Dios, que ofrendar."
+      ],
+      "inicio_ms": 51880,
+      "fin_ms": 69880
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Dirás que Cristo te dispensó; que ya pagó?",
+        "Recuerda sus Mandamientos, pues él lo ordenó."
+      ],
+      "inicio_ms": 69880,
+      "fin_ms": 86280
+    },
+    {
+      "orden": 5,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vuelve al Señor; será bondadoso.",
+        "Camina en sus Mandamientos."
+      ],
+      "inicio_ms": 86280,
+      "fin_ms": 104580
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mejor que los sacrificios es obedecer;",
+        "la Ley guardar y atender a Dios, que ofrendar."
+      ],
+      "inicio_ms": 104580,
+      "fin_ms": 122780
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Los hacedores de la Palabra vivirán.",
+        "Es bueno oír y creer a Dios, y obedecer."
+      ],
+      "inicio_ms": 122780,
+      "fin_ms": 139580
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vuelve al Señor; será bondadoso.",
+        "Camina en sus Mandamientos."
+      ],
+      "inicio_ms": 139580,
+      "fin_ms": 157880
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mejor que los sacrificios es obedecer;",
+        "la Ley guardar y atender a Dios, que ofrendar."
+      ],
+      "inicio_ms": 157880,
+      "fin_ms": 178000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 181917
+}

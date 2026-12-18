@@ -1,0 +1,143 @@
+{
+  "numero": 134,
+  "titulo": "Cual mirra fragante",
+  "audio": "himnos audio/134CualMirraFragante.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cual mirra fragante que exhala su olor",
+        "y ricos perfumes esparce en redor,"
+      ],
+      "inicio_ms": 13180,
+      "fin_ms": 32080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "tu nombre, ¡oh Amado!, a mi corazón",
+        "lo llena de gozo, transpórtalo a Sion."
+      ],
+      "inicio_ms": 32080,
+      "fin_ms": 52380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Aleluya, aleluya",
+        "al Cordero de Dios;"
+      ],
+      "inicio_ms": 52380,
+      "fin_ms": 62280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "aleluya al Amado,",
+        "al bendito Jesús."
+      ],
+      "inicio_ms": 62280,
+      "fin_ms": 72180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cual voz amigable que al triste viador",
+        "en bosque perdido le inspira valor,"
+      ],
+      "inicio_ms": 72180,
+      "fin_ms": 90880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "tu nombre me anima y me hace saber",
+        "que ofreces, piadoso, rescate a mi ser."
+      ],
+      "inicio_ms": 90880,
+      "fin_ms": 111380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Aleluya, aleluya",
+        "al Cordero de Dios;"
+      ],
+      "inicio_ms": 111380,
+      "fin_ms": 121580
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "aleluya al Amado,",
+        "al bendito Jesús."
+      ],
+      "inicio_ms": 121580,
+      "fin_ms": 130980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cual luz que, brillando del alto fanal,",
+        "al nauta en la noche señala el canal,"
+      ],
+      "inicio_ms": 130980,
+      "fin_ms": 150480
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "tu nombre, esparciendo benéfica luz,",
+        "al cielo me lleva, bendito Jesús."
+      ],
+      "inicio_ms": 150480,
+      "fin_ms": 170180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Aleluya, aleluya",
+        "al Cordero de Dios;"
+      ],
+      "inicio_ms": 170180,
+      "fin_ms": 180280
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "aleluya al Amado,",
+        "al bendito Jesús."
+      ],
+      "inicio_ms": 180280,
+      "fin_ms": 194500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 197381
+}

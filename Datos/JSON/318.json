@@ -1,0 +1,187 @@
+{
+  "numero": 318,
+  "titulo": "En la mansión de mi Señor",
+  "audio": "himnos audio/318EnLaMansinDeMiSeor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En la mansión de mi Señor",
+        "no habrá ya más tribulación,"
+      ],
+      "inicio_ms": 12480,
+      "fin_ms": 22980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "no habrá pesar, ningún dolor,",
+        "que me quebrante el corazón."
+      ],
+      "inicio_ms": 22980,
+      "fin_ms": 32580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Allá no habrá tribulación,",
+        "ningún pesar, ningún dolor;"
+      ],
+      "inicio_ms": 32580,
+      "fin_ms": 42580
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y entonaré feliz canción",
+        "de alabanza al Señor."
+      ],
+      "inicio_ms": 42580,
+      "fin_ms": 55580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Resulta triste estar aquí",
+        "muy lejos de mi Redentor,"
+      ],
+      "inicio_ms": 55580,
+      "fin_ms": 65080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "mas morarán con él allí",
+        "los redimidos por su amor."
+      ],
+      "inicio_ms": 65080,
+      "fin_ms": 75180
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Allá no habrá tribulación,",
+        "ningún pesar, ningún dolor;"
+      ],
+      "inicio_ms": 75180,
+      "fin_ms": 85180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y entonaré feliz canción",
+        "de alabanza al Señor."
+      ],
+      "inicio_ms": 85180,
+      "fin_ms": 98280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Perfecto amor encontraré",
+        "en la mansión do Cristo está;"
+      ],
+      "inicio_ms": 98280,
+      "fin_ms": 108080
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "perfecta calma allí tendré,",
+        "y mi alma al fin descansará."
+      ],
+      "inicio_ms": 108080,
+      "fin_ms": 117580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Allá no habrá tribulación,",
+        "ningún pesar, ningún dolor;"
+      ],
+      "inicio_ms": 117580,
+      "fin_ms": 127680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y entonaré feliz canción",
+        "de alabanza al Señor."
+      ],
+      "inicio_ms": 127680,
+      "fin_ms": 139780
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "En su presencia gozaré",
+        "su inmenso amor, su gran bondad;"
+      ],
+      "inicio_ms": 139780,
+      "fin_ms": 149680
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "feliz con Cristo reinaré",
+        "por toda la eternidad."
+      ],
+      "inicio_ms": 149680,
+      "fin_ms": 159780
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Allá no habrá tribulación,",
+        "ningún pesar, ningún dolor;"
+      ],
+      "inicio_ms": 159780,
+      "fin_ms": 169280
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y entonaré feliz canción",
+        "de alabanza al Señor."
+      ],
+      "inicio_ms": 169280,
+      "fin_ms": 182700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 185156
+}

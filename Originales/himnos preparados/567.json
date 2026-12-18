@@ -1,0 +1,185 @@
+{
+  "numero": 567,
+  "titulo": "Si en valles de peligros",
+  "audio": "himnos audio/567SiEnVallesDePeligros.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Si en valles de peligros yo tengo que pasar,",
+        "o si por altas cumbres en paz me toca andar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "ya que seguro estoy si en sol o sombra voy,",
+        "a cualquiera parte, iré con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A cualquiera parte, iré con Jesús;",
+        "doquiera que esté, del Cielo tendré la santa luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es mi privilegio aquí llevar su cruz;",
+        "iré, pues, a cualquiera parte con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si el agua de la vida es mi deber llevar,",
+        "al pecador rendido por yermo al transitar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "si es que me toca a mí llevar su amor allí,",
+        "con tal que él me guíe, iré con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A cualquiera parte, iré con Jesús;",
+        "doquiera que esté, del Cielo tendré la santa luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es mi privilegio aquí llevar su cruz;",
+        "iré, pues, a cualquiera parte con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mas si es mi suerte en casa la santa cruz llevar,",
+        "cuando otros la pregonan allende el ancho mar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "por prueba de mi fe, su fallo aceptaré,",
+        "y adonde él me lleve, iré con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A cualquiera parte, iré con Jesús;",
+        "doquiera que esté, del Cielo tendré la santa luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es mi privilegio aquí llevar su cruz;",
+        "iré, pues, a cualquiera parte con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "De cuanto manda Cristo no debo yo dudar;",
+        "más bien seguir fielmente la voz que me ha de guiar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Si quedo, pues, o voy, contento siempre estoy,",
+        "pues doquiera tengo conmigo a Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A cualquiera parte, iré con Jesús;",
+        "doquiera que esté, del Cielo tendré la santa luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Es mi privilegio aquí llevar su cruz;",
+        "iré, pues, a cualquiera parte con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

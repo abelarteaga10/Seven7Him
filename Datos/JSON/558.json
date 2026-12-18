@@ -1,0 +1,143 @@
+{
+  "numero": 558,
+  "titulo": "Ama a tus prójimos",
+  "audio": "himnos audio/558AmaATusPrjimos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ama a tus prójimos, piensa en sus almas,",
+        "diles la historia de Cristo, el Señor;"
+      ],
+      "inicio_ms": 13280,
+      "fin_ms": 26980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "cuida del huérfano, hazte su amigo.",
+        "Cristo le es Padre y fiel Salvador."
+      ],
+      "inicio_ms": 26980,
+      "fin_ms": 38980
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salva al incrédulo, mira el peligro;",
+        "Dios le perdonará, Dios le amará."
+      ],
+      "inicio_ms": 38980,
+      "fin_ms": 52480
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Aunque le digan \"No\", Dios los espera",
+        "y con amor les ofrece salud."
+      ],
+      "inicio_ms": 52480,
+      "fin_ms": 65280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si claman al Señor, él los perdona",
+        "y los protege con solicitud."
+      ],
+      "inicio_ms": 65280,
+      "fin_ms": 78180
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salva al incrédulo, mira el peligro;",
+        "Dios le perdonará, Dios le amará."
+      ],
+      "inicio_ms": 78180,
+      "fin_ms": 92580
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dentro del corazón triste, abatido,",
+        "obra el Espíritu transformador,"
+      ],
+      "inicio_ms": 92580,
+      "fin_ms": 104680
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "que lo conducirá, arrepentido,",
+        "a Jesucristo su buen Redentor."
+      ],
+      "inicio_ms": 104680,
+      "fin_ms": 118780
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salva al incrédulo, mira el peligro;",
+        "Dios le perdonará, Dios le amará."
+      ],
+      "inicio_ms": 118780,
+      "fin_ms": 130980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Salva a tus prójimos; Cristo te ayuda;",
+        "fuerza de Dios será tuya en verdad."
+      ],
+      "inicio_ms": 130980,
+      "fin_ms": 143780
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Él te bendecirá en tus esfuerzos;",
+        "con él disfrutarás la eternidad."
+      ],
+      "inicio_ms": 143780,
+      "fin_ms": 157980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salva al incrédulo, mira el peligro;",
+        "Dios le perdonará, Dios le amará."
+      ],
+      "inicio_ms": 157980,
+      "fin_ms": 170900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 172565
+}

@@ -1,0 +1,143 @@
+{
+  "numero": 132,
+  "titulo": "Dulce, hermoso nombre es Jesús",
+  "audio": "himnos audio/132DulceHermosoNombreEsJess.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hay nombres que me encanta escuchar,",
+        "mas no hay otro como el de Jesús;"
+      ],
+      "inicio_ms": 15380,
+      "fin_ms": 31380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "nombre sin igual, nombre celestial;",
+        "Jesús, el más precioso nombre."
+      ],
+      "inicio_ms": 31380,
+      "fin_ms": 45480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dulce, hermoso nombre es Jesús,",
+        "así como es su infinito amor;"
+      ],
+      "inicio_ms": 45480,
+      "fin_ms": 59580
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "por eso para siempre amaré",
+        "el dulce nombre de mi buen Jesús."
+      ],
+      "inicio_ms": 59580,
+      "fin_ms": 74080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No hay en tierra o cielo nombre igual",
+        "al que ofrezcamos todo nuestro honor,"
+      ],
+      "inicio_ms": 74080,
+      "fin_ms": 89280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "como el nombre fiel de mi Salvador;",
+        "Jesús, el más precioso nombre."
+      ],
+      "inicio_ms": 89280,
+      "fin_ms": 104180
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dulce, hermoso nombre es Jesús,",
+        "así como es su infinito amor;"
+      ],
+      "inicio_ms": 104180,
+      "fin_ms": 117380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "por eso para siempre amaré",
+        "el dulce nombre de mi buen Jesús."
+      ],
+      "inicio_ms": 117380,
+      "fin_ms": 132480
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Un día cara a cara lo veré,",
+        "tributos por su gracia le daré."
+      ],
+      "inicio_ms": 132480,
+      "fin_ms": 147780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Él me redimió, me dio libertad;",
+        "Jesús, el más precioso nombre."
+      ],
+      "inicio_ms": 147780,
+      "fin_ms": 162580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dulce, hermoso nombre es Jesús,",
+        "así como es su infinito amor;"
+      ],
+      "inicio_ms": 162580,
+      "fin_ms": 175380
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "por eso para siempre amaré",
+        "el dulce nombre de mi buen Jesús."
+      ],
+      "inicio_ms": 175380,
+      "fin_ms": 191800
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 193724
+}

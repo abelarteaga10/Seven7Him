@@ -1,0 +1,187 @@
+{
+  "numero": 511,
+  "titulo": "Marcharé en la divina luz",
+  "audio": "himnos audio/511MarcharEnLaDivinaLuz.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Marcharé en la divina luz,",
+        "marcharé, siempre marcharé;"
+      ],
+      "inicio_ms": 10580,
+      "fin_ms": 21080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en las huellas del buen Jesús,",
+        "siempre marcharé."
+      ],
+      "inicio_ms": 21080,
+      "fin_ms": 31380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vestido blanco yo tendré,",
+        "corona eterna ceñiré;"
+      ],
+      "inicio_ms": 31380,
+      "fin_ms": 41680
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "feliz allí podré gozar,",
+        "en el Edén sin par."
+      ],
+      "inicio_ms": 41680,
+      "fin_ms": 53280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Marcharé con mi Guía fiel,",
+        "marcharé, siempre marcharé;"
+      ],
+      "inicio_ms": 53280,
+      "fin_ms": 63980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "triunfaré por la fe en él,",
+        "siempre marcharé."
+      ],
+      "inicio_ms": 63980,
+      "fin_ms": 74380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vestido blanco yo tendré,",
+        "corona eterna ceñiré;"
+      ],
+      "inicio_ms": 74380,
+      "fin_ms": 86380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "feliz allí podré gozar,",
+        "en el Edén sin par."
+      ],
+      "inicio_ms": 86380,
+      "fin_ms": 96380
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Marcharé almas a buscar,",
+        "marcharé, siempre marcharé;"
+      ],
+      "inicio_ms": 96380,
+      "fin_ms": 106980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "los perdidos a rescatar,",
+        "siempre marcharé."
+      ],
+      "inicio_ms": 106980,
+      "fin_ms": 117580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vestido blanco yo tendré,",
+        "corona eterna ceñiré;"
+      ],
+      "inicio_ms": 117580,
+      "fin_ms": 127480
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "feliz allí podré gozar,",
+        "en el Edén sin par."
+      ],
+      "inicio_ms": 127480,
+      "fin_ms": 139280
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Por Jesús, más que vencedor",
+        "marcharé, siempre marcharé;"
+      ],
+      "inicio_ms": 139280,
+      "fin_ms": 150180
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "al hogar de mi Salvador,",
+        "siempre marcharé."
+      ],
+      "inicio_ms": 150180,
+      "fin_ms": 160580
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vestido blanco yo tendré,",
+        "corona eterna ceñiré;"
+      ],
+      "inicio_ms": 160580,
+      "fin_ms": 170980
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "feliz allí podré gozar,",
+        "en el Edén sin par."
+      ],
+      "inicio_ms": 170980,
+      "fin_ms": 184400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 187507
+}

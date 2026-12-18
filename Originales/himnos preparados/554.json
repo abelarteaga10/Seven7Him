@@ -1,0 +1,101 @@
+{
+  "numero": 554,
+  "titulo": "Con Cristo avanza hoy",
+  "audio": "himnos audio/554ConCristoAvanzaHoy.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Con Cristo avanza hoy,",
+        "él te llamó a ti.",
+        "Te ha guiado"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y te guardará en su amor.",
+        "Él cumplirá fielmente lo que a",
+        "su iglesia prometió."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Con Cristo avanza hoy,",
+        "resuelto a alcanzar"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "victorias en su nombre",
+        "y por su poder.",
+        "Te guardará,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "su Santo Espíritu",
+        "te fortalecerá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Con Cristo avanza hoy,",
+        "las buenas nuevas da;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "que por su sangre",
+        "salvación ofrece ya.",
+        "Avanza hoy,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "imita al Salvador,",
+        "con Cristo avanza hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

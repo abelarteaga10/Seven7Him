@@ -1,0 +1,99 @@
+{
+  "numero": 48,
+  "titulo": "Oh Dios, si he ofendido un corazón",
+  "audio": "himnos audio/048OhDiosSiHeOfendidoUnCorazn.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oh Dios, si he ofendido un corazón,",
+        "si he sido causa de su perdición,"
+      ],
+      "inicio_ms": 15680,
+      "fin_ms": 28780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "si he andado hoy sin discreción",
+        "te imploro perdón."
+      ],
+      "inicio_ms": 28780,
+      "fin_ms": 42380
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si he proferido voces de maldad,",
+        "faltando en demostrar la caridad,"
+      ],
+      "inicio_ms": 42380,
+      "fin_ms": 55480
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "oh santo Dios, buscándote en verdad",
+        "te imploro perdón."
+      ],
+      "inicio_ms": 55480,
+      "fin_ms": 68880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Si he sido perezoso en trabajar,",
+        "dejando mi deber sin realizar"
+      ],
+      "inicio_ms": 68880,
+      "fin_ms": 80980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "en vez de hacer tu celestial mandar,",
+        "te imploro perdón."
+      ],
+      "inicio_ms": 80980,
+      "fin_ms": 94680
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Tú, del contrito, fiel perdonador,",
+        "que atiendes al clamor del pecador,"
+      ],
+      "inicio_ms": 94680,
+      "fin_ms": 108580
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "perdóname y guárdame en tu amor,",
+        "por Cristo. Amén."
+      ],
+      "inicio_ms": 108580,
+      "fin_ms": 124300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 126380
+}

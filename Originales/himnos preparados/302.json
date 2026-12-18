@@ -1,0 +1,141 @@
+{
+  "numero": 302,
+  "titulo": "Grato es contar la historia",
+  "audio": "himnos audio/302GratoEsContarLaHistoria.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Grato es contar la historia de celestial favor,",
+        "de Cristo y de su gloria, de Cristo y de su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Me agrada referirla, pues sé que es la verdad;",
+        "y nada satisface cual ella mi ansiedad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cuán bella es esta historia! Mi tema allá en la gloria",
+        "será ensalzar la historia de Cristo y de su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Grato es contar la historia más bella que escuché,",
+        "más áurea, más hermosa que cuanto yo soñé."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Contarla siempre anhelo, pues hay quien nunca oyó",
+        "que, para redimirle, el buen Jesús murió."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cuán bella es esta historia! Mi tema allá en la gloria",
+        "será ensalzar la historia de Cristo y de su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Grato es contar la historia que placentera es",
+        "y es más, al repetirla, preciosa cada vez."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La historia, pues, que canto, oíd con atención,",
+        "porque es mensaje santo de eterna salvación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cuán bella es esta historia! Mi tema allá en la gloria",
+        "será ensalzar la historia de Cristo y de su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Grato es contar la historia de todas la mejor,",
+        "que cuanto más se escucha, infunde más amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Y cuando allá en la gloria entone mi cantar,",
+        "será la misma historia que tanto supe amar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Cuán bella es esta historia! Mi tema allá en la gloria",
+        "será ensalzar la historia de Cristo y de su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

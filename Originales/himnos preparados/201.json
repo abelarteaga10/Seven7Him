@@ -1,0 +1,101 @@
+{
+  "numero": 201,
+  "titulo": "Canción del Espíritu",
+  "audio": "himnos audio/201CancinDelEspritu.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Oh, deja que el Señor te envuelva",
+        "con su Espíritu de amor;",
+        "satisfaga hoy tu alma y corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Entrégale lo que él te indique,",
+        "y su Espíritu vendrá",
+        "sobre ti y vida nueva te dará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, ¡oh, Cristo!",
+        "Ven y llénanos."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, ¡oh, Cristo!",
+        "Llénanos de ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Alzamos nuestra voz con gozo,",
+        "nuestra alabanza a ti;",
+        "con dulzura te entregamos nuestro ser."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Entrega toda tu tristeza",
+        "en el nombre de Jesús,",
+        "y abundante vida hoy tendrás en él."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, ¡oh, Cristo!",
+        "Ven y llénanos."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo, ¡oh, Cristo!",
+        "Llénanos de ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

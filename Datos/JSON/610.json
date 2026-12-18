@@ -1,0 +1,187 @@
+{
+  "numero": 610,
+  "titulo": "Escuchamos tu llamada",
+  "audio": "himnos audio/610EscuchamosTuLlamada.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Escuchamos tu llamada,",
+        "respondemos con placer;"
+      ],
+      "inicio_ms": 20080,
+      "fin_ms": 28880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "una lealtad constante,",
+        "nuestro voto debe ser."
+      ],
+      "inicio_ms": 28880,
+      "fin_ms": 37580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A ti, oh Jesús, damos todo nuestro ser,",
+        "pues la juventud redimiste para ti."
+      ],
+      "inicio_ms": 37580,
+      "fin_ms": 55180
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con talentos consagrados empeñados en servir,",
+        "la juventud del mundo, de Cristo ha de ser."
+      ],
+      "inicio_ms": 55180,
+      "fin_ms": 74580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Dondequiera tú nos guíes,",
+        "vengan pruebas o desdén,"
+      ],
+      "inicio_ms": 74580,
+      "fin_ms": 83280
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "seguiremos tu llamada;",
+        "solo da la orden: \"Ven\"."
+      ],
+      "inicio_ms": 83280,
+      "fin_ms": 92180
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A ti, oh Jesús, damos todo nuestro ser,",
+        "pues la juventud redimiste para ti."
+      ],
+      "inicio_ms": 92180,
+      "fin_ms": 109780
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con talentos consagrados empeñados en servir,",
+        "la juventud del mundo, de Cristo ha de ser."
+      ],
+      "inicio_ms": 109780,
+      "fin_ms": 129080
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tú nos diste aptitudes,",
+        "que debemos emplear;"
+      ],
+      "inicio_ms": 129080,
+      "fin_ms": 137980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "nuestro tiempo todo es tuyo,",
+        "te queremos ayudar."
+      ],
+      "inicio_ms": 137980,
+      "fin_ms": 146680
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A ti, oh Jesús, damos todo nuestro ser,",
+        "pues la juventud redimiste para ti."
+      ],
+      "inicio_ms": 146680,
+      "fin_ms": 164680
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con talentos consagrados empeñados en servir,",
+        "la juventud del mundo, de Cristo ha de ser."
+      ],
+      "inicio_ms": 164680,
+      "fin_ms": 183780
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Danos una gran tarea;",
+        "la esperamos hoy, Señor."
+      ],
+      "inicio_ms": 183780,
+      "fin_ms": 191380
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Con placer la cumpliremos,",
+        "con arrojo y sin temor."
+      ],
+      "inicio_ms": 191380,
+      "fin_ms": 201880
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A ti, oh Jesús, damos todo nuestro ser,",
+        "pues la juventud redimiste para ti."
+      ],
+      "inicio_ms": 201880,
+      "fin_ms": 218880
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con talentos consagrados empeñados en servir,",
+        "la juventud del mundo, de Cristo ha de ser."
+      ],
+      "inicio_ms": 218880,
+      "fin_ms": 241000
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 244140
+}

@@ -1,0 +1,187 @@
+{
+  "numero": 193,
+  "titulo": "Dios nos ha dado promesa",
+  "audio": "himnos audio/193DiosNosHaDadoPromesa.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dios nos ha dado promesa:",
+        "\"Lluvias de gracia enviaré,"
+      ],
+      "inicio_ms": 15580,
+      "fin_ms": 24180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "dones que os den fortaleza,",
+        "gran bendición os daré\"."
+      ],
+      "inicio_ms": 24180,
+      "fin_ms": 33180
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Lluvias de gracia,",
+        "lluvias pedimos, Señor;"
+      ],
+      "inicio_ms": 33180,
+      "fin_ms": 41880
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "mándanos lluvias copiosas,",
+        "lluvias del Consolador."
+      ],
+      "inicio_ms": 41880,
+      "fin_ms": 51180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo nos dio la promesa",
+        "del Santo Consolador;"
+      ],
+      "inicio_ms": 51180,
+      "fin_ms": 59980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "paz y perdón y pureza,",
+        "para su gloria y honor."
+      ],
+      "inicio_ms": 59980,
+      "fin_ms": 68580
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Lluvias de gracia,",
+        "lluvias pedimos, Señor;"
+      ],
+      "inicio_ms": 68580,
+      "fin_ms": 77380
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "mándanos lluvias copiosas,",
+        "lluvias del Consolador."
+      ],
+      "inicio_ms": 77380,
+      "fin_ms": 87280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dios nuestro, a todo creyente",
+        "muestra tu amor y poder;"
+      ],
+      "inicio_ms": 87280,
+      "fin_ms": 96180
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "tú eres de gracia la fuente,",
+        "llenas de paz nuestro ser."
+      ],
+      "inicio_ms": 96180,
+      "fin_ms": 105080
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Lluvias de gracia,",
+        "lluvias pedimos, Señor;"
+      ],
+      "inicio_ms": 105080,
+      "fin_ms": 113780
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "mándanos lluvias copiosas,",
+        "lluvias del Consolador."
+      ],
+      "inicio_ms": 113780,
+      "fin_ms": 123780
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Obra en tus siervos piadosos",
+        "celo, virtud y valor;"
+      ],
+      "inicio_ms": 123780,
+      "fin_ms": 132680
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "del tentador victoriosos",
+        "salgan contigo, Señor."
+      ],
+      "inicio_ms": 132680,
+      "fin_ms": 141580
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Lluvias de gracia,",
+        "lluvias pedimos, Señor;"
+      ],
+      "inicio_ms": 141580,
+      "fin_ms": 150380
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "mándanos lluvias copiosas,",
+        "lluvias del Consolador."
+      ],
+      "inicio_ms": 150380,
+      "fin_ms": 162100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 163736
+}

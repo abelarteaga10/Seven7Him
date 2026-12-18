@@ -1,0 +1,79 @@
+{
+  "numero": 74,
+  "titulo": "Himno al Creador",
+  "audio": "himnos audio/074HimnoAlCreador.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Que cada ser vivo, cual rico presente,",
+        "entone su canto al gran Creador.",
+        "Él hizo el universo, es Dios omnipotente,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que a todos sustenta con gracia y amor.",
+        "Su nube protege del sol del desierto,",
+        "columna es de fuego que imparte gran luz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Y para el peregrino el fin es ya cierto:",
+        "quien guía a su pueblo es Cristo Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Sus leyes gobiernan planetas y estrellas",
+        "a los que en el espacio su rumbo marcó.",
+        "Colinas y montes, arroyos y ríos,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "los mares y lagos proclaman a Dios.",
+        "Alcemos las voces con gran regocijo,",
+        "cantemos un himno a nuestro Hacedor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Se acerca aquel día feliz en que todos",
+        "loores daremos al gran Creador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

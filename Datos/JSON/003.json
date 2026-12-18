@@ -1,0 +1,77 @@
+{
+  "numero": 3,
+  "titulo": "Unidos en espíritu",
+  "audio": "himnos audio/003UnidosEnEspritu.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Unidos en espíritu al coro celestial,",
+        "cantemos con los ángeles un cántico triunfal."
+      ],
+      "inicio_ms": 10080,
+      "fin_ms": 26380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Y si vertimos lágrimas al frente de la cruz,",
+        "rebose hoy el júbilo, pues vive el buen Jesús."
+      ],
+      "inicio_ms": 26380,
+      "fin_ms": 42980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Lo que en el triste Gólgota derrota pareció,",
+        "desde el sellado túmulo en triunfo se cambió."
+      ],
+      "inicio_ms": 42980,
+      "fin_ms": 59580
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Vencido el enemigo está, menguado su poder;",
+        "y el mortal su súbdito ya no habrá de ser."
+      ],
+      "inicio_ms": 59580,
+      "fin_ms": 76180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Jesús, de gloria Príncipe, autor de nuestra paz,",
+        "ven, muéstranos benévolo tu esplendorosa faz."
+      ],
+      "inicio_ms": 76180,
+      "fin_ms": 91980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y acepta el dulce cántico de nuestra gratitud,",
+        "por tu valiosa dádiva de la eternal salud."
+      ],
+      "inicio_ms": 91980,
+      "fin_ms": 112100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 114625
+}

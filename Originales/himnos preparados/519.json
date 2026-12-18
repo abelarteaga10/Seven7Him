@@ -1,0 +1,75 @@
+{
+  "numero": 519,
+  "titulo": "Despierta, hermano, sin demorar",
+  "audio": "himnos audio/519DespiertaHermanoSinDemorar.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Despierta, hermano, sin demorar",
+        "y toma las armas del bien;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "con fuerza y vigor lucharás por tu fe;",
+        "y un cielo de gloria obtendrás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "La voz divina llama por ti:",
+        "\"Fiel hijo, al Reino entrarás\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Con los redimidos, a Dios cantarás;",
+        "dejando el mal vivirás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Fija tu vista siempre en Jesús,",
+        "dejando el lastre del mal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Con prisa avanza, siguiendo su luz;",
+        "corona de vida tendrás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

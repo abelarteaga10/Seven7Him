@@ -1,0 +1,112 @@
+{
+  "numero": 212,
+  "titulo": "A tu puerta Cristo está",
+  "audio": "himnos audio/212ATuPuertaCristoEst.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A tu puerta Cristo está.",
+        "Ábrele."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Si le abres entrará.",
+        "Ábrele. Tu pecado quitará,",
+        "luz y paz derramará,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "su perdón te otorgará.",
+        "Ábrele."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ábrele, oh pecador.",
+        "Ábrele.",
+        "Al amante Salvador"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "ábrele.",
+        "Hoy te ofrece salvación,",
+        "del pecado el perdón;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "saciará tu corazón.",
+        "Ábrele."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "No le hagas esperar.",
+        "Ábrele."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "No le obligues a marchar.",
+        "Ábrele. ¡Qué dolor después tendrás,",
+        "cuando en vano clamarás"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y perdido te hallarás!",
+        "Ábrele."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

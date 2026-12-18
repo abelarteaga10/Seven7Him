@@ -1,0 +1,143 @@
+{
+  "numero": 603,
+  "titulo": "Yo temprano busco a Cristo",
+  "audio": "himnos audio/603YoTempranoBuscoACristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Yo temprano busco a Cristo,",
+        "cada día aprendo de él;"
+      ],
+      "inicio_ms": 16280,
+      "fin_ms": 26980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "por la senda angosta sigo",
+        "sus pisadas, firme y fiel."
+      ],
+      "inicio_ms": 26980,
+      "fin_ms": 37380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo me ama; Cristo me ama;",
+        "Cristo me ama, esto sé:"
+      ],
+      "inicio_ms": 37380,
+      "fin_ms": 48080
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "él murió para salvarme;",
+        "yo, ferviente, le amaré."
+      ],
+      "inicio_ms": 48080,
+      "fin_ms": 61280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Dondequiera que él me mande,",
+        "yo con gozo presto voy;"
+      ],
+      "inicio_ms": 61280,
+      "fin_ms": 71980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "sé su voluntad divina",
+        "aunque niño tierno soy."
+      ],
+      "inicio_ms": 71980,
+      "fin_ms": 83080
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo me ama; Cristo me ama;",
+        "Cristo me ama, esto sé:"
+      ],
+      "inicio_ms": 83080,
+      "fin_ms": 93080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "él murió para salvarme;",
+        "yo, ferviente, le amaré."
+      ],
+      "inicio_ms": 93080,
+      "fin_ms": 106780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "A la puerta Cristo aguarda:",
+        "él me quiere libertar;"
+      ],
+      "inicio_ms": 106780,
+      "fin_ms": 116980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "yo, confiando en su promesa,",
+        "hoy invítole a entrar."
+      ],
+      "inicio_ms": 116980,
+      "fin_ms": 128180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo me ama; Cristo me ama;",
+        "Cristo me ama, esto sé:"
+      ],
+      "inicio_ms": 128180,
+      "fin_ms": 138080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "él murió para salvarme;",
+        "yo, ferviente, le amaré."
+      ],
+      "inicio_ms": 138080,
+      "fin_ms": 154300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 160549
+}

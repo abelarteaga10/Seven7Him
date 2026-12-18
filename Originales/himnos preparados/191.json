@@ -1,0 +1,185 @@
+{
+  "numero": 191,
+  "titulo": "La nueva proclamad",
+  "audio": "himnos audio/191LaNuevaProclamad.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "La nueva proclamad doquier que el hombre esté,",
+        "doquier haya aflicción, miserias y dolor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "cristianos, anunciad que el Padre nos envió",
+        "el fiel Consolador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al mundo vino ya el fiel Consolador",
+        "que Dios nos prometió, la prenda de su amor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "doquier que el hombre esté,",
+        "decid que descendió el fiel Consolador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "La noche ya pasó; brillando está la luz",
+        "que habrá de disipar las sombras del terror;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "es para el pecador la aurora celestial",
+        "el fiel Consolador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al mundo vino ya el fiel Consolador",
+        "que Dios nos prometió, la prenda de su amor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "doquier que el hombre esté,",
+        "decid que descendió el fiel Consolador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Es él quien da salud y plena libertad",
+        "a los que encadenó el fiero tentador;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "los rotos hierros hoy dirán que vino ya",
+        "el fiel Consolador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al mundo vino ya el fiel Consolador",
+        "que Dios nos prometió, la prenda de su amor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "doquier que el hombre esté,",
+        "decid que descendió el fiel Consolador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Mi lengua mueve tú, que sepa hablar aquí",
+        "del don que recibí, oh grande Dios de amor,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "al renovar en mí la imagen celestial",
+        "el fiel Consolador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Al mundo vino ya el fiel Consolador",
+        "que Dios nos prometió, la prenda de su amor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "doquier que el hombre esté,",
+        "decid que descendió el fiel Consolador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

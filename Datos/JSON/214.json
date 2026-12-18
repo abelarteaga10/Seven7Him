@@ -1,0 +1,114 @@
+{
+  "numero": 214,
+  "titulo": "Mientras Jesús te llama",
+  "audio": "himnos audio/214MientrasJessTeLlama.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mientras Jesús te llama,",
+        "ven, pecador.",
+        "Mientras por ti oramos,"
+      ],
+      "inicio_ms": 12880,
+      "fin_ms": 29980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "ven, pecador.",
+        "Hoy es el día propicio.",
+        "Ven, pecador."
+      ],
+      "inicio_ms": 29980,
+      "fin_ms": 42780
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hoy puedes conocerle.",
+        "Ven, pecador."
+      ],
+      "inicio_ms": 42780,
+      "fin_ms": 54780
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¿Andas de mal cargado?",
+        "Ven, pecador."
+      ],
+      "inicio_ms": 54780,
+      "fin_ms": 65180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hay en Jesús alivio. Ven, pecador.",
+        "No quiere engañarte.",
+        "Ven, pecador."
+      ],
+      "inicio_ms": 65180,
+      "fin_ms": 85880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hoy quiere rescatarte.",
+        "Ven, pecador."
+      ],
+      "inicio_ms": 85880,
+      "fin_ms": 97780
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Oye sus tiernos ruegos.",
+        "Ven, pecador."
+      ],
+      "inicio_ms": 97780,
+      "fin_ms": 108080
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Su bendición recibe. Ven, pecador.",
+        "Mientras Jesús te llama,",
+        "ven, pecador."
+      ],
+      "inicio_ms": 108080,
+      "fin_ms": 129180
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mientras por ti oramos,",
+        "ven, pecador."
+      ],
+      "inicio_ms": 129180,
+      "fin_ms": 146200
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 151301
+}

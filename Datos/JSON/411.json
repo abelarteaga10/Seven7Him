@@ -1,0 +1,143 @@
+{
+  "numero": 411,
+  "titulo": "Bajo sus alas",
+  "audio": "himnos audio/411BajoSusAlas.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Bajo sus alas ¡seguro descanso!",
+        "Aunque anochece y amaga el turbión,"
+      ],
+      "inicio_ms": 19680,
+      "fin_ms": 36780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "en él confío, su brazo me guarda;",
+        "hijo soy de su eternal redención."
+      ],
+      "inicio_ms": 36780,
+      "fin_ms": 55280
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salvo en Jesús, salvo en Jesús,",
+        "¿quién de él podrá apartarme?"
+      ],
+      "inicio_ms": 55280,
+      "fin_ms": 69480
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Bajo sus alas siempre estaré",
+        "salvo y seguro por siempre."
+      ],
+      "inicio_ms": 69480,
+      "fin_ms": 84280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Bajo sus alas ¡eterno refugio!",
+        "Tanto lo anhela este fiel corazón."
+      ],
+      "inicio_ms": 84280,
+      "fin_ms": 100080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si para mí no hay remedio en la tierra,",
+        "Cristo me sana y me da bendición."
+      ],
+      "inicio_ms": 100080,
+      "fin_ms": 117380
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salvo en Jesús, salvo en Jesús,",
+        "¿quién de él podrá apartarme?"
+      ],
+      "inicio_ms": 117380,
+      "fin_ms": 133980
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Bajo sus alas siempre estaré",
+        "salvo y seguro por siempre."
+      ],
+      "inicio_ms": 133980,
+      "fin_ms": 148980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Bajo sus alas ¡placer indecible!",
+        "Me escondo aquí mientras pase mi afán."
+      ],
+      "inicio_ms": 148980,
+      "fin_ms": 165080
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Fiel protección de mi fiero enemigo,",
+        "paz y salud me proporcionarán."
+      ],
+      "inicio_ms": 165080,
+      "fin_ms": 187480
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salvo en Jesús, salvo en Jesús,",
+        "¿quién de él podrá apartarme?"
+      ],
+      "inicio_ms": 187480,
+      "fin_ms": 200480
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Bajo sus alas siempre estaré",
+        "salvo y seguro por siempre."
+      ],
+      "inicio_ms": 200480,
+      "fin_ms": 226700
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 229355
+}

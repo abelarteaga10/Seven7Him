@@ -1,0 +1,114 @@
+{
+  "numero": 206,
+  "titulo": "Padre, tu Palabra es mi delicia",
+  "audio": "himnos audio/206PadreTuPalabraEsMiDelicia.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Padre, tu Palabra es",
+        "mi delicia y mi solaz,",
+        "guía siempre aquí mis pies"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y a mi pecho trae la paz.",
+        "Es tu santa Ley, Señor,",
+        "faro eterno, celestial,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que en perenne resplandor",
+        "norte y guía es al mortal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cuando obedecí tu voz",
+        "en tu gracia fuerza hallé,",
+        "y con firme pie, y veloz,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "por tus sendas caminé.",
+        "Tu verdad es mi sostén",
+        "contra duda y tentación,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y destila calma y bien",
+        "cuando asalta la aflicción."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Son tus dichos para mí",
+        "prendas fieles de salud.",
+        "Dame, pues, que te oiga a ti"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "con filial solicitud.",
+        "Es mi ciencia, mi saber,",
+        "tu divina voluntad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y por siempre lo ha de ser",
+        "en la grande eternidad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

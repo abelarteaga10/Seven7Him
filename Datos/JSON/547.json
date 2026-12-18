@@ -1,0 +1,58 @@
+{
+  "numero": 547,
+  "titulo": "Sábado es",
+  "audio": "himnos audio/547SbadoEs.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sábado es, sábado es,",
+        "día del Señor,",
+        "lo hizo Dios por mí."
+      ],
+      "inicio_ms": 15180,
+      "fin_ms": 27580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Me alegraré, me alegraré,",
+        "en su gran amor,",
+        "en su gran amor."
+      ],
+      "inicio_ms": 27580,
+      "fin_ms": 39280
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sábado es, día del Señor;",
+        "me alegraré",
+        "en su gran amor."
+      ],
+      "inicio_ms": 39280,
+      "fin_ms": 48980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sábado es, sábado es,",
+        "día del Señor."
+      ],
+      "inicio_ms": 48980,
+      "fin_ms": 59600
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 62642
+}

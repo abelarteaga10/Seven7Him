@@ -1,0 +1,143 @@
+{
+  "numero": 297,
+  "titulo": "Salvado con sangre por Cristo",
+  "audio": "himnos audio/297SalvadoConSangrePorCristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Salvado con sangre por Cristo,",
+        "me agrada cantar de su amor."
+      ],
+      "inicio_ms": 14889,
+      "fin_ms": 26274
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ya soy, por su gracia infinita,",
+        "un hijo de mi Redentor."
+      ],
+      "inicio_ms": 26274,
+      "fin_ms": 34325
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por él, por él,",
+        "comprado con sangre yo soy."
+      ],
+      "inicio_ms": 34325,
+      "fin_ms": 43556
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salvado por su sacrificio,",
+        "con Cristo al cielo yo voy."
+      ],
+      "inicio_ms": 43556,
+      "fin_ms": 52432
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Alabo al Señor Jesucristo",
+        "con alma encendida en fervor."
+      ],
+      "inicio_ms": 52432,
+      "fin_ms": 63591
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No puedo callar lo que he visto;",
+        "por eso hoy canto su amor."
+      ],
+      "inicio_ms": 63591,
+      "fin_ms": 72828
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por él, por él,",
+        "comprado con sangre yo soy."
+      ],
+      "inicio_ms": 72828,
+      "fin_ms": 79251
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salvado por su sacrificio,",
+        "con Cristo al cielo yo voy."
+      ],
+      "inicio_ms": 79251,
+      "fin_ms": 89301
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Seguro estoy de que en gloria",
+        "veré al Autor de la Ley."
+      ],
+      "inicio_ms": 89301,
+      "fin_ms": 100087
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Me guarda en su misericordia,",
+        "elevo mi canto al Rey."
+      ],
+      "inicio_ms": 100087,
+      "fin_ms": 110817
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Por él, por él,",
+        "comprado con sangre yo soy."
+      ],
+      "inicio_ms": 110817,
+      "fin_ms": 118985
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salvado por su sacrificio,",
+        "con Cristo al cielo yo voy."
+      ],
+      "inicio_ms": 118985,
+      "fin_ms": 135037
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 139024
+}

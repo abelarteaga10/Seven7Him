@@ -1,0 +1,97 @@
+{
+  "numero": 245,
+  "titulo": "Cúmplase, oh Cristo, tu voluntad",
+  "audio": "himnos audio/245CmplaseOhCristoTuVoluntad.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cúmplase, oh Cristo, tu voluntad.",
+        "Solo tú puedes mi alma salvar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cual alfarero, para tu honor",
+        "vasija útil hazme, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cúmplase, oh Cristo, tu voluntad.",
+        "Quita de mi alma toda maldad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cual blanca nieve hazla fulgir,",
+        "y fiel y humilde hazme vivir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cúmplase, oh Cristo, tu voluntad.",
+        "Toda dolencia puedes sanar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "cuitas, pesares, con tu poder",
+        "quieres hacerlos desvanecer."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cúmplase, oh Cristo, tu voluntad.",
+        "Mora en mi alma, dame tu paz,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "para que el mundo vea tu amor,",
+        "tu obra perfecta, buen Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "numero": 500,
+  "titulo": "Hazme tu siervo",
+  "audio": "himnos audio/500HazmeTuSiervo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hazme tu siervo, humilde y fiel.",
+        "que ayude a todos con tu amor.",
+        "Sea el ruego de mi corazón:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "hazme tu siervo, quiero escucharte",
+        "y obedecerte, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

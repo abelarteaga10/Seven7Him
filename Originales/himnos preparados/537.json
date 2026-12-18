@@ -1,0 +1,101 @@
+{
+  "numero": 537,
+  "titulo": "Sábado santo",
+  "audio": "himnos audio/537SbadoSanto.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sábado santo de Jehová",
+        "es este día de solaz.",
+        "En él adoro al Hacedor,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y halla mi alma así la paz,",
+        "y halla mi alma así la paz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Todas sus horas santas son;",
+        "nunca las vivo para mí,",
+        "y nada vil perturba así"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "mi comunión feliz con Dios,",
+        "mi comunión feliz con Dios."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Esta delicia semanal",
+        "es anticipo aquí de Sion;",
+        "me acerca al trono celestial"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "al alentar mi devoción,",
+        "al alentar mi devoción."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Todo pesar olvido hoy;",
+        "dejo también mi cruel afán.",
+        "Del sábado es autor Jesús:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "ríndole entonces culto a él,",
+        "ríndole entonces culto a él."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

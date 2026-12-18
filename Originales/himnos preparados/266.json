@@ -1,0 +1,201 @@
+{
+  "numero": 266,
+  "titulo": "Vivo por Cristo",
+  "audio": "himnos audio/266VivoPorCristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Vivo por Cristo, confiando en su amor,",
+        "vida me imparte, poder y valor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "grande es el gozo que tengo por él,",
+        "es de mi senda Jesús guía fiel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, Salvador bendito!,",
+        "me doy tan solo a ti,",
+        "porque tú en el Calvario",
+        "te diste allí por mí;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "no tengo más Maestro,",
+        "yo fiel te serviré;",
+        "a ti me doy pues tuyo soy,",
+        "de mi alma eterno Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Vivo por Cristo, murió pues por mí;",
+        "siempre servirle yo quisiera aquí;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "porque me ha dado tal prueba de amor",
+        "quiero rendirme por siempre al Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, Salvador bendito!,",
+        "me doy tan solo a ti,",
+        "porque tú en el Calvario",
+        "te diste allí por mí;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "no tengo más Maestro,",
+        "yo fiel te serviré;",
+        "a ti me doy pues tuyo soy,",
+        "de mi alma eterno Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Vivo por Cristo, doquiera que esté;",
+        "ya por su ayuda sus obras haré;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "pruebas hoy llevo con gozo y amor,",
+        "pues veo en ellas la cruz del Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, Salvador bendito!,",
+        "me doy tan solo a ti,",
+        "porque tú en el Calvario",
+        "te diste allí por mí;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "no tengo más Maestro,",
+        "yo fiel te serviré;",
+        "a ti me doy pues tuyo soy,",
+        "de mi alma eterno Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Vivo sirviendo, siguiendo al Señor;",
+        "quiero imitar a mi buen Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Busco a las almas hablándoles de él,",
+        "y es mi deseo ser constante y fiel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, Salvador bendito!,",
+        "me doy tan solo a ti,",
+        "porque tú en el Calvario",
+        "te diste allí por mí;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "no tengo más Maestro,",
+        "yo fiel te serviré;",
+        "a ti me doy pues tuyo soy,",
+        "de mi alma eterno Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "numero": 304,
+  "titulo": "Mi Redentor, el Rey de gloria",
+  "audio": "himnos audio/304MiRedentorElReyDeGloria.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Mi Redentor, el Rey de gloria,",
+        "que vive yo seguro estoy;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y da coronas de victoria;",
+        "a recibir la mía voy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Que permanezca, no pidáis,",
+        "entre el bullicio y el vaivén;",
+        "el mundo hoy dejar quisiera,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "aun cuando fuese cual Edén.",
+        "El día, nada más, aguardo en",
+        "que el Rey me diga: \"Hijo, ven\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En mi Señor Jesús confío,",
+        "su sangre clama a mi favor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "es dueño él de mi albedrío,",
+        "estar con él es lo mejor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Que permanezca, no pidáis,",
+        "entre el bullicio y el vaivén;",
+        "el mundo hoy dejar quisiera,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "aun cuando fuese cual Edén.",
+        "El día, nada más, aguardo en",
+        "que el Rey me diga: \"Hijo, ven\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "De tanto amor me maravillo,",
+        "y no me canso de cantar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "me libertó de mi peligro,",
+        "sufriendo todo en mi lugar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Que permanezca, no pidáis,",
+        "entre el bullicio y el vaivén;",
+        "el mundo hoy dejar quisiera,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "aun cuando fuese cual Edén.",
+        "El día, nada más, aguardo en",
+        "que el Rey me diga: \"Hijo, ven\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Consuélome en su larga ausencia",
+        "pensando: Pronto volverá;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "entonces su gloriosa herencia",
+        "a cada fiel Jesús dará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Que permanezca, no pidáis,",
+        "entre el bullicio y el vaivén;",
+        "el mundo hoy dejar quisiera,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "aun cuando fuese cual Edén.",
+        "El día, nada más, aguardo en",
+        "que el Rey me diga: \"Hijo, ven\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

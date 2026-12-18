@@ -1,0 +1,75 @@
+{
+  "numero": 529,
+  "titulo": "Iglesia de Cristo",
+  "audio": "himnos audio/529IglesiaDeCristo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Iglesia de Cristo, reanima tu amor",
+        "y espera, velando, a tu augusto Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús, el Esposo, vestido de honor,",
+        "viniendo se anuncia con fuerte clamor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si falta en algunos el santo fervor,",
+        "la fe sea en todos el despertador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Velad, compañeros, velad sin temor,",
+        "que está con nosotros el Consolador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Quien sigue la senda del vil pecador,",
+        "se entrega en los brazos de un sueño traidor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mas para los siervos del buen Salvador,",
+        "velar esperando es su anhelo mejor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

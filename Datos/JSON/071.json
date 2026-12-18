@@ -1,0 +1,211 @@
+{
+  "numero": 71,
+  "titulo": "Cada cosa hermosa",
+  "audio": "himnos audio/071CadaCosaHermosa.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [
+    "Coro inicial según TXT y grabación. Revisar repeticiones."
+  ],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cada cosa hermosa aquí",
+        "y todo su esplendor,"
+      ],
+      "inicio_ms": 20680,
+      "fin_ms": 30780
+    },
+    {
+      "orden": 2,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "es la obra sin igual",
+        "del grande Creador."
+      ],
+      "inicio_ms": 30780,
+      "fin_ms": 40480
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "A cada flor que se abre,",
+        "al ave musical."
+      ],
+      "inicio_ms": 40480,
+      "fin_ms": 50380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "vistió de tonos bellos,",
+        "el Padre celestial."
+      ],
+      "inicio_ms": 50380,
+      "fin_ms": 61480
+    },
+    {
+      "orden": 5,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cada cosa hermosa aquí",
+        "y todo su esplendor,"
+      ],
+      "inicio_ms": 61480,
+      "fin_ms": 71380
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "es la obra sin igual",
+        "del grande Creador."
+      ],
+      "inicio_ms": 71380,
+      "fin_ms": 81180
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Montañas majestuosas,",
+        "el río al correr,"
+      ],
+      "inicio_ms": 81180,
+      "fin_ms": 91780
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "la paz del sol poniente,",
+        "el bello amanecer."
+      ],
+      "inicio_ms": 91780,
+      "fin_ms": 101980
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cada cosa hermosa aquí",
+        "y todo su esplendor,"
+      ],
+      "inicio_ms": 101980,
+      "fin_ms": 111880
+    },
+    {
+      "orden": 10,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "es la obra sin igual",
+        "del grande Creador."
+      ],
+      "inicio_ms": 111880,
+      "fin_ms": 121980
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "El viento del invierno,",
+        "la brisa estival,"
+      ],
+      "inicio_ms": 121980,
+      "fin_ms": 131480
+    },
+    {
+      "orden": 12,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "los frutos en el huerto,",
+        "el fresco manantial."
+      ],
+      "inicio_ms": 131480,
+      "fin_ms": 142580
+    },
+    {
+      "orden": 13,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cada cosa hermosa aquí",
+        "y todo su esplendor,"
+      ],
+      "inicio_ms": 142580,
+      "fin_ms": 152780
+    },
+    {
+      "orden": 14,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "es la obra sin igual",
+        "del grande Creador."
+      ],
+      "inicio_ms": 152780,
+      "fin_ms": 162280
+    },
+    {
+      "orden": 15,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Nos concedió la vista",
+        "y labios para hablar"
+      ],
+      "inicio_ms": 162280,
+      "fin_ms": 171680
+    },
+    {
+      "orden": 16,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "del Creador eterno",
+        "que tanto pudo amar."
+      ],
+      "inicio_ms": 171680,
+      "fin_ms": 183880
+    },
+    {
+      "orden": 17,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cada cosa hermosa aquí",
+        "y todo su esplendor,"
+      ],
+      "inicio_ms": 183880,
+      "fin_ms": 194580
+    },
+    {
+      "orden": 18,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "es la obra sin igual",
+        "del grande Creador."
+      ],
+      "inicio_ms": 194580,
+      "fin_ms": 206700
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 209398
+}

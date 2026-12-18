@@ -1,0 +1,77 @@
+{
+  "numero": 101,
+  "titulo": "Cabeza sacrosanta",
+  "audio": "himnos audio/101CabezaSacrosanta.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cabeza sacrosanta, herida en mi favor;",
+        "espinas la rodean que aumentan su dolor."
+      ],
+      "inicio_ms": 11180,
+      "fin_ms": 34480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Glorioso amor refleja y dulce salvación,",
+        "aun cuando la desprecien, le doy mi devoción."
+      ],
+      "inicio_ms": 34480,
+      "fin_ms": 58680
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tu grande sufrimiento da vida al transgresor.",
+        "Mi culpa fue terrible, mas te agobió a ti."
+      ],
+      "inicio_ms": 58680,
+      "fin_ms": 82180
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ante tus pies me rindo, amado Salvador.",
+        "Pidiendo, arrepentido, me des tu gracia hoy."
+      ],
+      "inicio_ms": 82180,
+      "fin_ms": 106480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Oh!, ¿cómo agradecerte, querido y buen Jesús,",
+        "por toda tu angustia, por tu dolor si fin?"
+      ],
+      "inicio_ms": 106480,
+      "fin_ms": 129680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Hazme un fiel hijo tuyo, sostenme, mi Señor.",
+        "Que nunca te abandone, precioso Redentor."
+      ],
+      "inicio_ms": 129680,
+      "fin_ms": 156400
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 158459
+}

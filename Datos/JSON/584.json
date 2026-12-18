@@ -1,0 +1,77 @@
+{
+  "numero": 584,
+  "titulo": "Amémonos, hermanos",
+  "audio": "himnos audio/584AmmonosHermanos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Amémonos, hermanos, con tierno y puro amor;",
+        "pues somos la familia de nuestro Padre, Dios."
+      ],
+      "inicio_ms": 29780,
+      "fin_ms": 54980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Amémonos, hermanos, lo quiere el Salvador,",
+        "que su preciosa sangre por todos derramó."
+      ],
+      "inicio_ms": 54980,
+      "fin_ms": 80680
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Amémonos, hermanos, en dulce comunión,",
+        "y paz y afecto y gracia dará el Consolador."
+      ],
+      "inicio_ms": 80680,
+      "fin_ms": 104680
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Amémonos, hermanos, y en nuestra santa unión",
+        "no existan asperezas ni discordante voz."
+      ],
+      "inicio_ms": 104680,
+      "fin_ms": 132180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Amémonos, hermanos, y al mundo pecador",
+        "mostremos cómo viven los que salvados son."
+      ],
+      "inicio_ms": 132180,
+      "fin_ms": 156180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Amémonos, hermanos, de todo corazón;",
+        "lo ordena Dios, el Padre: su Ley es ley de amor."
+      ],
+      "inicio_ms": 156180,
+      "fin_ms": 185000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 191530
+}

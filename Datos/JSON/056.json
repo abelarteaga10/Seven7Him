@@ -1,0 +1,33 @@
+{
+  "numero": 56,
+  "titulo": "De tal manera amó",
+  "audio": "himnos audio/056DeTalManeraAm.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "De tal manera amó al mundo nuestro Dios",
+        "que ha dado a su Hijo, Cristo el Señor;"
+      ],
+      "inicio_ms": 12980,
+      "fin_ms": 33680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "que todos los que en él confían en verdad,",
+        "tienen vida eternal."
+      ],
+      "inicio_ms": 33680,
+      "fin_ms": 46600
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 50521
+}

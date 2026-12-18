@@ -1,0 +1,143 @@
+{
+  "numero": 145,
+  "titulo": "Con acentos de alegría",
+  "audio": "himnos audio/145ConAcentosDeAlegra.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Con acentos de alegría hoy loamos al Señor,",
+        "que en este grato día nos constriñe con su amor."
+      ],
+      "inicio_ms": 11580,
+      "fin_ms": 30980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Adoremos al que quiso congregarnos otra vez",
+        "como miembros de su iglesia, todos de una misma fe."
+      ],
+      "inicio_ms": 30980,
+      "fin_ms": 49780
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con fervor, con fervor,",
+        "a nuestro Rey cantemos,"
+      ],
+      "inicio_ms": 49780,
+      "fin_ms": 57980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y su amor, y su amor,",
+        "nos guarde en santa unión."
+      ],
+      "inicio_ms": 57980,
+      "fin_ms": 70480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Gloria a nuestro Rey amante que nos da su santa paz,",
+        "que en su gracia desbordante, para todos da solaz."
+      ],
+      "inicio_ms": 70480,
+      "fin_ms": 89380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Levantemos nuestras voces y digamos con fervor:",
+        "¡Gloria al Hijo bondadoso! ¡Gloria a nuestro Redentor!"
+      ],
+      "inicio_ms": 89380,
+      "fin_ms": 108580
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con fervor, con fervor,",
+        "a nuestro Rey cantemos,"
+      ],
+      "inicio_ms": 108580,
+      "fin_ms": 118080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y su amor, y su amor,",
+        "nos guarde en santa unión."
+      ],
+      "inicio_ms": 118080,
+      "fin_ms": 129480
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Oh, Señor!, hoy te adoramos con fervor y gratitud,",
+        "y anhelosos te pedimos que nos brindes tu salud."
+      ],
+      "inicio_ms": 129480,
+      "fin_ms": 148380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Que unidos como hermanos te adoremos sin cesar,",
+        "y en tu gracia bienhechora procuremos siempre estar."
+      ],
+      "inicio_ms": 148380,
+      "fin_ms": 167380
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Con fervor, con fervor,",
+        "a nuestro Rey cantemos,"
+      ],
+      "inicio_ms": 167380,
+      "fin_ms": 176980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y su amor, y su amor,",
+        "nos guarde en santa unión."
+      ],
+      "inicio_ms": 176980,
+      "fin_ms": 190000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 192157
+}

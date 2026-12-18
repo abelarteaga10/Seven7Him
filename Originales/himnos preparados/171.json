@@ -1,0 +1,189 @@
+{
+  "numero": 171,
+  "titulo": "¿Has oído el mensaje?",
+  "audio": "himnos audio/171hasOidoElMensaje.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Has oído el mensaje del regreso del Señor?",
+        "La trompeta a medianoche sonará;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "a sus fieles todos llamará sin olvidarte a ti,",
+        "si con Cristo te alistas a vivir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él viene, él viene, mirad; cercano, cercano él está.",
+        "Las perlinas puertas ya ábrense de par en par",
+        "y los salvos entrarán en el Edén;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y sus voces jubilosas con los ángeles se oirán,",
+        "pues allí habitaremos con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "A los cielos subiremos con los ángeles de luz;",
+        "los amados separados se unirán"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "con nosotros para siempre; nunca se apartarán,",
+        "pues allí habitaremos con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él viene, él viene, mirad; cercano, cercano él está.",
+        "Las perlinas puertas ya ábrense de par en par",
+        "y los salvos entrarán en el Edén;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y sus voces jubilosas con los ángeles se oirán,",
+        "pues allí habitaremos con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Andaremos por los mundos do el pecado no entró;",
+        "del amor les hablaremos de Jesús,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "que a buscarnos vino para darnos vida eternal,",
+        "pues allí habitaremos con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él viene, él viene, mirad; cercano, cercano él está.",
+        "Las perlinas puertas ya ábrense de par en par",
+        "y los salvos entrarán en el Edén;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y sus voces jubilosas con los ángeles se oirán,",
+        "pues allí habitaremos con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Pasarán los siglos uno tras el otro sin cesar,",
+        "y el vigor perenne no se perderá"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "de esa juventud eterna, primavera sin menguar,",
+        "pues allí habitaremos con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Él viene, él viene, mirad; cercano, cercano él está.",
+        "Las perlinas puertas ya ábrense de par en par",
+        "y los salvos entrarán en el Edén;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y sus voces jubilosas con los ángeles se oirán,",
+        "pues allí habitaremos con Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

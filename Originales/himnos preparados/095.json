@@ -1,0 +1,185 @@
+{
+  "numero": 95,
+  "titulo": "Un día",
+  "audio": "himnos audio/095UnDa.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Un día que el cielo sus glorias cantaba,",
+        "un día que el mal imperaba más cruel,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús descendió y al nacer de una virgen",
+        "nos dio con su vida un ejemplo tan fiel."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vivo, me amaba; muerto, salvome;",
+        "y en el sepulcro mi mal enterró;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "resucitado, él es mi justicia;",
+        "un día él viene, pues lo prometió."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Un día lleváronle al monte Calvario,",
+        "un día enclaváronle sobre una cruz;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "sufriendo dolores y pena de muerte,",
+        "expiando el pecado, salvome Jesús."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vivo, me amaba; muerto, salvome;",
+        "y en el sepulcro mi mal enterró;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "resucitado, él es mi justicia;",
+        "un día él viene, pues lo prometió."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Un día la tumba ocultarle no pudo,",
+        "un día el ángel la piedra quitó;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "habiendo Jesús ya a la muerte vencido,",
+        "a estar con su Padre en su trono, ascendió."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vivo, me amaba; muerto, salvome;",
+        "y en el sepulcro mi mal enterró;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "resucitado, él es mi justicia;",
+        "un día él viene, pues lo prometió."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Un día vendrá y con voz de arcángel",
+        "un día en su gloria el Señor brillará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¡Oh día admirable en que unido su pueblo",
+        "loores a Cristo por siempre dará!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Vivo, me amaba; muerto, salvome;",
+        "y en el sepulcro mi mal enterró;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "resucitado, él es mi justicia;",
+        "un día él viene, pues lo prometió."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

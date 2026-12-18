@@ -1,0 +1,101 @@
+{
+  "numero": 394,
+  "titulo": "¡Cuán firme cimiento!",
+  "audio": "himnos audio/394cunFirmeCimiento.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Cuán firme cimiento ha puesto a la fe",
+        "el Padre en su eterna Palabra de amor!",
+        "¿Qué más a su pueblo pudiera añadir"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "de lo que en su Libro ha dicho el Señor,",
+        "de lo que en su Libro ha dicho el Señor?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "\"No tengas temor, pues contigo yo estoy.",
+        "Sí, yo soy tu Dios, y te socorreré.",
+        "Apoyo, sostén, fortaleza y poder."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Con mi diestra justa yo te salvaré,",
+        "con mi diestra justa yo te salvaré."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "\"Las aguas profundas no te anegarán,",
+        "ni aun cuando cruzares el mar de aflicción;",
+        "pues siempre contigo en tu angustia andaré,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "trocando tus penas en gran bendición,",
+        "trocando tus penas en gran bendición."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "\"Si te hallas probado en ardiente crisol",
+        "mi gracia potente tu fe sostendrá;",
+        "tan solo la escoria deseo quemar,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y el oro de tu alma más puro saldrá,",
+        "y el oro de tu alma más puro saldrá\"."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

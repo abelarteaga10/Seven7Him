@@ -1,0 +1,99 @@
+{
+  "numero": 52,
+  "titulo": "Señor Jesús, el día ya se fue",
+  "audio": "himnos audio/052SeorJessElDaYaSeFue.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Señor Jesús, el día ya se fue;",
+        "la noche cierra, oh, conmigo sé;"
+      ],
+      "inicio_ms": 11080,
+      "fin_ms": 31080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "al desvalido, por tu compasión",
+        "dale tu amparo y consolación."
+      ],
+      "inicio_ms": 31080,
+      "fin_ms": 52080
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Veloz el día nuestro huyendo va,",
+        "su gloria, sus ensueños pasan ya;"
+      ],
+      "inicio_ms": 52080,
+      "fin_ms": 70980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "mudanza y muerte veo en redor;",
+        "no mudas tú: conmigo sé, Señor."
+      ],
+      "inicio_ms": 70980,
+      "fin_ms": 91280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Tu gracia en todo el día he menester.",
+        "¿Quién otro puede al tentador vencer?"
+      ],
+      "inicio_ms": 91280,
+      "fin_ms": 110680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¿Qué otro amante guía encontraré?",
+        "En sombra o sol, Señor, conmigo sé."
+      ],
+      "inicio_ms": 110680,
+      "fin_ms": 131080
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Que vea al fin en mi postrer visión",
+        "de luz la senda que me lleve a Sion,"
+      ],
+      "inicio_ms": 131080,
+      "fin_ms": 150480
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "do alegre cantaré al triunfar la fe:",
+        "\"Jesús conmigo en vida y muerte fue\"."
+      ],
+      "inicio_ms": 150480,
+      "fin_ms": 172900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 175229
+}

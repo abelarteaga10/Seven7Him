@@ -1,0 +1,99 @@
+{
+  "numero": 496,
+  "titulo": "Sus manos somos",
+  "audio": "himnos audio/496SusManosSomos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sus manos somos,",
+        "que ayudan en el mundo."
+      ],
+      "inicio_ms": 24380,
+      "fin_ms": 35780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Somos sus pies,",
+        "que van donde él los guía."
+      ],
+      "inicio_ms": 35780,
+      "fin_ms": 46380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Somos su amor,",
+        "lumbre en las tinieblas."
+      ],
+      "inicio_ms": 46380,
+      "fin_ms": 58380
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Somos su luz",
+        "en la oscuridad."
+      ],
+      "inicio_ms": 58380,
+      "fin_ms": 70180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Sus ojos somos,",
+        "que ven a los sufrientes."
+      ],
+      "inicio_ms": 70180,
+      "fin_ms": 82080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Somos su voz,",
+        "que anuncia su regreso."
+      ],
+      "inicio_ms": 82080,
+      "fin_ms": 91980
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Somos su amor,",
+        "lumbre en las tinieblas."
+      ],
+      "inicio_ms": 91980,
+      "fin_ms": 105780
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Somos su luz",
+        "en la oscuridad."
+      ],
+      "inicio_ms": 105780,
+      "fin_ms": 117300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 119380
+}

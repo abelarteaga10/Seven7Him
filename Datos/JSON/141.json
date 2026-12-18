@@ -1,0 +1,116 @@
+{
+  "numero": 141,
+  "titulo": "¡Alabadle!",
+  "audio": "himnos audio/141alabadle.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Alabadle, fiel salvador compasivo!",
+        "¡Canta, oh tierra, canta su magno amor!",
+        "¡Saludadle, ángeles santos en gloria,"
+      ],
+      "inicio_ms": 18480,
+      "fin_ms": 41280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "tributad al nombre de Cristo honor!",
+        "En sus brazos él llevará a sus hijos;",
+        "guardarálos siempre cual fiel pastor."
+      ],
+      "inicio_ms": 41280,
+      "fin_ms": 64380
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Entonad canción a su excelsa grandeza;",
+        "ensalzadle en himnos de santo amor!"
+      ],
+      "inicio_ms": 64380,
+      "fin_ms": 80180
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Alabadle, fiel Salvador compasivo!,",
+        "quien por nuestras faltas su vida dio.",
+        "¡Roca eterna, nuestra inmortal Esperanza,"
+      ],
+      "inicio_ms": 80180,
+      "fin_ms": 102880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Rey del cielo que en la cruz murió!",
+        "¡Dadle gloria; nuestros pesares lleva!",
+        "¡Alabad tan ancho y profundo amor!"
+      ],
+      "inicio_ms": 102880,
+      "fin_ms": 125980
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Entonad canción a su excelsa grandeza;",
+        "ensalzadle en himnos de santo amor!"
+      ],
+      "inicio_ms": 125980,
+      "fin_ms": 142780
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Alabadle, fiel Salvador compasivo,",
+        "querubines que obedecéis su Ley!",
+        "Cristo en gloria reina por siglos de siglos;"
+      ],
+      "inicio_ms": 142780,
+      "fin_ms": 165480
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "nuestro Abogado, Profeta y Rey.",
+        "Cristo viene, grande en poder y gloria.",
+        "¡Viene, sí, del mundo ya vencedor!"
+      ],
+      "inicio_ms": 165480,
+      "fin_ms": 188580
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Entonad canción a su excelsa grandeza;",
+        "ensalzadle en himnos de santo amor!"
+      ],
+      "inicio_ms": 188580,
+      "fin_ms": 207000
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 210181
+}

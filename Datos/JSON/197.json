@@ -1,0 +1,59 @@
+{
+  "numero": 197,
+  "titulo": "Dulce Espíritu",
+  "audio": "himnos audio/197DulceEspritu.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hay un dulce Espíritu aquí,",
+        "y yo sé que es el Espíritu de mi Señor.",
+        "En los rostros veo gozo y paz,"
+      ],
+      "inicio_ms": 18980,
+      "fin_ms": 50180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y yo sé que está presente el Señor.",
+        "Dulce presencia del Salvador;",
+        "permanece aquí, Señor,"
+      ],
+      "inicio_ms": 50180,
+      "fin_ms": 79880
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "llénanos con tu amor.",
+        "Por tus bondades",
+        "te adoramos hoy;"
+      ],
+      "inicio_ms": 79880,
+      "fin_ms": 101380
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y que al salir de aquí,",
+        "con nueva vida en ti,",
+        "llevemos tu amor."
+      ],
+      "inicio_ms": 101380,
+      "fin_ms": 120700
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 123193
+}

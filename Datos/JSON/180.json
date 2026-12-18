@@ -1,0 +1,77 @@
+{
+  "numero": 180,
+  "titulo": "Sí, lo veremos",
+  "audio": "himnos audio/180SiLoVeremos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sí, lo veremos cuando venga en gloria.",
+        "Sí, lo veremos al Rey y Señor."
+      ],
+      "inicio_ms": 12180,
+      "fin_ms": 27580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ángeles y hombres le darán la gloria;",
+        "alzando voces, hosannas cantarán."
+      ],
+      "inicio_ms": 27580,
+      "fin_ms": 41480
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Sí, lo veremos la mañana hermosa.",
+        "Sí, lo veremos en todo esplendor."
+      ],
+      "inicio_ms": 41480,
+      "fin_ms": 55980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Huestes triunfantes de los redimidos",
+        "entonaremos hosannas a Jesús."
+      ],
+      "inicio_ms": 55980,
+      "fin_ms": 71080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Sí, lo veremos en aquel gran día.",
+        "Sí, lo veremos en su majestad. Todos unidos le"
+      ],
+      "inicio_ms": 71080,
+      "fin_ms": 88980
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "tributaremos nuestra alabanza:",
+        "¡Hosanna al Señor! ¡Hosanna al Señor!"
+      ],
+      "inicio_ms": 88980,
+      "fin_ms": 108200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 110446
+}

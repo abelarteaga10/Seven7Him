@@ -1,0 +1,187 @@
+{
+  "numero": 129,
+  "titulo": "Cual Jesús no hay otro nombre",
+  "audio": "himnos audio/129CualJessNoHayOtroNombre.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "No hay nombre en esta tierra",
+        "cual el nombre de Jesús;"
+      ],
+      "inicio_ms": 11880,
+      "fin_ms": 22080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "fuente es para el cristiano",
+        "de perdón, justicia y luz."
+      ],
+      "inicio_ms": 22080,
+      "fin_ms": 34580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús, Jesús,",
+        "cual Jesús no hay otro nombre;"
+      ],
+      "inicio_ms": 34580,
+      "fin_ms": 44680
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús, Jesús,",
+        "cual Jesús no hay otro nombre."
+      ],
+      "inicio_ms": 44680,
+      "fin_ms": 54680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Mi esperanza es ver su gloria",
+        "cuando vuelva vencedor,"
+      ],
+      "inicio_ms": 54680,
+      "fin_ms": 65480
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y ensalzar tan digno nombre",
+        "es mi tema inspirador."
+      ],
+      "inicio_ms": 65480,
+      "fin_ms": 79880
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús, Jesús,",
+        "cual Jesús no hay otro nombre;"
+      ],
+      "inicio_ms": 79880,
+      "fin_ms": 92180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús, Jesús,",
+        "cual Jesús no hay otro nombre."
+      ],
+      "inicio_ms": 92180,
+      "fin_ms": 97980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Si en su dilatada viña",
+        "quiere que trabaje yo,"
+      ],
+      "inicio_ms": 97980,
+      "fin_ms": 107980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "bastará ir en su nombre",
+        "para hacer lo que mandó."
+      ],
+      "inicio_ms": 107980,
+      "fin_ms": 119980
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús, Jesús,",
+        "cual Jesús no hay otro nombre;"
+      ],
+      "inicio_ms": 119980,
+      "fin_ms": 131180
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús, Jesús,",
+        "cual Jesús no hay otro nombre."
+      ],
+      "inicio_ms": 131180,
+      "fin_ms": 140280
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Si la mano de la muerte",
+        "con su frío siento en mí,"
+      ],
+      "inicio_ms": 140280,
+      "fin_ms": 149880
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "al oír su santo nombre",
+        "nada temeré allí."
+      ],
+      "inicio_ms": 149880,
+      "fin_ms": 162880
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús, Jesús,",
+        "cual Jesús no hay otro nombre;"
+      ],
+      "inicio_ms": 162880,
+      "fin_ms": 173780
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Jesús, Jesús,",
+        "cual Jesús no hay otro nombre."
+      ],
+      "inicio_ms": 173780,
+      "fin_ms": 184200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 186880
+}

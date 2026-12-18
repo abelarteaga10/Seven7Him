@@ -1,0 +1,99 @@
+{
+  "numero": 582,
+  "titulo": "Hoy venimos cual hermanos",
+  "audio": "himnos audio/582HoyVenimosCualHermanos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hoy venimos cual hermanos",
+        "a la Cena del Señor;"
+      ],
+      "inicio_ms": 13780,
+      "fin_ms": 24880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "acerquémonos, cristianos;",
+        "que nos llene santo amor."
+      ],
+      "inicio_ms": 24880,
+      "fin_ms": 35680
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En memoria de su muerte",
+        "y la sangre que vertió,"
+      ],
+      "inicio_ms": 35680,
+      "fin_ms": 46880
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "celebremos el banquete",
+        "que en su amor nos ordenó."
+      ],
+      "inicio_ms": 46880,
+      "fin_ms": 57980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Recordando las angustias",
+        "que sufriera el Salvador,"
+      ],
+      "inicio_ms": 57980,
+      "fin_ms": 69080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "dividida se halla el alma",
+        "entre el gozo y el dolor."
+      ],
+      "inicio_ms": 69080,
+      "fin_ms": 79680
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Invoquemos la presencia",
+        "del divino Redentor;"
+      ],
+      "inicio_ms": 79680,
+      "fin_ms": 90680
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "que nos mire con clemencia",
+        "y nos llene de su amor."
+      ],
+      "inicio_ms": 90680,
+      "fin_ms": 108300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 114521
+}

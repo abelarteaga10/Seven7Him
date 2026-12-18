@@ -1,0 +1,81 @@
+{
+  "numero": 487,
+  "titulo": "Cristo, eres justo Rey",
+  "audio": "himnos audio/487CristoEresJustoRey.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo, eres justo Rey",
+        "desde siempre y desde Edén.",
+        "Guardan los cielos tu santa Ley,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "pues reina allá el bien.",
+        "Quiero en tu humilde grey",
+        "cumplir tu Ley de amor también."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cielos y tierra y mar",
+        "riges desde eternidad.",
+        "Ruégote quieras mi vida guiar;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "toma mi voluntad",
+        "y haz que en querer y obrar",
+        "acate yo tu autoridad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Oigase nuestra voz",
+        "hasta en celestial confín:",
+        "Gloria a ti, Verbo eterno y Dios;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "gloria, loor sin fin;",
+        "gloria, aleluya, oh Dios.",
+        "Loor a ti, loor sin fin."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

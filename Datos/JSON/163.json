@@ -1,0 +1,151 @@
+{
+  "numero": 163,
+  "titulo": "Cristo viene, esto es cierto",
+  "audio": "himnos audio/163CristoVieneEstoEsCierto.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cristo viene, esto es cierto,",
+        "porque lo ha dejado escrito;",
+        "siempre fiel a su promesa,"
+      ],
+      "inicio_ms": 9980,
+      "fin_ms": 21380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "por los suyos ya regresa.",
+        "¡Vedle ya, ved al Señor!",
+        "tráelos de la tumba triste,"
+      ],
+      "inicio_ms": 21380,
+      "fin_ms": 37880
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "de inmortalidad los viste.",
+        "¡Sí, vendrá! ¡Oh, sí, vendrá!"
+      ],
+      "inicio_ms": 37880,
+      "fin_ms": 51180
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El que en Gólgota muriendo",
+        "dio su vida bendiciendo,",
+        "viene ya resplandeciente,"
+      ],
+      "inicio_ms": 51180,
+      "fin_ms": 63480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "en las nubes, imponente.",
+        "¡Vedle ya, ved al Señor!",
+        "Vedle ya venir en gloria,"
+      ],
+      "inicio_ms": 63480,
+      "fin_ms": 81080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "coronado de victoria.",
+        "¡Sí, vendrá! ¡Oh, sí, vendrá!"
+      ],
+      "inicio_ms": 81080,
+      "fin_ms": 93180
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Las espinas, de despecho,",
+        "rayos rojos se han hecho,",
+        "y la caña se ha vuelto"
+      ],
+      "inicio_ms": 93180,
+      "fin_ms": 105480
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "regio cetro de su imperio.",
+        "¡Vedle ya, ved al Señor!",
+        "Síguenle ángeles gloriosos,"
+      ],
+      "inicio_ms": 105480,
+      "fin_ms": 121980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "escuadrones majestuosos.",
+        "¡Sí, vendrá! ¡Oh, sí, vendrá!"
+      ],
+      "inicio_ms": 121980,
+      "fin_ms": 136380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "¡Ay! de aquel que no haya ido",
+        "a Jesús ni recibido",
+        "ropa santa, regalada,"
+      ],
+      "inicio_ms": 136380,
+      "fin_ms": 149680
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "para bodas adornada.",
+        "¡Vedle ya, ved al Señor!",
+        "¡Al encuentro del Esposo!"
+      ],
+      "inicio_ms": 149680,
+      "fin_ms": 164980
+    },
+    {
+      "orden": 12,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Es el día más dichoso.",
+        "¡Sí, vendrá! ¡Oh, sí, vendrá!"
+      ],
+      "inicio_ms": 164980,
+      "fin_ms": 181100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 183380
+}

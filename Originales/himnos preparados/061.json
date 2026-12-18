@@ -1,0 +1,75 @@
+{
+  "numero": 61,
+  "titulo": "Santo, Santo, Santo, Dios Omnipotente",
+  "audio": "himnos audio/061SantoSantoSantoDiosOmnipotente.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Santo, Santo, Santo; Dios Omnipotente;",
+        "canto de mañana tu excelsa majestad;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Santo, Santo, Santo, fuerte y clemente,",
+        "Dios sobre todo, Rey de eternidad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Santo, Santo, Santo; ángeles te adoran;",
+        "echan sus coronas del trono en derredor;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "miles y millones ante ti se postran;",
+        "tú que eras, y eres, y has de ser, Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Santo, Santo, Santo; aunque estés velado,",
+        "aunque el ojo humano tu faz no pueda ver;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "solo tú eres santo, como tú no hay otro;",
+        "puro es tu amor, perfecto es tu poder."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

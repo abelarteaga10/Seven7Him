@@ -1,0 +1,99 @@
+{
+  "numero": 131,
+  "titulo": "Bendito es el nombre de Jesús",
+  "audio": "himnos audio/131BenditoEsElNombreDeJess.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Bendito es el nombre de Jesús,",
+        "a cuantos le confiesan con amor."
+      ],
+      "inicio_ms": 9780,
+      "fin_ms": 27580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús es Rey por la eternidad,",
+        "¡Aleluya! ¡Aleluya!"
+      ],
+      "inicio_ms": 27580,
+      "fin_ms": 47980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Tú eres Señor, Castillo y Roca fiel;",
+        "el Capitán que lucha contra el mal;"
+      ],
+      "inicio_ms": 47980,
+      "fin_ms": 65880
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "bendita Luz en la oscuridad,",
+        "¡Aleluya! ¡Aleluya!"
+      ],
+      "inicio_ms": 65880,
+      "fin_ms": 85280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Que con valor peleen por Jesús",
+        "los santos que aman a su Salvador."
+      ],
+      "inicio_ms": 85280,
+      "fin_ms": 102780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dios les dará, por gracia, galardón,",
+        "¡Aleluya! ¡Aleluya!"
+      ],
+      "inicio_ms": 102780,
+      "fin_ms": 122780
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "De mar a mar y en la Santa Ciudad,",
+        "el canto pronto habrá de resonar"
+      ],
+      "inicio_ms": 122780,
+      "fin_ms": 140180
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "al Creador, bendito Redentor:",
+        "¡Aleluya! ¡Aleluya!"
+      ],
+      "inicio_ms": 140180,
+      "fin_ms": 161500
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 164049
+}

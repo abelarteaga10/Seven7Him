@@ -1,0 +1,113 @@
+{
+  "numero": 613,
+  "titulo": "Hoy nos toca trabajar",
+  "audio": "himnos audio/613HoyNosTocaTrabajar.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hoy nos toca trabajar, hay batallas que ganar,",
+        "y nos pide el Capitán: voluntad, voluntad."
+      ],
+      "inicio_ms": 19380,
+      "fin_ms": 38580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Al sonido del clarín, presurosos acudid,",
+        "jóvenes, el Señor llama hoy."
+      ],
+      "inicio_ms": 38580,
+      "fin_ms": 56680
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo es nuestro Capitán, firmes avanzad.",
+        "Almas hay que rescatar; id sin vacilar,",
+        "jóvenes, el Señor llama hoy."
+      ],
+      "inicio_ms": 56680,
+      "fin_ms": 87180
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Los soldados de Satán derrotados quedarán.",
+        "Cerca el triunfo vemos ya. ¡Voluntad, voluntad!"
+      ],
+      "inicio_ms": 87180,
+      "fin_ms": 106480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "La armadura hoy vestid, adelante proseguid,",
+        "jóvenes, el Señor llama hoy."
+      ],
+      "inicio_ms": 106480,
+      "fin_ms": 125680
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo es nuestro Capitán, firmes avanzad.",
+        "Almas hay que rescatar; id sin vacilar,",
+        "jóvenes, el Señor llama hoy."
+      ],
+      "inicio_ms": 125680,
+      "fin_ms": 155080
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La victoria es nuestra ya, Satanás vencido está.",
+        "A ninguno ha de faltar voluntad, voluntad."
+      ],
+      "inicio_ms": 155080,
+      "fin_ms": 172880
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Si este triunfo obtenéis, el laurel alcanzaréis,",
+        "jóvenes, el Señor llama hoy."
+      ],
+      "inicio_ms": 172880,
+      "fin_ms": 193380
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo es nuestro Capitán, firmes avanzad.",
+        "Almas hay que rescatar; id sin vacilar,",
+        "jóvenes, el Señor llama hoy."
+      ],
+      "inicio_ms": 193380,
+      "fin_ms": 223200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 225959
+}

@@ -1,0 +1,43 @@
+{
+  "numero": 41,
+  "titulo": "Gracia, amor y comunión",
+  "audio": "himnos audio/041GraciaAmorYComunin.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Que la gracia de Jesús,",
+        "el amor de Dios el Padre",
+        "y la comunión del Espíritu nos llenen hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Que la gracia de Jesús,",
+        "el amor de Dios el Padre"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y la comunión del Espíritu eternal",
+        "perduren por siempre en nuestro corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

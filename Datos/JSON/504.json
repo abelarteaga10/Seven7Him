@@ -1,0 +1,121 @@
+{
+  "numero": 504,
+  "titulo": "Señor de todos",
+  "audio": "himnos audio/504SeorDeTodos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Señor de todos, dame amor",
+        "por gentes de cualquier nación;"
+      ],
+      "inicio_ms": 13180,
+      "fin_ms": 25180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y que en todos pueda ver",
+        "a un hermano en ti, Señor."
+      ],
+      "inicio_ms": 25180,
+      "fin_ms": 38580
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Derriba el muro divisor",
+        "entre tus hijos, mi Señor;"
+      ],
+      "inicio_ms": 38580,
+      "fin_ms": 50680
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "que a mi vecino pueda ayudar",
+        "y que nos una tu amor."
+      ],
+      "inicio_ms": 50680,
+      "fin_ms": 64080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Perdóname si acaso erré",
+        "con acto vil o insensatez;"
+      ],
+      "inicio_ms": 64080,
+      "fin_ms": 76080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "comprenda yo que cada traspié",
+        "te crucifica otra vez."
+      ],
+      "inicio_ms": 76080,
+      "fin_ms": 89680
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Hazme valiente para hablar",
+        "y defender del opresor;"
+      ],
+      "inicio_ms": 89680,
+      "fin_ms": 101880
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "y si yo mismo víctima soy,",
+        "ayúdame a perdonar."
+      ],
+      "inicio_ms": 101880,
+      "fin_ms": 115380
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 5,
+      "lineas": [
+        "Lléname con tu pleno amor,",
+        "colme tu Espíritu mi ser."
+      ],
+      "inicio_ms": 115380,
+      "fin_ms": 127280
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 5,
+      "lineas": [
+        "Que en cuanto toque con mi labor,",
+        "tu toque el mundo pueda ver."
+      ],
+      "inicio_ms": 127280,
+      "fin_ms": 141800
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 144509
+}

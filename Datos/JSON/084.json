@@ -1,0 +1,167 @@
+{
+  "numero": 84,
+  "titulo": "Ve, dilo en las montañas",
+  "audio": "himnos audio/084VeDiloEnLasMontaas.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [
+    "Coro inicial según TXT y grabación. Revisar repeticiones."
+  ],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ve, dilo en las montañas,",
+        "en todas partes, por doquier."
+      ],
+      "inicio_ms": 9280,
+      "fin_ms": 18380
+    },
+    {
+      "orden": 2,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ve, dilo en las montañas:",
+        "que Cristo, el Rey, nació."
+      ],
+      "inicio_ms": 18380,
+      "fin_ms": 26880
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Pastores muy piadosos,",
+        "con gran admiración,"
+      ],
+      "inicio_ms": 26880,
+      "fin_ms": 35980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "oyeron, jubilosos,",
+        "del don de Salvación."
+      ],
+      "inicio_ms": 35980,
+      "fin_ms": 46380
+    },
+    {
+      "orden": 5,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ve, dilo en las montañas,",
+        "en todas partes, por doquier."
+      ],
+      "inicio_ms": 46380,
+      "fin_ms": 54580
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ve, dilo en las montañas:",
+        "que Cristo, el Rey, nació."
+      ],
+      "inicio_ms": 54580,
+      "fin_ms": 62880
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En esa noche oscura",
+        "los alumbró gran luz;"
+      ],
+      "inicio_ms": 62880,
+      "fin_ms": 72080
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y luego, con premura,",
+        "buscaron a Jesús."
+      ],
+      "inicio_ms": 72080,
+      "fin_ms": 81580
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ve, dilo en las montañas,",
+        "en todas partes, por doquier."
+      ],
+      "inicio_ms": 81580,
+      "fin_ms": 90680
+    },
+    {
+      "orden": 10,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ve, dilo en las montañas:",
+        "que Cristo, el Rey, nació."
+      ],
+      "inicio_ms": 90680,
+      "fin_ms": 98780
+    },
+    {
+      "orden": 11,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Doquiera que estemos",
+        "debemos proclamar"
+      ],
+      "inicio_ms": 98780,
+      "fin_ms": 107780
+    },
+    {
+      "orden": 12,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "que, en Cristo, hoy podemos",
+        "la redención gozar."
+      ],
+      "inicio_ms": 107780,
+      "fin_ms": 117880
+    },
+    {
+      "orden": 13,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ve, dilo en las montañas,",
+        "en todas partes, por doquier."
+      ],
+      "inicio_ms": 117880,
+      "fin_ms": 126980
+    },
+    {
+      "orden": 14,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Ve, dilo en las montañas:",
+        "que Cristo, el Rey, nació."
+      ],
+      "inicio_ms": 126980,
+      "fin_ms": 137000
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 138971
+}

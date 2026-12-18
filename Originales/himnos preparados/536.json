@@ -1,0 +1,75 @@
+{
+  "numero": 536,
+  "titulo": "En sombras de la tarde",
+  "audio": "himnos audio/536EnSombrasDeLaTarde.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En sombras de la tarde el día ya declina,",
+        "y el sábado se anuncia con gloria vespertina."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cual brisa refrescante en cálido camino,",
+        "cual palma en el desierto, alivia al peregrino."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Durante la jornada que ahora ha terminado",
+        "trabajo honesto y arduo las horas han llenado."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ahora a tu reposo mi alma agradecida",
+        "se entrega, y te suplica la colmes de tu vida."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En este santo día anhelo tu presencia,",
+        "pues quiero sin medida gozar de tu influencia."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mi alma fatigada en ti hallará reposo,",
+        "y el sábado bendito darame santo gozo."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

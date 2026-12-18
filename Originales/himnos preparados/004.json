@@ -1,0 +1,75 @@
+{
+  "numero": 4,
+  "titulo": "Alabanzas sin cesar",
+  "audio": "himnos audio/004AlabanzasSinCesar.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Alabanzas sin cesar entonemos al Señor;",
+        "himnos mil a su bondad entonemos con amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Él nos da la plenitud de su gracia celestial;",
+        "es la fuente de salud para el infeliz mortal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Del pecado abrumador él nos vino a libertar;",
+        "nos ofrece salvación, y nos llama sin cesar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ya podemos recorrer el camino terrenal",
+        "sin temor hasta obtener nuestra herencia celestial."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y entretanto que el Señor nos reciba donde está,",
+        "entonemos el loor que bondadoso aceptará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mientras huelle nuestro pie este mundo pecador,",
+        "ofrezcámosle con fe nuestro canto, nuestro amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "numero": 317,
+  "titulo": "En el hogar do nunca habrá",
+  "audio": "himnos audio/317EnElHogarDoNuncaHabr.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En el hogar do nunca habrá",
+        "tristeza, muerte ni dolor,"
+      ],
+      "inicio_ms": 11780,
+      "fin_ms": 23180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "eterno gozo existirá,",
+        "es la promesa del Señor."
+      ],
+      "inicio_ms": 23180,
+      "fin_ms": 36080
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Velad y esperad al Salvador;",
+        "muy pronto vendrá el Redentor.",
+        "¡Velad y orad! Vendrá el Salvador."
+      ],
+      "inicio_ms": 36080,
+      "fin_ms": 58080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Si vuestra senda angosta es,",
+        "¡seguid!, no os desaniméis;"
+      ],
+      "inicio_ms": 58080,
+      "fin_ms": 69880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "felicidad habrá después",
+        "en el hogar donde estaréis."
+      ],
+      "inicio_ms": 69880,
+      "fin_ms": 80980
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Velad y esperad al Salvador;",
+        "muy pronto vendrá el Redentor.",
+        "¡Velad y orad! Vendrá el Salvador."
+      ],
+      "inicio_ms": 80980,
+      "fin_ms": 104380
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Es tiempo de ir a trabajar",
+        "y dar las nuevas de salud"
+      ],
+      "inicio_ms": 104380,
+      "fin_ms": 115680
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "de Aquel que a todos ha de dar",
+        "hogar de eterna juventud."
+      ],
+      "inicio_ms": 115680,
+      "fin_ms": 128580
+    },
+    {
+      "orden": 9,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Velad y esperad al Salvador;",
+        "muy pronto vendrá el Redentor.",
+        "¡Velad y orad! Vendrá el Salvador."
+      ],
+      "inicio_ms": 128580,
+      "fin_ms": 154800
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 156735
+}

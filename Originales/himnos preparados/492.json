@@ -1,0 +1,141 @@
+{
+  "numero": 492,
+  "titulo": "¡Trabajad! ¡Trabajad!",
+  "audio": "himnos audio/492trabajadtrabajad.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Trabajad! ¡Trabajad! Somos siervos de Dios;",
+        "seguiremos la senda que Cristo trazó."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Recibiendo el poder que su Espíritu da,",
+        "el deber que nos toca cumplido será."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Trabajad! ¡Trabajad!",
+        "¡Esperad y velad!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Siempre orad y confiad!,",
+        "que Cristo pronto volverá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Trabajad! ¡Trabajad! Hay que dar de comer",
+        "al que pan de la vida quisiere tener."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hay enfermos que irán a los pies del Señor",
+        "al saber que por gracia los sana su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Trabajad! ¡Trabajad!",
+        "¡Esperad y velad!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Siempre orad y confiad!,",
+        "que Cristo pronto volverá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Trabajad! ¡Trabajad! Fortaleza pedid;",
+        "el reinado del mal con valor combatid;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "conducid sus cautivos al Libertador",
+        "y decid que por gracia redime su amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Trabajad! ¡Trabajad!",
+        "¡Esperad y velad!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Siempre orad y confiad!,",
+        "que Cristo pronto volverá."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

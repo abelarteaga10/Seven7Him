@@ -1,0 +1,56 @@
+{
+  "numero": 43,
+  "titulo": "Agua de vida",
+  "audio": "himnos audio/043AguaDeVida.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Agua de vida aquí encontré,",
+        "fuente de eterna salvación;"
+      ],
+      "inicio_ms": 11380,
+      "fin_ms": 22480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "agua que siempre me saciará,",
+        "pues Jesús me renovará."
+      ],
+      "inicio_ms": 22480,
+      "fin_ms": 33980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Luego de tributar con fe",
+        "culto de gloria al Creador,",
+        "reconsagramos el corazón"
+      ],
+      "inicio_ms": 33980,
+      "fin_ms": 49980
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "al Señor que nos redimió.",
+        "Amén."
+      ],
+      "inicio_ms": 49980,
+      "fin_ms": 65900
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 68180
+}

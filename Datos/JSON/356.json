@@ -1,0 +1,99 @@
+{
+  "numero": 356,
+  "titulo": "Gozo es conocer a Cristo",
+  "audio": "himnos audio/356GozoEsConocerACristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Gozo es conocer a Cristo,",
+        "permaneciendo fiel y listo,"
+      ],
+      "inicio_ms": 7680,
+      "fin_ms": 15880
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "siempre andando en sus sendas.",
+        "Gozo es el Señor."
+      ],
+      "inicio_ms": 15880,
+      "fin_ms": 23680
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Gozo es ser de él testigo,",
+        "gozo es Cristo por amigo;"
+      ],
+      "inicio_ms": 23680,
+      "fin_ms": 31880
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y disfrutar de su presencia;",
+        "gozo es el Señor."
+      ],
+      "inicio_ms": 31880,
+      "fin_ms": 39980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Alegre estoy,",
+        "no importa si hay aflicción;"
+      ],
+      "inicio_ms": 39980,
+      "fin_ms": 47880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "ya sé el secreto:",
+        "Es Cristo en mi ser."
+      ],
+      "inicio_ms": 47880,
+      "fin_ms": 56380
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Gozo es Cristo a mi lado;",
+        "tengo alivio del pecado,"
+      ],
+      "inicio_ms": 56380,
+      "fin_ms": 63880
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "pronto iré al santo cielo.",
+        "Gozo es el Señor."
+      ],
+      "inicio_ms": 63880,
+      "fin_ms": 73600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 74815
+}

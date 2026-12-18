@@ -1,0 +1,97 @@
+{
+  "numero": 256,
+  "titulo": "Jesús, yo he prometido",
+  "audio": "himnos audio/256JessYoHePrometido.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús, yo he prometido servirte con amor;",
+        "concédeme tu gracia, mi amigo y Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "No temeré la lucha si tú a mi lado estás,",
+        "ni perderé el camino si tú alumbrando vas."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El mundo está acechando y abunda en tentación,",
+        "sutil es el engaño y loca la pasión;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "acércate, Maestro, revela tu piedad",
+        "y escuda, fiel, mi alma de toda iniquidad."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Si ves mi mente errando del necio mal en pos,",
+        "concédeme que escuche, Señor, tu clara voz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Aliéntame en la lucha, mi espíritu sostén,",
+        "confórtame si temo, impúlsame en el bien."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Jesús, tú has prometido a todo aquel que va",
+        "siguiendo tus pisadas, que al cielo llegará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Sostenme en el camino, y al fin, con dulce amor,",
+        "trasládame a tu gloria, mi amigo y Salvador."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

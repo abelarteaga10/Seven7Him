@@ -1,0 +1,97 @@
+{
+  "numero": 505,
+  "titulo": "Hijo del reino",
+  "audio": "himnos audio/505HijoDelReino.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hijo del reino, ¿por qué estás durmiendo,",
+        "cuando a la vista se halla tu hogar?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Presto levántate, ciñe tus armas;",
+        "en el conflicto tendrás que luchar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hijo del reino, ¿por qué tardas tanto,",
+        "cuando delante el premio se ve?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Álzate, vístete, Cristo se acerca;",
+        "sal a su encuentro, recibe a tu Rey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "No sigas más tras placeres mundanos:",
+        "ves que su encanto pasando se va;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "rompe los lazos con que estás atado;",
+        "a Cristo acude, que te amparará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Fija tu vista constante en el Cielo;",
+        "pasa la noche de tribulación;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "sobre las cúspides ya rompe el alba;",
+        "¡hijo del reino, prorrumpe en canción!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

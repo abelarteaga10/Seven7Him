@@ -1,0 +1,143 @@
+{
+  "numero": 334,
+  "titulo": "Cuánto anhelo llegar",
+  "audio": "himnos audio/334CuntoAnheloLlegar.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Cuánto anhelo llegar al celeste hogar,",
+        "a la margen del río de vida;"
+      ],
+      "inicio_ms": 25280,
+      "fin_ms": 37180
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "sorpresas sin fin me aguardan allá;",
+        "mas ¡oh, qué será ver a Cristo!"
+      ],
+      "inicio_ms": 37180,
+      "fin_ms": 48580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, qué será ver a Cristo!",
+        "¡Qué será ver al Señor!"
+      ],
+      "inicio_ms": 48580,
+      "fin_ms": 59780
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Pronto nos llevará al eterno hogar,",
+        "mas ¡oh, qué será ver a Cristo!"
+      ],
+      "inicio_ms": 59780,
+      "fin_ms": 75080
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Unos han de morir para no más vivir,",
+        "mas los justos a vida retornan."
+      ],
+      "inicio_ms": 75080,
+      "fin_ms": 87380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Qué gozo será volverlos a ver!,",
+        "mas ¡oh, qué será ver a Cristo!"
+      ],
+      "inicio_ms": 87380,
+      "fin_ms": 98880
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, qué será ver a Cristo!",
+        "¡Qué será ver al Señor!"
+      ],
+      "inicio_ms": 98880,
+      "fin_ms": 109880
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Pronto nos llevará al eterno hogar,",
+        "mas ¡oh, qué será ver a Cristo!"
+      ],
+      "inicio_ms": 109880,
+      "fin_ms": 124580
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Cuando vaya a vivir en aquella ciudad,",
+        "cuando vea el rostro divino,"
+      ],
+      "inicio_ms": 124580,
+      "fin_ms": 136880
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "no habrá más dolor, ni muerte jamás.",
+        "¡Oh, sí, qué será ver a Cristo!"
+      ],
+      "inicio_ms": 136880,
+      "fin_ms": 148980
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, qué será ver a Cristo!",
+        "¡Qué será ver al Señor!"
+      ],
+      "inicio_ms": 148980,
+      "fin_ms": 159880
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Pronto nos llevará al eterno hogar,",
+        "mas ¡oh, qué será ver a Cristo!"
+      ],
+      "inicio_ms": 159880,
+      "fin_ms": 178300
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 180715
+}

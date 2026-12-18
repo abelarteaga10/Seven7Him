@@ -1,0 +1,187 @@
+{
+  "numero": 604,
+  "titulo": "Bellas las manitas son",
+  "audio": "himnos audio/604BellasLasManitasSon.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Bellas las manitas son",
+        "que obedecen a Jesús;"
+      ],
+      "inicio_ms": 12780,
+      "fin_ms": 21780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "bellos ojos los que están",
+        "llenos de célica luz."
+      ],
+      "inicio_ms": 21780,
+      "fin_ms": 30880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Bellas, sí, bellas las manos son,",
+        "que obedecen a Jesús;"
+      ],
+      "inicio_ms": 30880,
+      "fin_ms": 39780
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "bellos, los ojos que siempre están",
+        "llenos de célica luz."
+      ],
+      "inicio_ms": 39780,
+      "fin_ms": 50980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hizo las manitas Dios,",
+        "porque a él podrán servir;"
+      ],
+      "inicio_ms": 50980,
+      "fin_ms": 60080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "hizo al tierno corazón",
+        "en su servicio latir."
+      ],
+      "inicio_ms": 60080,
+      "fin_ms": 68880
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Bellas, sí, bellas las manos son,",
+        "que obedecen a Jesús;"
+      ],
+      "inicio_ms": 68880,
+      "fin_ms": 78180
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "bellos, los ojos que siempre están",
+        "llenos de célica luz."
+      ],
+      "inicio_ms": 78180,
+      "fin_ms": 87980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Toda boca debe orar",
+        "cada día al Salvador,"
+      ],
+      "inicio_ms": 87980,
+      "fin_ms": 98480
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "y los pies habrán de andar",
+        "siempre siguiendo al Señor."
+      ],
+      "inicio_ms": 98480,
+      "fin_ms": 107380
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Bellas, sí, bellas las manos son,",
+        "que obedecen a Jesús;"
+      ],
+      "inicio_ms": 107380,
+      "fin_ms": 116380
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "bellos, los ojos que siempre están",
+        "llenos de célica luz."
+      ],
+      "inicio_ms": 116380,
+      "fin_ms": 126380
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Cuanto puedas tú hacer,",
+        "Cristo te lo exigirá;"
+      ],
+      "inicio_ms": 126380,
+      "fin_ms": 136380
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "haz de ello tu placer",
+        "con el poder que él te da."
+      ],
+      "inicio_ms": 136380,
+      "fin_ms": 144380
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Bellas, sí, bellas las manos son,",
+        "que obedecen a Jesús;"
+      ],
+      "inicio_ms": 144380,
+      "fin_ms": 157880
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "bellos, los ojos que siempre están",
+        "llenos de célica luz."
+      ],
+      "inicio_ms": 157880,
+      "fin_ms": 174900
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 178625
+}

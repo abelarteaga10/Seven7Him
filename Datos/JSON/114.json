@@ -1,0 +1,143 @@
+{
+  "numero": 114,
+  "titulo": "Dime la antigua historia",
+  "audio": "himnos audio/114DimeLaAntiguaHistoria.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dime la antigua historia del celestial favor;",
+        "de Cristo y de su gloria, de Cristo y de su amor."
+      ],
+      "inicio_ms": 12080,
+      "fin_ms": 34380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Dímela con llaneza, con toda candidez,",
+        "porque es mi mente flaca y anhela sencillez."
+      ],
+      "inicio_ms": 34380,
+      "fin_ms": 56680
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dime la antigua historia,",
+        "cántame la victoria,"
+      ],
+      "inicio_ms": 56680,
+      "fin_ms": 68380
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "háblame de la gloria",
+        "de Cristo y de su amor."
+      ],
+      "inicio_ms": 68380,
+      "fin_ms": 79280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Dime tan dulce historia con tono claro y fiel:",
+        "\"Murió Jesús, y salvo tú puedes ser por él\"."
+      ],
+      "inicio_ms": 79280,
+      "fin_ms": 101180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Dime la historia cuando me oprima la aflicción",
+        "y quieras tú a mi alma brindar consolación."
+      ],
+      "inicio_ms": 101180,
+      "fin_ms": 122480
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dime la antigua historia,",
+        "cántame la victoria,"
+      ],
+      "inicio_ms": 122480,
+      "fin_ms": 135880
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "háblame de la gloria",
+        "de Cristo y de su amor."
+      ],
+      "inicio_ms": 135880,
+      "fin_ms": 145380
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Dime la misma historia cuando a tu parecer",
+        "me cieguen de este mundo el brillo y el placer."
+      ],
+      "inicio_ms": 145380,
+      "fin_ms": 167980
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y cuando ya vislumbre del día final la luz",
+        "repíteme la historia: \"Tu Salvador es Jesús\"."
+      ],
+      "inicio_ms": 167980,
+      "fin_ms": 190180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Dime la antigua historia,",
+        "cántame la victoria,"
+      ],
+      "inicio_ms": 190180,
+      "fin_ms": 202780
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "háblame de la gloria",
+        "de Cristo y de su amor."
+      ],
+      "inicio_ms": 202780,
+      "fin_ms": 215100
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 217757
+}

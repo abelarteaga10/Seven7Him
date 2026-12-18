@@ -1,0 +1,81 @@
+{
+  "numero": 597,
+  "titulo": "Oración por un niño",
+  "audio": "himnos audio/597OracinPorUnNio.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Presentamos este niño;",
+        "es tan frágil cual la flor;",
+        "necesita de cariño,"
+      ],
+      "inicio_ms": 22780,
+      "fin_ms": 38980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "necesita de amor.",
+        "Sus ojitos son muy puros;",
+        "su sonrisa es cual la luz,"
+      ],
+      "inicio_ms": 38980,
+      "fin_ms": 55680
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y refleja la belleza",
+        "que emana de Jesús."
+      ],
+      "inicio_ms": 55680,
+      "fin_ms": 67480
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Guía sus pequeños pasos,",
+        "y enséñale a andar.",
+        "En seguro y buen camino"
+      ],
+      "inicio_ms": 67480,
+      "fin_ms": 83880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "pueda siempre continuar.",
+        "Que tu ángel lo proteja",
+        "de este mundo y su maldad;"
+      ],
+      "inicio_ms": 83880,
+      "fin_ms": 100680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Padre amante, ya es tuyo.",
+        "En tus brazos guárdalo."
+      ],
+      "inicio_ms": 100680,
+      "fin_ms": 116700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 119118
+}

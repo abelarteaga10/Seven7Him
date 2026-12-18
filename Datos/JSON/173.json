@@ -1,0 +1,143 @@
+{
+  "numero": 173,
+  "titulo": "¿Será al albor?",
+  "audio": "himnos audio/173serElAlbor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Será al albor, cuando el día despierta",
+        "y el sol cada sombra nocturna ahuyenta?"
+      ],
+      "inicio_ms": 16480,
+      "fin_ms": 34580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¿Será al albor cuando en toda su gloria",
+        "volverá a la tierra Jesús?"
+      ],
+      "inicio_ms": 34580,
+      "fin_ms": 48080
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Cuánto aún faltará, Señor,",
+        "hasta que cante así:"
+      ],
+      "inicio_ms": 48080,
+      "fin_ms": 58980
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "\"Cristo vuelve, ¡aleluya! ¡aleluya! Amén.",
+        "¡Aleluya! Amén\"?"
+      ],
+      "inicio_ms": 58980,
+      "fin_ms": 73280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Trompeta triunfal todos pronto oiremos;",
+        "su escolta de ángeles santos veremos;"
+      ],
+      "inicio_ms": 73280,
+      "fin_ms": 90680
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "su sien coronada de luz miraremos",
+        "cuando venga en gloria Jesús."
+      ],
+      "inicio_ms": 90680,
+      "fin_ms": 105480
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Cuánto aún faltará, Señor,",
+        "hasta que cante así:"
+      ],
+      "inicio_ms": 105480,
+      "fin_ms": 117080
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "\"Cristo vuelve, ¡aleluya! ¡aleluya! Amén.",
+        "¡Aleluya! Amén\"?"
+      ],
+      "inicio_ms": 117080,
+      "fin_ms": 130580
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Qué gozo habrá cuando acabe la muerte!",
+        "Vivir sin dolor tocaranos en suerte;"
+      ],
+      "inicio_ms": 130580,
+      "fin_ms": 147780
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "las penas y el mal quitará el Dios fuerte",
+        "cuando venga en gloria Jesús."
+      ],
+      "inicio_ms": 147780,
+      "fin_ms": 162880
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¿Cuánto aún faltará, Señor,",
+        "hasta que cante así:"
+      ],
+      "inicio_ms": 162880,
+      "fin_ms": 174480
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "\"Cristo vuelve, ¡aleluya! ¡aleluya! Amén.",
+        "¡Aleluya! Amén\"?"
+      ],
+      "inicio_ms": 174480,
+      "fin_ms": 191000
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 193149
+}

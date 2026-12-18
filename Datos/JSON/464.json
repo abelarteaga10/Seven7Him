@@ -1,0 +1,99 @@
+{
+  "numero": 464,
+  "titulo": "Ven, inspíranos",
+  "audio": "himnos audio/464VenInspiranos.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ven, inspíranos; ven, enséñanos;",
+        "Señor, por medio de tu Espíritu."
+      ],
+      "inicio_ms": 17480,
+      "fin_ms": 31780
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ven, anímanos; ven, transfórmanos;",
+        "Señor, con tu poder y gloria."
+      ],
+      "inicio_ms": 31780,
+      "fin_ms": 46880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Señor, queremos dar loor",
+        "en gratitud a ti."
+      ],
+      "inicio_ms": 46880,
+      "fin_ms": 61280
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Acepta nuestro corazón;",
+        "Ven y transfórmalo hoy."
+      ],
+      "inicio_ms": 61280,
+      "fin_ms": 77380
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ven, ayúdanos; ven, consuélanos;",
+        "Señor, concédenos tu dulce paz."
+      ],
+      "inicio_ms": 77380,
+      "fin_ms": 92080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Danos tu poder para obedecer",
+        "y amarte por tu sacrificio."
+      ],
+      "inicio_ms": 92080,
+      "fin_ms": 106680
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Señor, queremos dar loor",
+        "en gratitud a ti."
+      ],
+      "inicio_ms": 106680,
+      "fin_ms": 119580
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Acepta nuestro corazón;",
+        "Ven y transfórmalo hoy."
+      ],
+      "inicio_ms": 119580,
+      "fin_ms": 138700
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 141793
+}

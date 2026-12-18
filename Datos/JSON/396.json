@@ -1,0 +1,191 @@
+{
+  "numero": 396,
+  "titulo": "¡Oh qué Salvador!",
+  "audio": "himnos audio/396ohQuSalvador.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Oh qué Salvador es Jesús, el Señor!",
+        "¡Bendito Señor para mí!"
+      ],
+      "inicio_ms": 12280,
+      "fin_ms": 23480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "El salva al más malo de su iniquidad,",
+        "le brinda socorro aquí."
+      ],
+      "inicio_ms": 23480,
+      "fin_ms": 34480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Me escondo en la Roca que es Cristo, el Señor,",
+        "y allí nada ya temeré;",
+        "me escondo en la Roca que es mi Salvador,"
+      ],
+      "inicio_ms": 34480,
+      "fin_ms": 51480
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y en él siempre yo confiaré,",
+        "y siempre con él viviré."
+      ],
+      "inicio_ms": 51480,
+      "fin_ms": 63780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Veré a los amados a quienes dejé;",
+        "con ellos por siempre estaré."
+      ],
+      "inicio_ms": 63780,
+      "fin_ms": 74880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Más quiero aún al amado Jesús:",
+        "sus glorias yo entonaré."
+      ],
+      "inicio_ms": 74880,
+      "fin_ms": 86480
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Me escondo en la Roca que es Cristo, el Señor,",
+        "y allí nada ya temeré;",
+        "me escondo en la Roca que es mi Salvador,"
+      ],
+      "inicio_ms": 86480,
+      "fin_ms": 102980
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y en él siempre yo confiaré,",
+        "y siempre con él viviré."
+      ],
+      "inicio_ms": 102980,
+      "fin_ms": 115680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y cuando esta vida termine aquí,",
+        "la lucha al fin dejaré;"
+      ],
+      "inicio_ms": 115680,
+      "fin_ms": 126480
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "entonces a Cristo podré contemplar;",
+        "loor a su nombre daré."
+      ],
+      "inicio_ms": 126480,
+      "fin_ms": 137380
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Me escondo en la Roca que es Cristo, el Señor,",
+        "y allí nada ya temeré;",
+        "me escondo en la Roca que es mi Salvador,"
+      ],
+      "inicio_ms": 137380,
+      "fin_ms": 154380
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y en él siempre yo confiaré,",
+        "y siempre con él viviré."
+      ],
+      "inicio_ms": 154380,
+      "fin_ms": 167080
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Y cuando en las nubes descienda Jesús,",
+        "glorioso en el mundo a reinar,"
+      ],
+      "inicio_ms": 167080,
+      "fin_ms": 177980
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "su gran salvación y perfecto amor,",
+        "por siglos yo he de cantar."
+      ],
+      "inicio_ms": 177980,
+      "fin_ms": 189580
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Me escondo en la Roca que es Cristo, el Señor,",
+        "y allí nada ya temeré;",
+        "me escondo en la Roca que es mi Salvador,"
+      ],
+      "inicio_ms": 189580,
+      "fin_ms": 205880
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "y en él siempre yo confiaré,",
+        "y siempre con él viviré."
+      ],
+      "inicio_ms": 205880,
+      "fin_ms": 221200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 223660
+}

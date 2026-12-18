@@ -1,0 +1,89 @@
+{
+  "numero": 586,
+  "titulo": "En memoria de mí",
+  "audio": "himnos audio/586EnMemoriaDeM.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En memoria de mí, esto haced:",
+        "hoy comed este pan, con unción."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "En memoria de mí, todos bebed",
+        "la copa de comunión."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En memoria de mí, bien haced;",
+        "al enfermo sanad con amor.",
+        "En memoria de mí, doquiera vais"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "llevad consolación, paz y perdón.",
+        "Nuevo pacto hago hoy,",
+        "mi sangre y cuerpo os doy;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "ofrenda preciosa de salvación",
+        "y perdón eternal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En memoria de mí, que os améis",
+        "como yo, con amor fraternal.",
+        "En memoria de mí, amad a Dios"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "de corazón, amad a Dios, a Dios.",
+        "En memoria de mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

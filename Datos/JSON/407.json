@@ -1,0 +1,143 @@
+{
+  "numero": 407,
+  "titulo": "Muy cerca de mi Redentor",
+  "audio": "himnos audio/407MuyCercaDeMiRedentor.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hay un lugar do quiero estar",
+        "muy cerca de mi Redentor;"
+      ],
+      "inicio_ms": 23280,
+      "fin_ms": 35280
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "allí podré yo descansar",
+        "al fiel amparo de su amor."
+      ],
+      "inicio_ms": 35280,
+      "fin_ms": 46880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Muy cerca de mi Redentor",
+        "seguro asilo encontraré;"
+      ],
+      "inicio_ms": 46880,
+      "fin_ms": 57580
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "me guardará del tentador,",
+        "y ya de nada temeré."
+      ],
+      "inicio_ms": 57580,
+      "fin_ms": 69480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Quitarme el mundo no podrá",
+        "la paz que halló mi corazón;"
+      ],
+      "inicio_ms": 69480,
+      "fin_ms": 80880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Jesús amante me dará",
+        "la más segura protección."
+      ],
+      "inicio_ms": 80880,
+      "fin_ms": 92280
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Muy cerca de mi Redentor",
+        "seguro asilo encontraré;"
+      ],
+      "inicio_ms": 92280,
+      "fin_ms": 103880
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "me guardará del tentador,",
+        "y ya de nada temeré."
+      ],
+      "inicio_ms": 103880,
+      "fin_ms": 115580
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Ni dudas ni temor tendré",
+        "estando cerca de Jesús;"
+      ],
+      "inicio_ms": 115580,
+      "fin_ms": 127180
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "rodeado siempre me veré",
+        "con los fulgores de su luz."
+      ],
+      "inicio_ms": 127180,
+      "fin_ms": 138580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Muy cerca de mi Redentor",
+        "seguro asilo encontraré;"
+      ],
+      "inicio_ms": 138580,
+      "fin_ms": 150080
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "me guardará del tentador,",
+        "y ya de nada temeré."
+      ],
+      "inicio_ms": 150080,
+      "fin_ms": 164200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 167288
+}

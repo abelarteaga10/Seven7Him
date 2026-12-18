@@ -1,0 +1,143 @@
+{
+  "numero": 263,
+  "titulo": "Entra en este corazón",
+  "audio": "himnos audio/263EntraEnEsteCorazn.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Entra en este corazón,",
+        "haz en mí tu habitación,"
+      ],
+      "inicio_ms": 10180,
+      "fin_ms": 20480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "sea yo tu posesión,",
+        "mora en mí, oh Cristo."
+      ],
+      "inicio_ms": 20480,
+      "fin_ms": 29080
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mora en mí, oh Cristo,",
+        "mora en mí, oh Cristo."
+      ],
+      "inicio_ms": 29080,
+      "fin_ms": 38380
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Entra en este corazón,",
+        "mora en mí, oh Cristo."
+      ],
+      "inicio_ms": 38380,
+      "fin_ms": 48780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Pon tu Espíritu en mí,",
+        "hazme muy leal a ti."
+      ],
+      "inicio_ms": 48780,
+      "fin_ms": 58380
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Quiero serte fiel aquí,",
+        "mora en mí, oh Cristo."
+      ],
+      "inicio_ms": 58380,
+      "fin_ms": 67880
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mora en mí, oh Cristo,",
+        "mora en mí, oh Cristo."
+      ],
+      "inicio_ms": 67880,
+      "fin_ms": 77480
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Entra en este corazón,",
+        "mora en mí, oh Cristo."
+      ],
+      "inicio_ms": 77480,
+      "fin_ms": 87580
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Hoy me entrego a ti, Señor,",
+        "para ser tu ayudador."
+      ],
+      "inicio_ms": 87580,
+      "fin_ms": 97880
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Quiero proclamar tu amor,",
+        "mora en mí, oh Cristo."
+      ],
+      "inicio_ms": 97880,
+      "fin_ms": 105580
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Mora en mí, oh Cristo,",
+        "mora en mí, oh Cristo."
+      ],
+      "inicio_ms": 105580,
+      "fin_ms": 115980
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Entra en este corazón,",
+        "mora en mí, oh Cristo."
+      ],
+      "inicio_ms": 115980,
+      "fin_ms": 129000
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 132023
+}

@@ -1,0 +1,97 @@
+{
+  "numero": 236,
+  "titulo": "A Jesús entrega todo",
+  "audio": "himnos audio/236AJessEntregaTodo.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Has corrido tras un arco iris,",
+        "y ahora muy cansado estás."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Toma todos esos sueños rotos,",
+        "y a los pies de Cristo ponlos ya."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A Jesús, a Jesús, a Jesús entrega todo:",
+        "sueños rotos y heridas del corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A Jesús, a Jesús, a Jesús entrega todo;",
+        "y la tristeza en gozo cambiará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Él no prometió sol todos los días;",
+        "sé que a veces viene la tormenta."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Pero nos ofrece un corazón nuevo,",
+        "que cante aún en medio del dolor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A Jesús, a Jesús, a Jesús entrega todo:",
+        "sueños rotos y heridas del corazón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "A Jesús, a Jesús, a Jesús entrega todo;",
+        "y la tristeza en gozo cambiará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

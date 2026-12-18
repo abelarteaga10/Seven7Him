@@ -1,0 +1,105 @@
+{
+  "numero": 177,
+  "titulo": "Los tres mensajes angélicos",
+  "audio": "himnos audio/177LosTresMensajesAnglicos.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ved al ángel que proclama",
+        "buenas nuevas por doquier.",
+        "Con potente voz anuncia:"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "respetad y honrad a Dios,",
+        "pues la hora de su juicio ya llegó;",
+        "y adorad al que hizo cielo, tierra y mar."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Otro ángel sigue presto",
+        "pregonando en alta voz:",
+        "Ha caído Babilonia"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "pues al mundo engañó.",
+        "Pueblo mío, apartaos de su error;",
+        "pues así sus plagas no os tocarán."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "El tercer mensaje llega",
+        "con solemne admonición:",
+        "El que adore a la bestia"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "o reciba su señal,",
+        "el castigo ha de recibir al fin,",
+        "pues la gracia no podrá cubrirlo más."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Aquí están los que esperan",
+        "con paciencia a Jesús.",
+        "Los que guardan sin reservas"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "del Señor la Ley de amor.",
+        "Por la fe en Cristo ellos vivirán",
+        "y gozosos en el cielo entrarán."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

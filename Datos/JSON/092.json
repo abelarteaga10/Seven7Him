@@ -1,0 +1,79 @@
+{
+  "numero": 92,
+  "titulo": "Angeles cantando están",
+  "audio": "himnos audio/092ngelesCantandoEstn.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ángeles cantando están",
+        "bella y celestial canción."
+      ],
+      "inicio_ms": 13080,
+      "fin_ms": 31580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Sus palabras gozo dan",
+        "a la entera creación."
+      ],
+      "inicio_ms": 31580,
+      "fin_ms": 47580
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Gloria, in excelsis Deo, (*)",
+        "Gloria, in excelsis Deo."
+      ],
+      "inicio_ms": 47580,
+      "fin_ms": 64080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Hoy anuncian con fervor",
+        "paz y buena voluntad;",
+        "pues nació el Salvador"
+      ],
+      "inicio_ms": 64080,
+      "fin_ms": 82480
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "de la pobre humanidad.",
+        "Nota:",
+        "(*) Gloria a Dios en lo alto."
+      ],
+      "inicio_ms": 82480,
+      "fin_ms": 100180
+    },
+    {
+      "orden": 6,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Gloria, in excelsis Deo, (*)",
+        "Gloria, in excelsis Deo."
+      ],
+      "inicio_ms": 100180,
+      "fin_ms": 121400
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 123037
+}

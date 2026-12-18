@@ -1,0 +1,99 @@
+{
+  "numero": 195,
+  "titulo": "Abre mis ojos a la luz",
+  "audio": "himnos audio/195AbreMisHojosALaLuz.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Abre mis ojos a la luz; tu rostro quiero ver, Jesús.",
+        "Pon en mi corazón tu bondad, y dame paz y santidad."
+      ],
+      "inicio_ms": 11880,
+      "fin_ms": 33380
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Humildemente acudo a ti, porque tu tierna voz oí.",
+        "Mi guía sé, Espíritu Consolador."
+      ],
+      "inicio_ms": 33380,
+      "fin_ms": 53480
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Abre mi oído a tu verdad; yo quiero oír con claridad",
+        "bellas palabras de dulce amor, ¡oh, mi bendito Salvador!"
+      ],
+      "inicio_ms": 53480,
+      "fin_ms": 74280
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Consagro a ti mi frágil ser; tu voluntad yo quiero hacer.",
+        "Llena mi ser, Espíritu Consolador."
+      ],
+      "inicio_ms": 74280,
+      "fin_ms": 94880
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Abre mis labios para hablar y a todo el mundo proclamar",
+        "que tú viniste a rescatar al más indigno pecador."
+      ],
+      "inicio_ms": 94880,
+      "fin_ms": 115580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La mies es mucha, ¡oh, Señor!; obreros faltan de valor.",
+        "Heme aquí, Espíritu Consolador."
+      ],
+      "inicio_ms": 115580,
+      "fin_ms": 136280
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Abre mi mente para ver más de tu amor y gran poder.",
+        "Haz que en la lucha pueda triunfar y en tus caminos fiel andar."
+      ],
+      "inicio_ms": 136280,
+      "fin_ms": 156880
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "De mi alma escudo siempre sé y aumenta mi valor y fe.",
+        "Mi mano ten, Espíritu Consolador."
+      ],
+      "inicio_ms": 156880,
+      "fin_ms": 180900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 183484
+}

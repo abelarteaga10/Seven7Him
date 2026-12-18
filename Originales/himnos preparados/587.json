@@ -1,0 +1,75 @@
+{
+  "numero": 587,
+  "titulo": "Te dedicamos, oh Señor",
+  "audio": "himnos audio/587TeDedicamosOhSeor.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Te dedicamos, oh Señor,",
+        "hoy esta casa de oración."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Con gratitud y devoción",
+        "la consagramos a tu honor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Que tu presencia siempre aquí",
+        "sea un refugio al mortal."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Escucha toda oración",
+        "y acepta nuestra adoración."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Oh, Padre, ven a bendecir",
+        "este lugar y a tu grey."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Que en este templo siempre esté",
+        "tu Santo Espíritu hasta el fin."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

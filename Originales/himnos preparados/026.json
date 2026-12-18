@@ -1,0 +1,75 @@
+{
+  "numero": 26,
+  "titulo": "Aquí reunidos",
+  "audio": "himnos audio/026AquReunidos.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Aquí reunidos en tu santo nombre",
+        "rogamos nos des tu divino perdón."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Perdido, afligido se siente el hombre,",
+        "mas gracias, oh Jesús, por la salvación."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Es Cristo Jesús nuestro eterno amparo.",
+        "Ordena y mantiene su reino de amor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Nos muestra el camino con célico faro,",
+        "nos guarda y nos protege. ¡Gloria al Señor!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Con voces alegres te glorificamos.",
+        "¡Oh, Cristo, sé tú nuestro gran Protector!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Contigo en las luchas victorias ganamos.",
+        "¡Tu nombre sea honrado, oh Salvador!"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

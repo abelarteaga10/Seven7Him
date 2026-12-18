@@ -1,0 +1,116 @@
+{
+  "numero": 489,
+  "titulo": "Solo anhelo, Cristo amado",
+  "audio": "himnos audio/489SoloAnheloCristoAmado.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Solo anhelo, Cristo amado,",
+        "en tus leyes caminar;",
+        "siempre hacer lo que es tu agrado,"
+      ],
+      "inicio_ms": 10680,
+      "fin_ms": 25480
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "tus acciones imitar.",
+        "Mas soy débil y cargado",
+        "con mi mucha iniquidad,"
+      ],
+      "inicio_ms": 25480,
+      "fin_ms": 38980
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "pues, oh Dios, yo he faltado",
+        "a tu santa voluntad."
+      ],
+      "inicio_ms": 38980,
+      "fin_ms": 50680
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ten piedad, oh Cristo amado,",
+        "de este pobre pecador.",
+        "Límpiame de mi pecado,"
+      ],
+      "inicio_ms": 50680,
+      "fin_ms": 63780
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "oh, bendito Salvador.",
+        "No permitas que me venza",
+        "otra vez el tentador."
+      ],
+      "inicio_ms": 63780,
+      "fin_ms": 77880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Oh mi Dios!, con gran vergüenza",
+        "te lo pido por tu amor."
+      ],
+      "inicio_ms": 77880,
+      "fin_ms": 88480
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Al que pide, es tu promesa",
+        "darle lo que ha menester.",
+        "Yo anhelo tu pureza,"
+      ],
+      "inicio_ms": 88480,
+      "fin_ms": 102580
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "tu limpieza, tuyo ser.",
+        "Y en tu reino, cuando vengas,",
+        "ten memoria aún de mí,"
+      ],
+      "inicio_ms": 102580,
+      "fin_ms": 114680
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "que por hijo tú me tengas",
+        "y me lleves junto a ti."
+      ],
+      "inicio_ms": 114680,
+      "fin_ms": 130400
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 133224
+}

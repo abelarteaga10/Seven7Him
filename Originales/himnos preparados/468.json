@@ -1,0 +1,147 @@
+{
+  "numero": 468,
+  "titulo": "Paso a paso Dios me guía",
+  "audio": "himnos audio/468PasoAPasoDiosMeGua.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Paso a paso Dios me guía;",
+        "¿qué más puedo ya pedir?"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Nunca dudo de su gracia,",
+        "pues conmigo puede ir."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Paz divina y consuelo",
+        "al confiar en él tendré,",
+        "pues si algo sucediere,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo lo sabrá muy bien;",
+        "pues si algo sucediere,",
+        "Cristo lo sabrá muy bien."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Paso a paso Dios me guía;",
+        "gozo siempre al alma da;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "fuerza da al que es tentado;",
+        "lo alimenta del maná."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Paz divina y consuelo",
+        "al confiar en él tendré,",
+        "pues si algo sucediere,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo lo sabrá muy bien;",
+        "pues si algo sucediere,",
+        "Cristo lo sabrá muy bien."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Paso a paso Dios me guía.",
+        "De mi afán fatigador,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "el descanso ha prometido",
+        "en su reino mi Señor."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Paz divina y consuelo",
+        "al confiar en él tendré,",
+        "pues si algo sucediere,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cristo lo sabrá muy bien;",
+        "pues si algo sucediere,",
+        "Cristo lo sabrá muy bien."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

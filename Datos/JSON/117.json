@@ -1,0 +1,116 @@
+{
+  "numero": 117,
+  "titulo": "No sé por qué",
+  "audio": "himnos audio/117NoSPorQu.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "No sé por qué el que recibe adoración",
+        "dio tanto amor por la humanidad,",
+        "por qué Jesús, como Pastor amante,"
+      ],
+      "inicio_ms": 23180,
+      "fin_ms": 54680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "salió a buscar al que se descarrió.",
+        "Pero esto sé: que es hijo de María,",
+        "y que en pesebre humilde él durmió;"
+      ],
+      "inicio_ms": 54680,
+      "fin_ms": 86180
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "y que vivió y trabajó en Nazaret;",
+        "así llegó al mundo mi buen Salvador."
+      ],
+      "inicio_ms": 86180,
+      "fin_ms": 108280
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "No sé por qué tan silencioso fue al sufrir",
+        "y con su paz la gracia nos mostró.",
+        "Su corazón fue traspasado en la cruz,"
+      ],
+      "inicio_ms": 108280,
+      "fin_ms": 139180
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y el dolor su vida coronó.",
+        "Pero esto sé: que Cristo sana el corazón,",
+        "limpia el pecado y calma la ansiedad,"
+      ],
+      "inicio_ms": 139180,
+      "fin_ms": 170180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "al quebrantado alivia sus pesares,",
+        "porque aún está en el mundo el Salvador."
+      ],
+      "inicio_ms": 170180,
+      "fin_ms": 193180
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "No entiendo cómo es que el Salvador Jesús",
+        "a las naciones recuperará,",
+        "ni cómo suple las necesidades"
+      ],
+      "inicio_ms": 193180,
+      "fin_ms": 223980
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "del pecador, del sabio y del fiel.",
+        "Pero esto sé: su gloria todos mirarán,",
+        "recogerá el grano que sembró,"
+      ],
+      "inicio_ms": 223980,
+      "fin_ms": 257080
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "día feliz será estar en su esplendor",
+        "cuando conozcan en el mundo al Salvador."
+      ],
+      "inicio_ms": 257080,
+      "fin_ms": 282100
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 283951
+}

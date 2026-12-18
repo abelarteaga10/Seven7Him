@@ -1,0 +1,42 @@
+{
+  "numero": 54,
+  "titulo": "Tan bueno es Dios",
+  "audio": "himnos audio/054TanBuenoEsDios.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Tan bueno es Dios, tan bueno es Dios,",
+        "tan bueno es Dios, bueno para mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Cristo es real, Cristo es real,",
+        "Cristo es real, es real en mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Pronto él vendrá, pronto él vendrá,",
+        "pronto él vendrá, él vendrá por mí."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

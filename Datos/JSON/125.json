@@ -1,0 +1,77 @@
+{
+  "numero": 125,
+  "titulo": "Infinito amor de Cristo",
+  "audio": "himnos audio/125InfinitoAmorDeCristo.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Infinito amor de Cristo,",
+        "me conmueve más y más."
+      ],
+      "inicio_ms": 14782,
+      "fin_ms": 26492
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Su profundidad y altura",
+        "no comprenderé jamás."
+      ],
+      "inicio_ms": 26492,
+      "fin_ms": 36570
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Infinita es su clemencia,",
+        "se complace en perdonar."
+      ],
+      "inicio_ms": 36570,
+      "fin_ms": 49097
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Su misericordia quiere",
+        "mis pecados expiar."
+      ],
+      "inicio_ms": 49097,
+      "fin_ms": 58470
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Infinita es su ternura,",
+        "¿cómo puede tanto amar?"
+      ],
+      "inicio_ms": 58470,
+      "fin_ms": 69825
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Su bondad siempre procura",
+        "al perdido rescatar."
+      ],
+      "inicio_ms": 69825,
+      "fin_ms": 85438
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 88398
+}

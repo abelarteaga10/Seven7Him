@@ -1,0 +1,99 @@
+{
+  "numero": 286,
+  "titulo": "Hay una fuente sin igual",
+  "audio": "himnos audio/286HayUnaFuenteSinIgual.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hay una fuente sin igual, la sangre de Emanuel,",
+        "en donde lava cada cual las manchas que hay en él,"
+      ],
+      "inicio_ms": 10180,
+      "fin_ms": 31580
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "las manchas que hay en él, las manchas que hay en él;",
+        "en donde lava cada cual las manchas que hay en él."
+      ],
+      "inicio_ms": 31580,
+      "fin_ms": 53480
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "El malhechor se convirtió muriendo en una cruz,",
+        "al ver la sangre que vertió sin culpa el buen Jesús,"
+      ],
+      "inicio_ms": 53480,
+      "fin_ms": 74880
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "sin culpa el buen Jesús, sin culpa el buen Jesús;",
+        "al ver la sangre que vertió sin culpa el buen Jesús."
+      ],
+      "inicio_ms": 74880,
+      "fin_ms": 96680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Y yo también, cuan malo soy, lavarme allí podré;",
+        "y en tanto que en el mundo estoy su gloria cantaré,"
+      ],
+      "inicio_ms": 96680,
+      "fin_ms": 118180
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "su gloria cantaré, su gloria cantaré;",
+        "y en tanto que en el mundo estoy su gloria cantaré."
+      ],
+      "inicio_ms": 118180,
+      "fin_ms": 140080
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Y cuando del sepulcro ya resucitado esté,",
+        "canción más noble y dulce allá en gloria entonaré,"
+      ],
+      "inicio_ms": 140080,
+      "fin_ms": 161480
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "en gloria entonaré, en gloria entonaré;",
+        "canción más nombre y dulce allá en gloria entonaré."
+      ],
+      "inicio_ms": 161480,
+      "fin_ms": 184900
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 187873
+}

@@ -1,0 +1,187 @@
+{
+  "numero": 168,
+  "titulo": "El Rey que viene",
+  "audio": "himnos audio/168ElReyQueViene.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "El Rey que viene cerca está,",
+        "el mismo que en la cruz murió;"
+      ],
+      "inicio_ms": 12180,
+      "fin_ms": 22980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "mas solo viene esta vez",
+        "por los que rescató."
+      ],
+      "inicio_ms": 22980,
+      "fin_ms": 35480
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cerca está, cerca está,",
+        "a las puertas mismas llega ya;"
+      ],
+      "inicio_ms": 35480,
+      "fin_ms": 45580
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "viene presto, viene presto;",
+        "a las puertas llega ya."
+      ],
+      "inicio_ms": 45580,
+      "fin_ms": 57580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "De su venida vemos ya",
+        "señales muchas por doquier,"
+      ],
+      "inicio_ms": 57580,
+      "fin_ms": 69080
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "y pronto el alba eternal",
+        "podrán los pueblos ver."
+      ],
+      "inicio_ms": 69080,
+      "fin_ms": 79580
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cerca está, cerca está,",
+        "a las puertas mismas llega ya;"
+      ],
+      "inicio_ms": 79580,
+      "fin_ms": 90480
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "viene presto, viene presto;",
+        "a las puertas llega ya."
+      ],
+      "inicio_ms": 90480,
+      "fin_ms": 102980
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Pues no contéis con gozo y paz:",
+        "aquí las luchas seguirán;"
+      ],
+      "inicio_ms": 102980,
+      "fin_ms": 114580
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "mas cuando vuelva el Salvador,",
+        "eterno fin tendrán."
+      ],
+      "inicio_ms": 114580,
+      "fin_ms": 126880
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cerca está, cerca está,",
+        "a las puertas mismas llega ya;"
+      ],
+      "inicio_ms": 126880,
+      "fin_ms": 136280
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "viene presto, viene presto;",
+        "a las puertas llega ya."
+      ],
+      "inicio_ms": 136280,
+      "fin_ms": 148280
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "Entonces nuestro hogar será",
+        "la Tierra Nueva, eternal;"
+      ],
+      "inicio_ms": 148280,
+      "fin_ms": 159280
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "la muerte nunca entrará,",
+        "pues todo es inmortal."
+      ],
+      "inicio_ms": 159280,
+      "fin_ms": 171380
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Cerca está, cerca está,",
+        "a las puertas mismas llega ya;"
+      ],
+      "inicio_ms": 171380,
+      "fin_ms": 181680
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "viene presto, viene presto;",
+        "a las puertas llega ya."
+      ],
+      "inicio_ms": 181680,
+      "fin_ms": 195600
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 199053
+}

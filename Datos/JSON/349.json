@@ -1,0 +1,187 @@
+{
+  "numero": 349,
+  "titulo": "Gran gozo hay en mi alma hoy",
+  "audio": "himnos audio/349GranGozoHayEnMiAlmaHoy.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Gran gozo hay en mi alma hoy:",
+        "Jesús conmigo está;"
+      ],
+      "inicio_ms": 10880,
+      "fin_ms": 21080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "contento con su amor estoy,",
+        "su dulce paz me da."
+      ],
+      "inicio_ms": 21080,
+      "fin_ms": 31080
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Brilla el sol de Cristo en mi alma;",
+        "cada día voy feliz así."
+      ],
+      "inicio_ms": 31080,
+      "fin_ms": 41080
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Su faz sonriente al contemplar,",
+        "¡cuánto gozo siento en mí!"
+      ],
+      "inicio_ms": 41080,
+      "fin_ms": 52680
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "En mi alma hay melodías hoy,",
+        "canciones a mi Rey."
+      ],
+      "inicio_ms": 52680,
+      "fin_ms": 62780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Feliz y libre en Cristo soy",
+        "y salvo por la fe."
+      ],
+      "inicio_ms": 62780,
+      "fin_ms": 72780
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Brilla el sol de Cristo en mi alma;",
+        "cada día voy feliz así."
+      ],
+      "inicio_ms": 72780,
+      "fin_ms": 82680
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Su faz sonriente al contemplar,",
+        "¡cuánto gozo siento en mí!"
+      ],
+      "inicio_ms": 82680,
+      "fin_ms": 94280
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Paz plena tengo en mi alma hoy,",
+        "pues Cristo me salvó."
+      ],
+      "inicio_ms": 94280,
+      "fin_ms": 104380
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mis hierros rotos quedan ya:",
+        "Jesús me libertó."
+      ],
+      "inicio_ms": 104380,
+      "fin_ms": 114480
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Brilla el sol de Cristo en mi alma;",
+        "cada día voy feliz así."
+      ],
+      "inicio_ms": 114480,
+      "fin_ms": 124480
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Su faz sonriente al contemplar,",
+        "¡cuánto gozo siento en mí!"
+      ],
+      "inicio_ms": 124480,
+      "fin_ms": 135980
+    },
+    {
+      "orden": 13,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "En mi alma hoy reina gratitud",
+        "y loores a Jesús."
+      ],
+      "inicio_ms": 135980,
+      "fin_ms": 146080
+    },
+    {
+      "orden": 14,
+      "tipo": "estrofa",
+      "estrofa": 4,
+      "lineas": [
+        "En su presencia hay virtud,",
+        "hay gozo en su luz."
+      ],
+      "inicio_ms": 146080,
+      "fin_ms": 156880
+    },
+    {
+      "orden": 15,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Brilla el sol de Cristo en mi alma;",
+        "cada día voy feliz así."
+      ],
+      "inicio_ms": 156880,
+      "fin_ms": 166080
+    },
+    {
+      "orden": 16,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Su faz sonriente al contemplar,",
+        "¡cuánto gozo siento en mí!"
+      ],
+      "inicio_ms": 166080,
+      "fin_ms": 178200
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 180140
+}

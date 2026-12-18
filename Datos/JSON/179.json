@@ -1,0 +1,80 @@
+{
+  "numero": 179,
+  "titulo": "¡Cristo viene! Aquel día se acerca",
+  "audio": "himnos audio/179cristoVieneAquelDaSeAcerca.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Cristo viene! Aquel día se acerca, bien lo sé.",
+        "Renovemos la esperanza y afirmemos nuestra fe.",
+        "¡Cristo viene! ¡Cristo viene!"
+      ],
+      "inicio_ms": 16880,
+      "fin_ms": 43680
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "¡Ven, oh Príncipe de paz!",
+        "¡Ven, oh Príncipe de paz!"
+      ],
+      "inicio_ms": 43680,
+      "fin_ms": 55580
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "De una cruz, dolor y angustia nuestra tierra puede hablar.",
+        "Pero mirará tu gloria, cuando vuelvas a reinar.",
+        "¡Cristo viene! ¡Cristo viene!"
+      ],
+      "inicio_ms": 55580,
+      "fin_ms": 82280
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "¡Ven, eterno Rey de luz!",
+        "¡Ven, eterno Rey de luz!"
+      ],
+      "inicio_ms": 82280,
+      "fin_ms": 93980
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "La bendita esperanza vibra en nuestro corazón.",
+        "Compartamos nuestro gozo, entonemos la canción:",
+        "¡Cristo viene! ¡Cristo viene!"
+      ],
+      "inicio_ms": 93980,
+      "fin_ms": 120780
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "¡Ven muy pronto, mi Jesús!",
+        "¡Ven muy pronto, mi Jesús!"
+      ],
+      "inicio_ms": 120780,
+      "fin_ms": 134800
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 136725
+}

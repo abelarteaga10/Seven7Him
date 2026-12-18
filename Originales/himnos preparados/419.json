@@ -1,0 +1,111 @@
+{
+  "numero": 419,
+  "titulo": "Por la justicia de Jesús",
+  "audio": "himnos audio/419PorLaJusticiaDeJess.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Por la justicia de Jesús,",
+        "la sangre que por mí vertió,"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "alcánzase perdón de Dios",
+        "y cuanto bien nos prometió;",
+        "que solo él rescata sé;"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "segura base es de mi fe,",
+        "segura base es de mi fe."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Así, turbada no veré",
+        "mi paz, su incomparable don."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Aun cuando un tiempo oculto esté",
+        "me dejará su bendición.",
+        "En mí no puedo hallar jamás"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "la base firme de la paz,",
+        "la base firme de la paz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "En la tormenta es mi sostén",
+        "el pacto que juró y selló."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Su amor es mi supremo bien,",
+        "pues en la cruz me redimió.",
+        "Jesús, la Peña, me será"
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "base única que durará,",
+        "base única que durará."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

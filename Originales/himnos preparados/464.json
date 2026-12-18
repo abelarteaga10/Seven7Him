@@ -1,0 +1,97 @@
+{
+  "numero": 464,
+  "titulo": "Ven, inspíranos",
+  "audio": "himnos audio/464VenInspiranos.mp3",
+  "estado": "pendiente_sincronizacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ven, inspíranos; ven, enséñanos;",
+        "Señor, por medio de tu Espíritu."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Ven, anímanos; ven, transfórmanos;",
+        "Señor, con tu poder y gloria."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Señor, queremos dar loor",
+        "en gratitud a ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Acepta nuestro corazón;",
+        "Ven y transfórmalo hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ven, ayúdanos; ven, consuélanos;",
+        "Señor, concédenos tu dulce paz."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Danos tu poder para obedecer",
+        "y amarte por tu sacrificio."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Señor, queremos dar loor",
+        "en gratitud a ti."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Acepta nuestro corazón;",
+        "Ven y transfórmalo hoy."
+      ],
+      "inicio_ms": null,
+      "fin_ms": null
+    }
+  ]
+}

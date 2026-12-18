@@ -1,0 +1,143 @@
+{
+  "numero": 299,
+  "titulo": "Hay vida en mirar",
+  "audio": "himnos audio/299HayVidaEnMirar.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Hay vida en mirar a la santa cruz,",
+        "Dice Jesús: \"Miradme a mí\"."
+      ],
+      "inicio_ms": 11980,
+      "fin_ms": 23980
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Nada el mundo y sus glorias son;",
+        "tesoros brillantes se ven allí."
+      ],
+      "inicio_ms": 23980,
+      "fin_ms": 36880
+    },
+    {
+      "orden": 3,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, mirad, pues hallaréis",
+        "vida eterna allá en la cruz!"
+      ],
+      "inicio_ms": 36880,
+      "fin_ms": 48080
+    },
+    {
+      "orden": 4,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salvación recibiréis",
+        "en el Redentor, Jesús,"
+      ],
+      "inicio_ms": 48080,
+      "fin_ms": 59580
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Y cuando miré a mi Salvador,",
+        "dulces sonrisas él me dio;"
+      ],
+      "inicio_ms": 59580,
+      "fin_ms": 71580
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "hoy del maligno soy vencedor,",
+        "mirando a la cruz do Jesús murió."
+      ],
+      "inicio_ms": 71580,
+      "fin_ms": 83680
+    },
+    {
+      "orden": 7,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, mirad, pues hallaréis",
+        "vida eterna allá en la cruz!"
+      ],
+      "inicio_ms": 83680,
+      "fin_ms": 95780
+    },
+    {
+      "orden": 8,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salvación recibiréis",
+        "en el Redentor, Jesús,"
+      ],
+      "inicio_ms": 95780,
+      "fin_ms": 108780
+    },
+    {
+      "orden": 9,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Mirando a Jesús, siempre confiaré",
+        "en sus promesas y poder;"
+      ],
+      "inicio_ms": 108780,
+      "fin_ms": 119280
+    },
+    {
+      "orden": 10,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "nunca vencido del mal seré;",
+        "el Cielo me ayuda a obedecer."
+      ],
+      "inicio_ms": 119280,
+      "fin_ms": 132180
+    },
+    {
+      "orden": 11,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "¡Oh, mirad, pues hallaréis",
+        "vida eterna allá en la cruz!"
+      ],
+      "inicio_ms": 132180,
+      "fin_ms": 143480
+    },
+    {
+      "orden": 12,
+      "tipo": "coro",
+      "estrofa": null,
+      "lineas": [
+        "Salvación recibiréis",
+        "en el Redentor, Jesús,"
+      ],
+      "inicio_ms": 143480,
+      "fin_ms": 158300
+    }
+  ],
+  "revision": "prioritaria",
+  "duracion_ms": 160235
+}

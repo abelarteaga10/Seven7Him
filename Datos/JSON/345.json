@@ -1,0 +1,77 @@
+{
+  "numero": 345,
+  "titulo": "Canta, y tus penas se irán",
+  "audio": "himnos audio/345CantaYTusPenasSeIrn.mp3",
+  "estado": "estimado_ia_pendiente_verificacion",
+  "advertencias": [],
+  "diapositivas": [
+    {
+      "orden": 1,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Canta, y tus penas se irán,",
+        "canta, y tus penas se irán;"
+      ],
+      "inicio_ms": 10380,
+      "fin_ms": 19080
+    },
+    {
+      "orden": 2,
+      "tipo": "estrofa",
+      "estrofa": 1,
+      "lineas": [
+        "Jesús hoy promete quitártelas;",
+        "canta, y tus penas se irán."
+      ],
+      "inicio_ms": 19080,
+      "fin_ms": 29480
+    },
+    {
+      "orden": 3,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Ríe, tus cuitas se irán,",
+        "ríe, tus cuitas se irán;"
+      ],
+      "inicio_ms": 29480,
+      "fin_ms": 38080
+    },
+    {
+      "orden": 4,
+      "tipo": "estrofa",
+      "estrofa": 2,
+      "lineas": [
+        "Jesús hoy promete quitártelas;",
+        "ríe, tus cuitas se irán."
+      ],
+      "inicio_ms": 38080,
+      "fin_ms": 49280
+    },
+    {
+      "orden": 5,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Ora, y tus cargas se irán,",
+        "ora, y tus cargas se irán;"
+      ],
+      "inicio_ms": 49280,
+      "fin_ms": 56880
+    },
+    {
+      "orden": 6,
+      "tipo": "estrofa",
+      "estrofa": 3,
+      "lineas": [
+        "Jesús hoy promete quitártelas;",
+        "ora, y tus cargas se irán."
+      ],
+      "inicio_ms": 56880,
+      "fin_ms": 68800
+    }
+  ],
+  "revision": "normal",
+  "duracion_ms": 71105
+}
