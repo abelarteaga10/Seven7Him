@@ -38,6 +38,10 @@ import songs from "./catalog.json";
 import title from "./letra.webp";
 import notes from "./fondohimnario.webp";
 import logo from "./logo.png";
+import { Header, MiniPlayer } from "./Shell";
+import { Library, CachePanel } from "./library/Library";
+import { readIndex, useCatalogue } from "./library/useCatalogue";
+import { source, previewPolicy } from "./library/previews";
 import aurora from "./Aurora.webm";
 import sunset from "./Ocaso.webm";
 import "./style.css";
@@ -64,16 +68,31 @@ const desktop = isTauri(),
       .normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "");
 async function desktopIndex(op = "scan", dir = null) {
-  const index = await invoke("media_index", { op, dir });
-  for (const file of index.media) file.url = convertFileSrc(file.path);
+  const index = await readIndex("media_index", { op, dir });
   for (const n of Object.keys(index.tracks))
     index.tracks[n] = convertFileSrc(index.tracks[n]);
   return index;
 }
+async function hymnIndex() {
+  if (desktop) {
+    const index = await readIndex("hymn_index");
+    for (const files of [index.vocals, index.tracks])
+      for (const n of Object.keys(files)) files[n] = convertFileSrc(files[n]);
+    return index;
+  }
+  if (location.protocol === "file:" && window.fileHymns)
+    return window.fileHymns;
+  const result = await fetch("./himnos.json", { cache: "no-store" });
+  if (!result.ok) throw Error("No se pudo leer el índice de himnos");
+  return result.json();
+}
 function mediaId(item) {
   return item.id || item.url.split("/").pop();
 }
-const previews = import.meta.glob("./previews/*.webp", { eager: true, import: "default" });
+const previews = import.meta.glob("./previews/*.webp", {
+  eager: true,
+  import: "default",
+});
 const presets = [
   ...[
     "01_Cumbres_de_paz",
@@ -87,11 +106,7 @@ const presets = [
     video: true,
     bundled: true,
     poster: previews["./previews/" + id + ".webp"],
-    url:
-      (import.meta.env.DEV ? "/src-tauri" : ".") +
-      "/fondos/" +
-      id +
-      ".mp4",
+    url: (import.meta.env.DEV ? "/src-tauri" : ".") + "/fondos/" + id + ".mp4",
   })),
   { id: "notes", name: "Pentagrama", url: notes },
   { id: "aurora", name: "Aurora · 10 s", url: aurora, video: true },
@@ -160,7 +175,7 @@ async function ampliar(elemento, salir = false) {
   }
 }
 
-function Stage({ v, screen = false }) {
+function Stage({ v, screen = false, visible = true }) {
   const [url, set] = state({}),
     box = ref(),
     text = ref();
@@ -178,16 +193,31 @@ function Stage({ v, screen = false }) {
     }
     if (bg.file) load(bg.file);
     else if (nativeVideo) {
-      invoke("landscape", {id:bg.id})
-        .then(bytes => load(new Blob([bytes], {type:"video/mp4"})))
-        .catch(error => { if (!cancelled) setFailure(String(error)); });
+      invoke("landscape", { id: bg.id })
+        .then((path) => {
+          if (!cancelled) set({ id: bg.id, src: convertFileSrc(path) });
+        })
+        .catch((error) => {
+          if (!cancelled) setFailure(String(error));
+        });
     }
     return () => {
       cancelled = true;
       if (objectUrl) URL.revokeObjectURL(objectUrl);
     };
   }, [bg.id, nativeVideo]);
-  const src = bg.file || nativeVideo ? (url.id === bg.id ? url.src : "") : bg.url;
+  const src =
+    bg.file || nativeVideo ? (url.id === bg.id ? url.src : "") : bg.url;
+  // El fondo de la vista del operador no necesita decodificar fotogramas
+  // mientras se navega. La presentación y la pista activa son independientes.
+  const backdrop = ref();
+  effect(() => {
+    const el = backdrop.current;
+    if (!el) return;
+    if (visible) el.play().catch(() => {});
+    else el.pause();
+    return () => el.pause();
+  }, [src, visible]);
   React.useLayoutEffect(() => {
     const root = box.current,
       node = text.current;
@@ -217,11 +247,27 @@ function Stage({ v, screen = false }) {
       ref={box}
       onDoubleClick={full}
     >
-      {bg.video && (!src || failure) && <img className="back" src={bg.poster || notes} />}
-      {failure && !screen && <span style={{position:"absolute",bottom:10,left:12,zIndex:2}}>Fondo {bg.name} · {failure}</span>}
-      {src && !failure && 
+      {bg.video && (!src || failure) && (
+        <img className="back" src={bg.poster || notes} />
+      )}
+      {failure && !screen && (
+        <span style={{ position: "absolute", bottom: 10, left: 12, zIndex: 2 }}>
+          Fondo {bg.name} · {failure}
+        </span>
+      )}
+      {src &&
+        !failure &&
         (bg.video ? (
-          <video key={src} src={src} poster={bg.poster} autoPlay muted loop playsInline onError={()=>setFailure("No se pudo reproducir el video")} />
+          <video
+            ref={backdrop}
+            key={src}
+            src={src}
+            poster={bg.poster}
+            muted
+            loop
+            playsInline
+            onError={() => setFailure("No se pudo reproducir el video")}
+          />
         ) : (
           <img className="back" src={src} />
         ))}
@@ -316,6 +362,32 @@ function Screen() {
   );
 }
 function App() {
+  const [scheme, setScheme] = state(
+    () => document.documentElement.dataset.theme || "dark",
+  );
+  const [low, setLow] = saved("lowPower", false);
+  const [page, setPage] = state("home");
+  const [adding, setAdding] = state(null);
+  const explorer = ref({ scroll: {}, states: {} }),
+    api = ref({}),
+    selection = ref(0);
+  function toggleTheme() {
+    const next = scheme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    setScheme(next);
+    try {
+      localStorage.setItem("s7-theme", next);
+    } catch {}
+  }
+  React.useLayoutEffect(() => {
+    document.documentElement.dataset.power = low ? "low" : "normal";
+  }, [low]);
+  function navigate(to) {
+    Q("");
+    P("");
+    setTheme("");
+    setPage(to);
+  }
   const [num, N] = state(0),
     [panel, P] = state(""),
     [q, Q] = state(""),
@@ -323,7 +395,7 @@ function App() {
     [sec, T] = state(0),
     [manual, M] = state(null),
     [hidden, H] = state(false),
-    [dir, D] = state(""),
+    [hymns, setHymns] = state(null),
     [err, E] = state(""),
     [files, F] = state([]),
     [legacy] = saved("queue", []),
@@ -371,28 +443,12 @@ function App() {
     }
     setDraft("");
   }
-  const [dirs, setDirs] = state([]),
-    [folder, setFolder] = state(""),
-    [busy, setBusy] = state(false);
-  async function changeFolder(op, dir) {
-    setBusy(true);
-    try {
-      E("");
-      if (desktop && op === "pick") {
-        dir = await invoke("pick_folder");
-        if (!dir) return;
-        op = "add";
-      }
-      await scan(desktop ? await desktopIndex(op, dir) : await service("folder", { op, dir }));
-      setFolder("");
-      Q("");
-      setLimit(40);
-    } catch (error) {
-      E("Biblioteca · " + String(error));
-    } finally {
-      setBusy(false);
-    }
-  }
+  const [busy, setBusy] = state(false);
+  const { data, indexing, edit } = useCatalogue(service, E, low, playing);
+  const media = data.media;
+  React.useLayoutEffect(() => {
+    previewPolicy(low, playing);
+  }, [low, playing]);
   const [mode, setMode] = state(false);
   function audioMode() {
     setMode(instrument);
@@ -405,8 +461,7 @@ function App() {
     [ips, setIps] = state([]),
     [ip, setIp] = state(""),
     [count, setCount] = state(0);
-  const [media, setMedia] = state([]),
-    [tracks, setTracks] = state({}),
+  const [linkedTracks, setLinkedTracks] = state({}),
     [instrumentalDir, setInstrumentalDir] = state(null),
     [external, setExternal] = state(null),
     [instrument, setInstrument] = saved("instrument", false),
@@ -415,14 +470,23 @@ function App() {
   const [theme, setTheme] = state(""),
     [themesBySong, changeTheme] = saved("themes", {}),
     [online, setOnline] = state(false);
-  const [limit, setLimit] = state(40);
+
+  const tracks = React.useMemo(
+    () => ({ ...hymns?.tracks, ...linkedTracks }),
+    [hymns, linkedTracks],
+  );
   const byMedia = React.useMemo(
     () => new Map(media.map((x) => [mediaId(x), x])),
     [media],
   );
+  const cleanName = (file) =>
+    file?.name.replace(/\.[^.]+$/, "").replaceAll("_", " ");
   const describe = (n) =>
     typeof n === "string"
-      ? { numero: n, titulo: byMedia.get(n)?.name || "Archivo sin vincular" }
+      ? {
+          numero: n,
+          titulo: cleanName(byMedia.get(n)) || "Archivo sin vincular",
+        }
       : songs[n - 1];
   const currentId = external ? mediaId(external) : num;
   const allBackgrounds = [...presets, ...files];
@@ -456,12 +520,23 @@ function App() {
     setExternal(null);
   }
   async function scan(data) {
-    const index = data || (desktop ? await desktopIndex() : await service("scan"));
-    setDirs(index.dirs || []);
-    setTracks(index.tracks);
-    setInstrumentalDir(index.instrumentalDir || null);
-    setMedia(index.media);
-    refreshNetwork();
+    if (desktop) {
+      const index = data || (await desktopIndex());
+      setLinkedTracks(index.tracks);
+      setInstrumentalDir(index.instrumentalDir || null);
+    }
+    await refreshNetwork();
+  }
+  async function refreshHymns() {
+    try {
+      setHymns(await hymnIndex());
+    } catch (error) {
+      E("Himnos · " + String(error));
+    }
+  }
+  async function refreshMedia() {
+    await refreshHymns();
+    await scan();
   }
   async function refreshNetwork() {
     const addresses = await service("ips").catch(() => null);
@@ -486,7 +561,11 @@ function App() {
       try {
         await scan();
       } catch (error) {
-        if (desktop) { E("Biblioteca · " + String(error)); refreshNetwork(); return; }
+        if (desktop) {
+          E("Biblioteca · " + String(error));
+          refreshNetwork();
+          return;
+        }
         if (!ended && location.protocol !== "file:")
           timeout = setTimeout(start, 3500);
       }
@@ -503,8 +582,11 @@ function App() {
   effect(() => {
     a.current.volume = volume;
     if (mediaPlayer.current) {
-      if (volume > 0) mediaPlayer.current.muted = false;
-      mediaPlayer.current.volume = volume;
+      const el = mediaPlayer.current;
+      if (volume > 0) {
+        el.volume = volume;
+        el.muted = false;
+      } else el.muted = true;
     }
   }, [volume, external]);
   async function connect() {
@@ -541,31 +623,19 @@ function App() {
   };
   const v = {
     ...opts,
-    bg,
+    // Sin pista, proyectar la bienvenida sin volver a cargar el último video.
+    bg: currentId ? bg : initial.bg,
     num,
     name: s?.titulo,
     tag: part ? (part.tipo === "coro" ? "Coro:" : part.estrofa) : "",
     lines: part?.lineas.join("\n"),
     hidden,
   };
-  const filename = s?.audio.split("/").pop();
   const nativeTrack = instrument && tracks[num];
-  const src =
-    nativeTrack ||
-    (!s
-      ? undefined
-      : import.meta.env.DEV
-        ? "/src-tauri/audio/" + encodeURIComponent(filename)
-        : desktop
-          ? dir
-            ? convertFileSrc(dir + "\\" + filename)
-            : undefined
-          : "./audio/" + filename);
+  const src = nativeTrack || hymns?.vocals[num];
+  const audioLabel = (nativeTrack ? "instrumental " : "cantado ") + pad(num);
   effect(() => {
-    if (desktop && !import.meta.env.DEV)
-      invoke("audio_dir")
-        .then(D)
-        .catch((e) => E(String(e)));
+    refreshHymns();
     library("getAll")
       .then(F)
       .catch(() => {});
@@ -576,7 +646,8 @@ function App() {
     const el = mediaPlayer.current;
     const video = external?.video && el ? external : null;
     function publish() {
-      if (sendProjection.current !== publish || mediaPlayer.current !== el) return;
+      if (sendProjection.current !== publish || mediaPlayer.current !== el)
+        return;
       bus.postMessage({
         type: "projection",
         view: video ? null : v,
@@ -598,36 +669,96 @@ function App() {
       sendProjection.current = null;
       clearInterval(timer);
       bus.removeEventListener("message", respond);
-      if (video) for (const name of events) el.removeEventListener(name, publish);
+      if (video)
+        for (const name of events) el.removeEventListener(name, publish);
     };
   }, [external, num, current, hidden, bgid, files, opts]);
   function play() {
     a.current.play().catch((e) => {
       if (e.name !== "AbortError")
-        E("No se pudo iniciar el audio. Comprueba la carpeta audio.");
+        E("No se pudo iniciar el himno " + audioLabel + ".");
     });
   }
-  function select(n, auto = false, listPlay = false) {
+  function stopPlayback() {
+    // También cancela la apertura asíncrona de la siguiente pista de la lista.
+    ++selection.current;
+    pending.current = false;
+    resume.current = null;
+    for (const el of [a.current, mediaPlayer.current]) {
+      if (!el) continue;
+      el.pause();
+      el.removeAttribute("src");
+      el.load();
+    }
+    C(false);
+    R(false);
+    T(0);
+    setDuration(0);
+    M(null);
+    H(false);
+    N(0);
+    setExternal(null);
+    if (panel === "Letra") P("");
+    if (page === "player") setPage(external ? "library" : "home");
+    if (document.body.classList.contains("ampliado")) ampliar(null, true);
+  }
+  function finishTrack(event) {
+    const el = event.currentTarget;
+    if (el !== player.current || !el.ended) return;
+    if (continuous && next) select(next, true, true, true);
+    else stopPlayback();
+  }
+  function unavailable(message) {
+    // Si el siguiente archivo falta, no dejar proyectada la pista terminada.
+    if (player.current?.ended) stopPlayback();
+    else C(false);
+    E(message);
+  }
+  function select(n, auto = false, listPlay = false, stay = false) {
+    const token = ++selection.current;
     if (typeof n === "string") {
       const file = byMedia.get(n);
-      if (!file) {
-        C(false);
-        E("Vuelve a vincular la carpeta de este archivo.");
+      if (!file?.available) {
+        unavailable(
+          file
+            ? "Unidad desconectada. Vuelve a conectar la carpeta."
+            : "Vuelve a vincular la carpeta de este archivo.",
+        );
         return;
       }
-      if (external?.url === file.url) {
-        C(listPlay);
-        P("");
-        mediaPlayer.current.currentTime = 0;
-        mediaPlayer.current
-          .play()
-          .catch(() => E("Pulsa reproducir en la laptop"));
-        return;
-      }
-      select(0, false, listPlay);
-      setExternal(file);
+      source(file)
+        .then(({ url }) => {
+          if (selection.current !== token) return;
+          C(listPlay);
+          if (!stay) navigate("player");
+          E("");
+          if (external?.url === url && mediaPlayer.current) {
+            mediaPlayer.current.currentTime = 0;
+            mediaPlayer.current
+              .play()
+              .catch(() => E("Pulsa reproducir en la laptop"));
+            return;
+          }
+          pending.current = false;
+          resume.current = null;
+          a.current.pause();
+          mediaPlayer.current?.pause();
+          R(false);
+          T(0);
+          N(0);
+          M(null);
+          H(false);
+          setDuration(0);
+          setExternal({ ...file, url, name: cleanName(file) });
+        })
+        .catch(() => {
+          if (selection.current === token) {
+            unavailable("Archivo no disponible. Actualiza la carpeta.");
+          }
+        });
       return;
     }
+    if (!stay && n) setPage("player");
     C(listPlay);
     resume.current = null;
     setDuration(0);
@@ -635,8 +766,10 @@ function App() {
     if (n && shuffle) randomize();
     setTheme("");
 
-    P("");
-    Q("");
+    if (!stay) {
+      P("");
+      Q("");
+    }
     M(null);
     H(false);
     E("");
@@ -644,7 +777,10 @@ function App() {
     if (!n) R(false);
     if (num === n) {
       a.current.currentTime = 0;
-      if (auto) play();
+      if (auto && src) {
+        pending.current = false;
+        play();
+      }
       return;
     }
     a.current.pause();
@@ -655,8 +791,10 @@ function App() {
     if (pending.current && src) {
       pending.current = false;
       play();
+    } else if (s && hymns && !src) {
+      E("Falta el MP3 del himno " + audioLabel + ".");
     }
-  }, [src]);
+  }, [src, num, hymns]);
   function project() {
     if (desktop)
       invoke("project", { action: "open" })
@@ -678,12 +816,19 @@ function App() {
   effect(() => {
     window.onkeydown = (e) => {
       if (e.key === "Escape") {
-        if (desktop && document.body.classList.contains("ampliado")) ampliar(null, true);
+        if (desktop && document.body.classList.contains("ampliado"))
+          ampliar(null, true);
         P("");
         Q("");
         return;
       }
-      if (!s || e.target.matches("input,select,button") || panel) return;
+      if (
+        !s ||
+        page !== "player" ||
+        e.target.matches("input,select,button") ||
+        panel
+      )
+        return;
       if (e.key === "ArrowLeft") move(-1);
       if (e.key === "ArrowRight") move(1);
       if (e.key === " ") {
@@ -695,12 +840,26 @@ function App() {
   });
   function open(p) {
     setTheme("");
-    setLimit(40);
+    if (p === "Multimedia") {
+      navigate("library");
+      return;
+    }
     P(panel === p ? "" : p);
     Q("");
   }
   const toggle = (arr, n) =>
     arr.includes(n) ? arr.filter((i) => i !== n) : [...arr, n];
+  api.current = {
+    edit,
+    error: E,
+    play: (id) => select(id, true, false, true),
+    favorite: (id) => A((old) => toggle(old, id)),
+    queue: (id) => L((old) => toggle(old, id)),
+    addTo: (id) => {
+      setAdding(id);
+      open("Añadir a una lista");
+    },
+  };
   function reorder(i, d) {
     const list = [...queue];
     [list[i], list[i + d]] = [list[i + d], list[i]];
@@ -713,7 +872,7 @@ function App() {
     let last;
     for (const file of items) {
       const f = {
-        file: new Blob([await file.arrayBuffer()], { type: file.type }),
+        file: file.slice(0, file.size, file.type),
         id: crypto.randomUUID(),
         name: file.name,
         video: file.type.startsWith("video"),
@@ -753,20 +912,39 @@ function App() {
   function settings(key, val) {
     O({ ...opts, [key]: val });
   }
-  syncState.current = {
-    title:
-      external?.name || (s ? pad(num) + " · " + s.titulo : "Elige un himno"),
-    playing,
-    hidden,
-    volume,
-    bg: bgid,
-    bgs: allBackgrounds.map((f) => [f.id, f.name]),
-    lists: lists.map((l) => l.name),
-    active,
-    continuous,
-    queue: queue.map((n) => [n, describe(n).titulo]),
-    line: external ? "" : v.lines || "",
-  };
+  syncState.current = React.useMemo(
+    () => ({
+      scheme,
+      title:
+        external?.name || (s ? pad(num) + " · " + s.titulo : "Elige un himno"),
+      playing,
+      hidden,
+      volume,
+      bg: bgid,
+      bgs: allBackgrounds.map((f) => [f.id, f.name]),
+      lists: lists.map((l) => l.name),
+      active,
+      continuous,
+      queue: queue.map((n) => [n, describe(n).titulo]),
+      line: external ? "" : v.lines || "",
+    }),
+    [
+      scheme,
+      external,
+      num,
+      playing,
+      hidden,
+      volume,
+      bgid,
+      files,
+      lists,
+      active,
+      continuous,
+      queue,
+      media,
+      v.lines,
+    ],
+  );
   actions.current = ({ action, value }) => {
     const player = mediaPlayer.current || a.current;
     const valid =
@@ -863,7 +1041,7 @@ function App() {
   const results = React.useMemo(() => {
     let pool =
       panel === "Favoritos"
-        ? fav.map((n) => songs[n - 1])
+        ? fav.map(describe)
         : panel === "Mi lista"
           ? queue.map(describe)
           : panel === "Catálogo" || query
@@ -871,7 +1049,10 @@ function App() {
             : [];
     if (query) {
       const ids = new Set(pool.map((s) => s.numero));
-      pool = find(query).filter((x) => ids.has(x.numero));
+      const matches = pool.filter(
+        (x) => typeof x.numero === "string" && norm(x.titulo).includes(query),
+      );
+      pool = [...find(query).filter((x) => ids.has(x.numero)), ...matches];
     }
     return theme
       ? pool.filter(
@@ -927,14 +1108,14 @@ function App() {
               />
             </>
           )}
-          {typeof n === "number" && (
+          {
             <Button
               icon={Heart}
               className={fav.includes(n) ? "liked" : ""}
               tip="Favorito"
               onClick={() => A(toggle(fav, n))}
             />
-          )}
+          }
           <Button
             icon={queue.includes(n) ? (panel === "Mi lista" ? X : Check) : Plus}
             tip={queue.includes(n) ? "Quitar de la lista" : "Añadir a la lista"}
@@ -944,45 +1125,13 @@ function App() {
       );
     });
   }
-  const tools = (
-    <>
-      <Button icon={ImagePlus} onClick={() => open("Fondos")}>
-        Fondos
-      </Button>
-      <Button
-        icon={SlidersHorizontal}
-        tip="Herramientas"
-        onClick={() => open("Herramientas")}
-      >
-        {" "}
-        <span className="toolname">Herramientas</span>
-      </Button>
-      <Button icon={Monitor} className="gold" onClick={project}>
-        Proyectar
-      </Button>
-    </>
-  );
+  const mini = !!(external || s) && page !== "player";
+  const player = external ? mediaPlayer : a;
   return (
-    <>
-      <header>
-        <button className="brand" onClick={() => select(0)}>
-          <img src={logo} />
-          Seven7Him
-        </button>
-        {(s || external) && (
-          <>
-            <Button icon={House} tip="Inicio" onClick={() => select(0)} />
-            <Button icon={Search} onClick={() => open("Buscar")}>
-              Buscar
-            </Button>
-            <Button icon={ListMusic} onClick={() => open("Mi lista")}>
-              Mis listas ({queue.length})
-            </Button>
-          </>
-        )}
-        <i />
-        {tools}
-      </header>
+    <div className={"shell" + (mini ? " with-mini" : "")}>
+      <Header
+        {...{ page, panel, open, navigate, scheme, toggleTheme, project }}
+      />
       <audio
         ref={a}
         src={src}
@@ -996,25 +1145,74 @@ function App() {
           }
         }}
         onPlay={() => R(true)}
-        onPause={() => R(false)}
-        onTimeUpdate={(e) => T(e.target.currentTime)}
-        onEnded={() => {
-          if (continuous && next && index >= 0) select(next, true, true);
-          else C(false);
+        onPause={() => {
+          if (!mediaPlayer.current) R(false);
         }}
+        onTimeUpdate={(e) => T(e.target.currentTime)}
+        onEnded={finishTrack}
         onError={() => {
-          if (src) E("No se encontró " + filename);
+          if (src) E("No se pudo cargar el himno " + audioLabel + ".");
         }}
       />
+      {page === "library" && (
+        <Library
+          data={data}
+          session={explorer.current}
+          api={api}
+          low={low}
+          playing={playing}
+          current={currentId}
+          queue={queue}
+          favorites={fav}
+          busy={indexing}
+        />
+      )}
+      {page === "home" && (
+        <main className="home">
+          <img src={title} alt="Himnario Adventista" className="cover" />
+          <div className="finder">
+            {!panel && search}
+            {query && !panel && (
+              <div className="results">
+                {results.length
+                  ? rows(results.slice(0, 40))
+                  : "Sin coincidencias"}
+              </div>
+            )}
+          </div>
+          <nav>
+            <Button icon={Music2} onClick={() => navigate("library")}>
+              Biblioteca
+            </Button>
+            <Button icon={BookOpen} onClick={() => open("Catálogo")}>
+              Catálogo
+            </Button>
+            <Button icon={Heart} onClick={() => open("Favoritos")}>
+              Favoritos
+            </Button>
+            <Button icon={ListMusic} onClick={() => open("Mi lista")}>
+              Mis listas ({queue.length})
+            </Button>
+          </nav>
+        </main>
+      )}
       {external ? (
-        <main className="external">
+        <main className="external" hidden={page !== "player"}>
           <div className="strip">
             <h2>{external.name}</h2>
+            <Button
+              icon={Heart}
+              className={fav.includes(currentId) ? "liked" : ""}
+              tip="Favorito"
+              onClick={() => api.current.favorite(currentId)}
+            />
             <button onClick={() => L(toggle(queue, currentId))}>
               {queue.includes(currentId)
                 ? "Quitar de la lista"
                 : "+ Añadir a la lista"}
             </button>
+            <i />
+            <Button icon={X} tip="Detener y cerrar" onClick={stopPlayback} />
           </div>
           <video
             key={external.url}
@@ -1022,10 +1220,7 @@ function App() {
             onVolumeChange={(e) =>
               setVolume(e.currentTarget.muted ? 0 : e.currentTarget.volume)
             }
-            onEnded={() => {
-              if (continuous && next) select(next, true, true);
-              else C(false);
-            }}
+            onEnded={finishTrack}
             controls
             autoPlay
             ref={mediaPlayer}
@@ -1040,14 +1235,7 @@ function App() {
               disabled={!prev}
               onClick={() => select(prev, true, continuous)}
             />
-            <button
-              onClick={() => {
-                C(false);
-                R(false);
-                stopMedia();
-                open("Multimedia");
-              }}
-            >
+            <button onClick={() => navigate("library")}>
               Volver a la biblioteca
             </button>
             <Button
@@ -1058,36 +1246,8 @@ function App() {
             />
           </div>
         </main>
-      ) : !s ? (
-        <main className="home">
-          <img src={title} alt="Himnario Adventista" className="cover" />
-          <div className="finder">
-            {search}
-            {query && (
-              <div className="results">
-                {results.length
-                  ? rows(results.slice(0, 40))
-                  : "Sin coincidencias"}
-              </div>
-            )}
-          </div>
-          <nav>
-            <Button icon={Music2} onClick={() => open("Multimedia")}>
-              Multimedia
-            </Button>
-            <Button icon={BookOpen} onClick={() => open("Catálogo")}>
-              Catálogo
-            </Button>
-            <Button icon={Heart} onClick={() => open("Favoritos")}>
-              Favoritos
-            </Button>
-            <Button icon={ListMusic} onClick={() => open("Mi lista")}>
-              Mis listas · {queue.length}
-            </Button>
-          </nav>
-        </main>
-      ) : (
-        <main className="player">
+      ) : !s ? null : (
+        <main className="player" hidden={page !== "player"}>
           <div className="strip">
             <b>{pad(num)}</b>
             <h2>{s.titulo}</h2>
@@ -1117,8 +1277,9 @@ function App() {
               tip="Ampliar"
               onClick={() => ampliar(document.querySelector(".stage"))}
             />
+            <Button icon={X} tip="Detener y cerrar" onClick={stopPlayback} />
           </div>
-          <Stage v={v} />
+          <Stage v={v} visible={page === "player"} />
           <footer>
             <div className="progress">
               {time(sec)}
@@ -1191,6 +1352,23 @@ function App() {
           </footer>
         </main>
       )}
+      {mini && (
+        <MiniPlayer
+          track={external}
+          title={external?.name || pad(num) + " · " + s.titulo}
+          player={player}
+          playing={playing}
+          volume={volume}
+          setVolume={setVolume}
+          low={low}
+          onSeek={() => M(null)}
+          show={() => navigate("player")}
+          stop={stopPlayback}
+          toggle={() => actions.current({ action: "toggle" })}
+          prev={prev && (() => select(prev, true, continuous, true))}
+          next={next && (() => select(next, true, continuous, true))}
+        />
+      )}
       {panel && (
         <div
           className="overlay"
@@ -1204,11 +1382,43 @@ function App() {
               <i />
               <Button icon={X} tip="Cerrar" onClick={() => open("")} />
             </div>
-            {panel === "Herramientas" ? (
+            {panel === "Añadir a una lista" ? (
+              lists.map((l, i) => (
+                <button
+                  key={i}
+                  disabled={l.items.includes(adding)}
+                  onClick={() => {
+                    setLists(
+                      lists.map((x, j) =>
+                        j === i ? { ...x, items: [...x.items, adding] } : x,
+                      ),
+                    );
+                    P("");
+                  }}
+                >
+                  {l.name} {l.items.includes(adding) ? "✓" : "+"}
+                </button>
+              ))
+            ) : panel === "Herramientas" ? (
               <>
+                <label className="power-option">
+                  <input
+                    type="checkbox"
+                    checked={low}
+                    onChange={() => setLow(!low)}
+                  />
+                  Modo de bajo consumo
+                </label>
+                <p>
+                  Prioriza la vista de lista y pausa la creación de miniaturas.
+                  Conserva la calidad de reproducción y proyección.
+                </p>
+                <button onClick={() => open("Fondos")}>Fondos</button>
+                <button onClick={() => open("Caché")}>
+                  Almacenamiento de miniaturas
+                </button>
                 <button onClick={() => open("Celular")}>
-                  Control desde el celular{" "}
-                  {remote ? "· activo" : ""}
+                  Control desde el celular {remote ? "· activo" : ""}
                 </button>
                 <button onClick={() => open("Multimedia")}>
                   Biblioteca multimedia
@@ -1242,26 +1452,55 @@ function App() {
                   {Object.keys(tracks).length} pistas instrumentales
                   disponibles. Si falta una pista se usará la versión cantada.
                 </p>
-                {instrumentalDir && <p>Carpeta de instrumentales · {instrumentalDir}</p>}
-                {desktop && <button disabled={busy} onClick={async () => {
-                  setBusy(true);
-                  try {
-                    const dir = await invoke("pick_folder");
-                    if (dir) {
-                      if (instrument && s && a.current) {
-                        resume.current = {time: a.current.currentTime, playing: !a.current.paused};
+                {instrumentalDir && (
+                  <p>Carpeta de instrumentales · {instrumentalDir}</p>
+                )}
+                {desktop && (
+                  <button
+                    disabled={busy}
+                    onClick={async () => {
+                      setBusy(true);
+                      try {
+                        const dir = await invoke("pick_folder");
+                        if (dir) {
+                          if (instrument && s && a.current) {
+                            resume.current = {
+                              time: a.current.currentTime,
+                              playing: !a.current.paused,
+                            };
+                          }
+                          const index = await desktopIndex(
+                            "instrumentals",
+                            dir,
+                          );
+                          if (
+                            (index.tracks[num] || hymns?.tracks[num]) ===
+                            tracks[num]
+                          )
+                            resume.current = null;
+                          await scan(index);
+                          if (!Object.keys(index.tracks).length)
+                            E(
+                              "No se encontraron pistas numeradas del 001 al 613.",
+                            );
+                        }
+                      } catch (error) {
+                        resume.current = null;
+                        E("Instrumentales · " + String(error));
+                      } finally {
+                        setBusy(false);
                       }
-                      const index = await desktopIndex("instrumentals", dir);
-                      if (!index.tracks[num] || index.tracks[num] === tracks[num]) resume.current = null;
-                      await scan(index);
-                      if (!Object.keys(index.tracks).length) E("No se encontraron pistas numeradas del 001 al 613.");
-                    }
-                  } catch (error) {
-                    resume.current = null;
-                    E("Instrumentales · " + String(error));
-                  } finally { setBusy(false); }
-                }}>Vincular carpeta de instrumentales</button>}
-                <button disabled={busy} onClick={() => scan().catch(error => E(String(error)))}>
+                    }}
+                  >
+                    Vincular carpeta de instrumentales
+                  </button>
+                )}
+                <button
+                  disabled={busy}
+                  onClick={() =>
+                    refreshMedia().catch((error) => E(String(error)))
+                  }
+                >
                   Actualizar pistas
                 </button>
                 {mode && s && !tracks[num] && (
@@ -1317,99 +1556,13 @@ function App() {
                   {remote ? "Desconectar todos" : "Activar control"}
                 </button>
                 {!remote && (
-                  <button
-                    onClick={() =>
-                      refreshNetwork()
-                    }
-                  >
+                  <button onClick={() => refreshNetwork()}>
                     Actualizar redes
                   </button>
                 )}
               </>
-            ) : panel === "Multimedia" ? (
-              <>
-                <p>Biblioteca · {media.length} archivos</p>
-                <button
-                  className="gold"
-                  disabled={busy}
-                  onClick={() => changeFolder("pick")}
-                >
-                  {busy ? "Esperando selección…" : "+ Agregar carpeta"}
-                </button>
-                <details>
-                  <summary>Vincular por ruta</summary>
-                  <input
-                    className="filter"
-                    value={folder}
-                    onChange={(e) => setFolder(e.target.value)}
-                    placeholder="D:\\Música"
-                  />
-                  <button
-                    disabled={busy || !folder.trim()}
-                    onClick={() =>
-                      changeFolder("add", folder.trim().replace(/^"|"$/g, ""))
-                    }
-                  >
-                    Vincular
-                  </button>
-                </details>
-                {dirs.map((d) => (
-                  <div className="strip" key={d}>
-                    <span style={{ overflowWrap: "anywhere", flex: 1 }}>
-                      {d}
-                    </span>
-                    <button
-                      disabled={busy}
-                      onClick={() => changeFolder("remove", d)}
-                    >
-                      Desvincular
-                    </button>
-                  </div>
-                ))}
-                <button
-                  onClick={() =>
-                    scan().catch(error => E("Biblioteca · " + String(error)))
-                  }
-                >
-                  Actualizar biblioteca e instrumentales
-                </button>
-                <input
-                  className="filter"
-                  type="search"
-                  placeholder="Buscar por carpeta o canción"
-                  value={q}
-                  onChange={(e) => Q(e.target.value)}
-                />
-                {media
-                  .filter((x) => norm(x.name).includes(query))
-                  .slice(0, limit)
-                  .map((x) => (
-                    <div key={x.url} className="strip">
-                      <button
-                        style={{ flex: "1 1 auto", minWidth: 0 }}
-                        className="mediaItem"
-                        onClick={() => select(mediaId(x), true)}
-                      >
-                        {x.video ? "▸" : "♫"} {x.name}
-                      </button>
-                      <Button
-                        icon={
-                          queue.includes(mediaId(x)) ? Check : Plus
-                        }
-                        tip={
-                          queue.includes(mediaId(x))
-                            ? "Quitar de la lista"
-                            : "Añadir a la lista"
-                        }
-                        onClick={() => L(toggle(queue, mediaId(x)))}
-                      />
-                    </div>
-                  ))}
-                {limit <
-                  media.filter((x) => norm(x.name).includes(query)).length && (
-                  <button onClick={() => setLimit(limit + 40)}>Ver más</button>
-                )}
-              </>
+            ) : panel === "Caché" ? (
+              <CachePanel />
             ) : panel === "Fondos" ? (
               <>
                 <label>
@@ -1668,7 +1821,7 @@ function App() {
           {err} ×
         </button>
       )}
-    </>
+    </div>
   );
 }
 function Tile({ f, chosen, pick, remove }) {
@@ -1683,7 +1836,9 @@ function Tile({ f, chosen, pick, remove }) {
   return (
     <div>
       <button className={"tile " + (chosen ? "on" : "")} onClick={pick}>
-        {f.poster ? <img src={f.poster} alt={f.name} /> : url ? (
+        {f.poster ? (
+          <img src={f.poster} alt={f.name} />
+        ) : url ? (
           f.video ? (
             <div className="movie">
               <Video size={30} />

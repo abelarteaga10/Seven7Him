@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "test": "npm run build && node --test tests/audio.test.mjs tests/library.test.mjs tests/remote.test.mjs",
     "tauri": "tauri",
     "portable": "node mobile.mjs && npm run build && node portable.mjs"
   },

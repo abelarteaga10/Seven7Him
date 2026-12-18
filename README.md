@@ -1,6 +1,12 @@
 # Seven7Him 4 · Windows x64
 
-Extrae todo el archivo en una carpeta nueva con permiso de escritura. Abre Abrir.cmd. Se inicia un servicio local y se abre el navegador en http://127.0.0.1:41734/ . Mantén abierta una sola ventana de operador. Al cerrar la aplicación, el servicio termina tras un minuto de inactividad. Los archivos y la reproducción funcionan sin internet.
+## Instalación en Windows
+
+Ejecuta `Seven7Him-4.0.1-x64.exe` y sigue el asistente. El instalador comprueba que Windows tenga Microsoft Edge WebView2 Runtime. Si falta, instala [WebView2 Evergreen](https://developer.microsoft.com/microsoft-edge/webview2/) y vuelve a ejecutar el EXE. Se instala para el usuario actual en `%LOCALAPPDATA%\Programs\Seven7Him` de forma predeterminada. Elige una carpeta propia de la aplicación y evita instalar encima de una copia del proyecto.
+
+Abre Seven7Him desde Inicio. La aplicación utiliza los archivos instalados junto a su ejecutable. Puedes retirar el instalador y reproducir el contenido sin internet. Las carpetas externas que vincules desde Multimedia siguen en su ubicación original. Cierra Seven7Him y espera un minuto antes de actualizar o desinstalar para que el servicio local termine.
+
+Para la edición portátil del proyecto, abre `Abrir.cmd`. Este comando inicia el servicio y abre http://127.0.0.1:41734/ en el navegador. Mantén abierta una sola ventana de operador.
 
 ## Inicio y proyección
 
@@ -16,9 +22,11 @@ Conecta la laptop y el celular a la misma red privada de confianza. En Herramien
 
 El teléfono permite buscar, reproducir, pausar, cambiar la letra, retomar el avance automático, ajustar volumen y fondo, ocultar la letra y gestionar la lista. El sonido sale de la laptop. Si el navegador restringe el primer inicio de audio, pulsa reproducir una vez en la laptop.
 
-## Instrumentales
+## Cantados e instrumentales
 
-Coloca tus pistas en src-tauri/Instrumentales. Ejemplo válido: 001 - Cantad alegres al Senor.mp3. El programa utiliza el número inicial de uno a tres dígitos. Guarda una pista por número. Reinicia o pulsa Multimedia → Actualizar biblioteca e instrumentales. En Herramientas → Modo de audio o Cantado ▾ elige la versión y pulsa Confirmar cambio. Se utiliza la versión cantada cuando falta la pista. Las pistas con introducciones o arreglos diferentes pueden requerir avance manual.
+En el proyecto, los cantados están en `src-tauri/audio` y las pistas en `src-tauri/Instrumentales`. En la aplicación instalada, ambas carpetas están junto a `seven7him.exe`. Guarda un MP3 por número del 001 al 613 en cada una. Solo se usa el número al comienzo del nombre, como en `088 Oh, aldehuela de Belén.mp3` y `002 - Da gloria al Senor.mp3`. El campo histórico `audio` del catálogo no determina qué archivo se reproduce.
+
+Reinicia o pulsa Multimedia → Actualizar biblioteca e instrumentales. En Herramientas → Modo de audio o Cantado ▾ elige la versión y pulsa Confirmar cambio. Se utiliza la versión cantada cuando falta la pista. Las pistas con introducciones o arreglos diferentes pueden requerir avance manual.
 
 ## Biblioteca multimedia
 
@@ -33,9 +41,19 @@ En Multimedia pulsa Actualizar. Se recorren también las subcarpetas y se muestr
 
 ## Proyecto para VS Code
 
-Abre la carpeta Seven7Him. Usa npm ci y npm run tauri dev con Rust MSVC, las herramientas C++ y WebView2 instalados. El motor local para Windows x64 ya se incluye en src-tauri/motor. Para generar un instalador usa npm run tauri build. Cierra la versión del navegador y espera un minuto antes de cambiar de edición. La primera descarga de dependencias de desarrollo requiere internet.
+Abre la raíz del proyecto. Usa `npm ci` y `npm run tauri dev` con Node.js, Rust MSVC x64, las herramientas C++ y WebView2 instalados. El motor local para Windows x64 ya se incluye en `src-tauri/motor`. Cierra la versión del navegador y espera un minuto antes de cambiar de edición. La primera descarga de dependencias de desarrollo requiere internet.
 
-Para actualizar los tiempos edita Datos/JSON y ejecuta node actualizar.mjs. Para regenerar la página del celular ejecuta node mobile.mjs. Para la edición portátil ejecuta npm run build y después node portable.mjs. La carpeta Originales contiene las letras TXT y los JSON previos a la sincronización.
+### Generar el instalador único
+
+1. Instala Inno Setup 7 con el idioma español. El generador busca `ISCC.exe` en las carpetas habituales y en PATH. Si lo instalaste en otra carpeta puedes definir `ISCC` con la ruta completa del compilador.
+2. Haz doble clic en `Generar-Instalador.cmd` en la raíz. Espera a que aparezca **LISTO**. Para esta versión el resultado es `Instalador-Seven7Him-4.0.1\Seven7Him-4.0.1-x64.exe`.
+3. Distribuye únicamente el EXE. Una nueva compilación de la misma versión sustituye el instalador anterior una vez verificada la salida. Reserva espacio para ambos durante la generación.
+
+El comando compila con `tauri build --no-bundle`, actualiza las páginas locales y comprueba los recursos. Inno Setup lee los originales desde `src-tauri`. Los MP3 y fondos se almacenan sin compresión. El generador comprueba el [límite de 4.200.000.000 bytes de Inno Setup](https://jrsoftware.org/inno-setup/documentation/topic_setup_diskspanning.htm). Si la biblioteca crece demasiado, vincula las carpetas adicionales desde Multimedia en el equipo de destino.
+
+Para revisar las colecciones sin compilar, ejecuta `node Crear-Instalador.cjs --revisar`. Para probar las rutas y la lectura por rangos en desarrollo y producción, ejecuta `npm test`. Las pruebas nativas se ejecutan con `cargo test --locked --manifest-path src-tauri/Cargo.toml`.
+
+Para actualizar los tiempos edita Datos/JSON y ejecuta `node actualizar.mjs`. Para regenerar la página del celular ejecuta `node mobile.mjs`. La carpeta Originales contiene las letras TXT y los JSON previos a la sincronización.
 
 Para regenerar la versión portátil y el control móvil local después de modificar las fuentes ejecuta npm run portable.
 

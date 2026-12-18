@@ -46,13 +46,13 @@ function row(n, title, queue = false) {
 }
 el("lists").onchange = (e) => action("list", +e.target.value);
 el("search").oninput = (e) =>
-      el("results").replaceChildren(
-        ...(e.target.value
-          ? find(e.target.value)
-              .slice(0, 12)
-              .map((s) => row(s.numero, s.titulo))
-          : []),
-      );
+  el("results").replaceChildren(
+    ...(e.target.value
+      ? find(e.target.value)
+          .slice(0, 12)
+          .map((s) => row(s.numero, s.titulo))
+      : []),
+  );
 el("volume").onchange = (e) => action("volume", +e.target.value);
 el("bg").onchange = (e) => action("bg", e.target.value);
 document
@@ -90,6 +90,8 @@ function render(s) {
   el("controls").hidden = false;
   el("status").textContent = "";
   if (JSON.stringify(s) !== last && s.bgs) {
+    document.documentElement.dataset.theme =
+      s.scheme === "light" ? "light" : "dark";
     el("song").textContent = s.title;
     el("line").textContent = s.line;
     el("play").textContent = s.playing ? "Pausar" : "Reproducir";

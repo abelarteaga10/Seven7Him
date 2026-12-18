@@ -1,18 +1,7 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 use tauri::Manager;
+mod catalogue;
 mod library;
-#[tauri::command]
-fn audio_dir(app: tauri::AppHandle) -> Result<String, String> {
-    let dir = app
-        .path()
-        .resource_dir()
-        .map_err(|e| e.to_string())?
-        .join("audio");
-    if !dir.is_dir() {
-        return Err("Falta la carpeta audio".into());
-    }
-    Ok(dir.to_string_lossy().into_owned())
-}
 #[tauri::command]
 fn project(app: tauri::AppHandle, action: String) -> Result<(), String> {
     let w = app
@@ -43,11 +32,7 @@ fn main() {
             #[cfg(target_os = "windows")]
             {
                 use std::os::windows::process::CommandExt;
-                let root = if cfg!(debug_assertions) {
-                    std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-                } else {
-                    app.path().resource_dir()?
-                };
+                let root = library::root(app.handle()).map_err(std::io::Error::other)?;
                 let _wifi = std::process::Command::new(root.join("motor/node.exe"))
                     .current_dir(root.join("motor"))
                     .arg("server.cjs")
@@ -57,12 +42,14 @@ fn main() {
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![
-            audio_dir,
+            library::hymn_index,
             project,
             ampliar,
             library::landscape,
             library::pick_folder,
-            library::media_index
+            library::media_index,
+            catalogue::catalogue,
+            catalogue::media_access
         ])
         .on_window_event(|w, event| {
             if let tauri::WindowEvent::CloseRequested { api, .. } = event {

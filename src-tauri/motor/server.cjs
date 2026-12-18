@@ -13,15 +13,14 @@ const origins = new Set([
   "https://tauri.localhost",
   "tauri://localhost",
 ]);
-const mime = {
-  ".mp3": "audio/mpeg",
-  ".mp4": "video/mp4",
-  ".webm": "video/webm",
-  ".ogg": "audio/ogg",
-  ".wav": "audio/wav",
-  ".m4a": "audio/mp4",
-  ".m4v": "video/mp4",
-};
+const {
+  mime,
+  stream,
+  mediaRoutes,
+  readHymns,
+  hymnUrls,
+} = require("./media.cjs");
+const serveMedia = mediaRoutes(base);
 let paths = new Map(),
   session = null,
   commands = [],
@@ -29,79 +28,79 @@ let paths = new Map(),
   last = Date.now(),
   counter = 0;
 const { folders, edit } = require("./folders.cjs");
-function scan() {
-  let tracks = {},
-    media = [],
-    fresh = new Map();
-  function walk(root, folder, inst) {
-    if (!fs.existsSync(folder)) return;
+async function scan() {
+  const media = [],
+    directories = [],
+    fresh = new Map(),
+    seen = new Set();
+  const dirs = folders();
+  const hash = (file) => crypto.createHash("sha256").update(file).digest("hex");
+  async function walk(folder, parent = "", linked = false) {
+    const normalized = folder.toLowerCase();
+    if (seen.has(normalized)) return;
+    seen.add(normalized);
+    const info = {
+      path: folder,
+      id: hash(folder),
+      name: path.basename(folder) || folder,
+      parent,
+      linked,
+      available: false,
+    };
+    directories.push(info);
     let entries;
     try {
-      entries = fs.readdirSync(folder, { withFileTypes: true });
+      const stat = await fs.promises.stat(folder);
+      entries = await fs.promises.readdir(folder, { withFileTypes: true });
+      Object.assign(info, {
+        available: true,
+        modified: stat.mtimeMs,
+        added: stat.birthtimeMs,
+      });
     } catch {
       return;
     }
     for (const entry of entries) {
       const file = path.join(folder, entry.name);
       if (entry.isDirectory()) {
-        walk(root, file, inst);
+        await walk(file, folder);
         continue;
       }
       const type = mime[path.extname(file).toLowerCase()];
       if (!entry.isFile() || !type) continue;
-      const id = crypto.createHash("sha256").update(file).digest("hex");
-      const url = local + "/file/" + id;
-      if (fresh.has(id)) continue;
+      const stat = await fs.promises.stat(file).catch(() => null);
+      if (!stat) continue;
+      const id = hash(file);
       fresh.set(id, file);
-      if (inst) {
-        const match = path.parse(entry.name).name.match(/[0-9]+/);
-        if (match && +match[0] >= 1 && +match[0] <= 613 && type.startsWith("audio")) tracks[+match[0]] = url;
-      } else
-        media.push({
-          name: path.relative(root, file),
-          url,
-          video: type.startsWith("video"),
-        });
+      media.push({
+        id,
+        parent: folder,
+        name: entry.name,
+        url: local + "/file/" + id,
+        video: type.startsWith("video"),
+        available: true,
+        bytes: stat.size,
+        modified: stat.mtimeMs,
+        added: stat.birthtimeMs,
+      });
     }
   }
-  for (const name of ["Instrumentales", "Biblioteca"]) {
-    const root = path.join(base, name);
-    walk(root, root, name === "Instrumentales");
-  }
+  for (const dir of dirs) await walk(dir, "", true);
+  await walk(path.join(base, "Biblioteca"));
   const config = path.join(base, "carpetas.txt");
   if (fs.existsSync(config))
     for (const dir of fs
       .readFileSync(config, "utf8")
       .split(/\r?\n/)
-      .map((x) => x.trim())
-      .filter((x) => path.isAbsolute(x) && !x.startsWith("\\\\")))
-      walk(dir, dir, false);
-  const dirs = folders();
-  for (const dir of dirs) walk(path.dirname(dir), dir, false);
+      .map((x) => x.trim()))
+      if (path.isAbsolute(dir) && !dir.startsWith("\\\\")) await walk(dir);
   paths = fresh;
-  return { tracks, media, dirs };
-}
-function stream(req, res, file) {
-  if (!file || !fs.existsSync(file)) {
-    res.writeHead(404);
-    return res.end();
-  }
-  const size = fs.statSync(file).size;
-  const range = /^bytes=(\d+)-(\d*)$/.exec(req.headers.range || "");
-  const start = range ? +range[1] : 0,
-    end = range && range[2] ? Math.min(size - 1, +range[2]) : size - 1;
-  if (start > end) {
-    res.writeHead(416);
-    return res.end();
-  }
-  res.setHeader("Accept-Ranges", "bytes");
-  res.setHeader("Content-Type", mime[path.extname(file).toLowerCase()]);
-  if (range) res.setHeader("Content-Range", `bytes ${start}-${end}/${size}`);
-  res.writeHead(range ? 206 : 200, { "Content-Length": end - start + 1 });
-  const input = fs.createReadStream(file, { start, end });
-  res.on("close", () => input.destroy());
-  input.on("error", () => res.destroy());
-  input.pipe(res);
+  return {
+    tracks: hymnUrls(readHymns(base)).tracks,
+    media,
+    dirs,
+    folders: directories,
+  };
 }
 const addresses = () =>
   Object.values(os.networkInterfaces())
@@ -145,7 +144,7 @@ function handle(phone) {
         res.end();
         return;
       }
-      if (req.method === "GET") {
+      if (req.method === "GET" || req.method === "HEAD") {
         if (phone && url === "/") {
           res.setHeader("Content-Type", "text/html;charset=utf-8");
           return res.end(fs.readFileSync(path.join(__dirname, "mobile.html")));
@@ -157,11 +156,7 @@ function handle(phone) {
           }
           if (url.startsWith("/file/"))
             return stream(req, res, paths.get(url.slice(6)));
-          if (/^\/(audio|fondos)\/[^/]+\.(mp3|mp4)$/i.test(url)) {
-            const name = decodeURIComponent(url.split("/")[2]);
-            if (!/[\\/:]/.test(name))
-              return stream(req, res, path.join(base, url.split("/")[1], name));
-          }
+          return serveMedia(req, res, () => send({}, 404));
         }
         return send({}, 404);
       }
@@ -182,9 +177,9 @@ function handle(phone) {
         last = Date.now();
         if (url === "/folder") {
           await edit(data);
-          return send(scan());
+          return send(await scan());
         }
-        if (url === "/scan") return send(scan());
+        if (url === "/scan") return send(await scan());
         if (url === "/ips") return send(addresses());
         if (url === "/stop") {
           stop();

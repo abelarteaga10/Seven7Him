@@ -1,0 +1,714 @@
+.library {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+  padding: clamp(18px, 3vh, 36px) var(--pad) 0;
+  gap: clamp(14px, 2.2vh, 25px);
+}
+.library h1,
+.library h2,
+.lib-dialog h2 {
+  margin: 0;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+}
+.library h1 {
+  font-size: clamp(26px, 2.15vw, 39px);
+  font-weight: 700;
+}
+.library h2 {
+  font-size: clamp(19px, 1.5vw, 25px);
+  font-weight: 650;
+}
+.library button {
+  font-size: 14px;
+}
+.search-line,
+.lib-search,
+.shelf,
+.view-tools,
+.filter-tabs,
+.crumbs,
+.folder-line,
+.unavailable,
+.description,
+.indexing,
+.dialog-end,
+.art-preview {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.search-line {
+  gap: 20px;
+}
+.lib-search {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  padding: 0 15px;
+  border-radius: 12px;
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  color: var(--muted);
+}
+.lib-search input {
+  min-width: 0;
+  flex: 1;
+  outline: none;
+  border: none;
+  background: none;
+  color: var(--text);
+  padding: 0;
+}
+button.add-folder {
+  padding: 0 clamp(22px, 3vw, 50px);
+  height: 46px;
+  border-radius: 12px;
+  font-size: 15px;
+}
+.shelf {
+  justify-content: space-between;
+  min-height: 36px;
+}
+.view-tools {
+  gap: 4px;
+}
+.view-tools button {
+  font-size: 13px;
+}
+.indexing {
+  font-size: 13px;
+  color: var(--muted);
+}
+.indexing svg {
+  animation: turn 2s linear infinite;
+}
+@keyframes turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.folder-line h1,
+.crumbs button,
+.details strong,
+.origin {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.crumbs {
+  overflow: auto;
+  scrollbar-width: thin;
+  gap: 4px;
+  color: var(--muted);
+  margin: -7px 0 -10px -6px;
+}
+.crumbs button {
+  display: block;
+  min-width: 26px;
+  max-width: 26vw;
+  padding: 6px;
+}
+.crumbs button:last-child {
+  color: var(--text);
+}
+.crumbs svg {
+  flex: none;
+  vertical-align: middle;
+}
+.folder-line {
+  gap: 16px;
+}
+.folder-line > span:not(.folder-art) {
+  white-space: nowrap;
+  color: var(--muted);
+}
+.folder-line .lib-search {
+  flex: 0 0 37%;
+  margin-left: auto;
+  height: 42px;
+}
+.folder-line > .folder-art {
+  width: 62px;
+}
+.filter-tabs {
+  gap: 6px;
+}
+.filter-tabs button {
+  padding: 8px 16px;
+  background: none;
+  border: 0;
+  color: var(--muted);
+  border-radius: 24px;
+  white-space: nowrap;
+}
+.filter-tabs button[aria-pressed="true"] {
+  background: var(--selected);
+  color: var(--gold);
+  font-weight: 650;
+}
+.folder-line + .shelf {
+  border-bottom: 1px solid var(--edge);
+  padding-bottom: 10px;
+}
+.library-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overflow-x: hidden;
+  scrollbar-gutter: stable;
+  overscroll-behavior: contain;
+}
+.virtual-space {
+  position: relative;
+}
+.library-grid {
+  display: grid;
+  position: absolute;
+  left: 0;
+  right: 0;
+}
+.entry {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  box-shadow: var(--card-shadow);
+}
+.entry:hover,
+.entry:focus-within {
+  border-color: color-mix(in srgb, var(--gold) 65%, var(--edge));
+}
+.entry.active-song {
+  border-color: var(--gold);
+  box-shadow: inset 0 0 0 1px var(--gold);
+}
+button.entry-open {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  border: none;
+  background: transparent;
+  padding: 0;
+  justify-content: flex-start;
+  gap: 0;
+  width: 100%;
+  text-align: left;
+}
+.entry .details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+  flex: 1;
+}
+.details strong {
+  font-size: 15px;
+  line-height: 1.25;
+  font-weight: 620;
+}
+.description,
+.origin,
+.file-size {
+  font-size: 13px;
+  color: var(--muted);
+  gap: 5px;
+}
+.origin {
+  font-size: 12px;
+}
+.entry-actions {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  bottom: 11px;
+  right: 9px;
+  gap: 2px;
+}
+.entry-actions button {
+  background: none;
+  border: none;
+  padding: 7px;
+  border-radius: 8px;
+  color: var(--muted);
+}
+.entry-actions button svg {
+  width: 17px;
+  height: 17px;
+}
+.entry-actions button:hover,
+.entry-actions .liked {
+  background: var(--selected);
+  color: var(--gold);
+}
+.entry.directory .entry-actions {
+  top: 5px;
+  right: 6px;
+  bottom: auto;
+}
+.directory .entry-open {
+  padding: 0 20px;
+  gap: 16px;
+}
+.directory .details {
+  padding: 4px 0 4px 16px;
+  border-left: 1px solid var(--edge);
+  gap: 7px;
+}
+.directory .details strong {
+  font-size: clamp(16px, 1.18vw, 20px);
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow-wrap: anywhere;
+}
+.directory .description {
+  font-size: 14px;
+}
+.folder-art {
+  display: block;
+  position: relative;
+  width: 27%;
+  max-width: 126px;
+  aspect-ratio: 116/94;
+  color: color-mix(in srgb, var(--tint) 85%, white);
+  flex: none;
+}
+.folder-art svg:first-child {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.folder-art .folder-mark {
+  position: absolute;
+  width: 43%;
+  height: 48%;
+  top: 37%;
+  left: 28%;
+  color: #fff8df;
+}
+.pin-badge {
+  position: absolute;
+  top: 9px;
+  left: 10px;
+  color: var(--gold);
+  pointer-events: none;
+}
+.directory .chevron {
+  color: var(--muted);
+}
+.offline .folder-art {
+  opacity: 0.52;
+}
+.offline .description,
+.danger,
+.unavailable {
+  color: var(--danger);
+}
+.unavailable {
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+.poster {
+  position: relative;
+  min-height: 0;
+  display: grid;
+  width: 100%;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  background: var(--bg);
+  place-items: center;
+}
+.placeholder {
+  display: grid;
+  place-items: center;
+  background: var(--selected);
+  color: var(--gold);
+  width: 100%;
+  height: 100%;
+}
+.placeholder svg {
+  width: 24%;
+  height: 42%;
+  opacity: 0.75;
+}
+.poster img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cover-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--gold);
+  color: var(--ink);
+  width: 40px;
+  height: 40px;
+  box-shadow: var(--card-shadow);
+}
+.poster .placeholder + .cover-play {
+  opacity: 0;
+}
+.file:hover .cover-play,
+.active-song .cover-play {
+  opacity: 1;
+}
+.duration {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.library-scroll:not(.list) .file .entry-open {
+  flex-direction: column;
+  align-items: stretch;
+}
+.library-scroll:not(.list) .file .details {
+  padding: 10px 12px;
+}
+.library-scroll:not(.list) .file-size {
+  display: none;
+}
+.library-scroll:not(.list) .duration {
+  position: absolute;
+  right: 9px;
+  top: calc(100% - 102px);
+  background: #10131bea;
+  color: white;
+  padding: 3px 7px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+.library-scroll:not(.list) .entry-open:has(.origin) .duration {
+  top: calc(100% - 121px);
+}
+.library-scroll:not(.list) .file .origin,
+.library-scroll:not(.list) .file .description {
+  padding-right: 89px;
+  white-space: nowrap;
+}
+.library-scroll.small .file .description {
+  font-size: 12px;
+  padding-right: 74px;
+  gap: 3px;
+}
+.library-scroll.small .file .description svg {
+  display: none;
+}
+.library-scroll:not(.roots):not(.list) .directory .entry-open {
+  flex-direction: column;
+  gap: 0;
+  align-items: stretch;
+  padding: 0;
+}
+.library-scroll:not(.roots):not(.list) .folder-art {
+  width: 100%;
+  max-width: none;
+  aspect-ratio: 16/9;
+  display: grid;
+  place-items: center;
+}
+.library-scroll:not(.roots):not(.list) .folder-art svg:first-child {
+  height: 65%;
+  width: 45%;
+}
+.library-scroll:not(.roots):not(.list) .folder-mark {
+  width: 16%;
+  height: 31%;
+  left: 42%;
+  top: 41%;
+}
+.library-scroll:not(.roots):not(.list) .directory .details {
+  padding: 9px 13px;
+  border: none;
+  gap: 5px;
+}
+.library-scroll:not(.roots):not(.list) .directory .details strong {
+  display: block;
+  white-space: nowrap;
+  font-size: 15px;
+}
+.library-scroll:not(.roots):not(.list) .directory .chevron {
+  display: none;
+}
+.small .entry-actions button {
+  padding: 5px;
+}
+.small .entry-actions button svg {
+  width: 16px;
+  height: 16px;
+}
+.small .directory .entry-open {
+  gap: 10px;
+  padding: 0 12px;
+}
+.small .directory .details {
+  padding-left: 10px;
+}
+.small .details strong {
+  font-size: 14px;
+}
+.small .cover-play {
+  width: 32px;
+  height: 32px;
+}
+.small .chevron {
+  display: none;
+}
+.list .entry {
+  border-radius: 9px;
+  box-shadow: none;
+}
+.list .entry-open {
+  flex-direction: row;
+  gap: 16px;
+  padding: 5px 120px 5px 12px;
+}
+.list .poster,
+.list .folder-art {
+  width: 74px;
+  border-radius: 6px;
+  flex: none;
+}
+.list .folder-art {
+  height: 42px;
+}
+.list .folder-art .folder-mark {
+  height: 46%;
+}
+.list .directory .details,
+.list .file .details {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) 110px;
+  gap: 2px 16px;
+  border: 0;
+  padding: 0;
+}
+.list .details strong,
+.list .directory .details strong {
+  font-size: 14px;
+  min-width: 0;
+  white-space: nowrap;
+  display: block;
+}
+.list .description {
+  font-size: 13px;
+}
+.list .entry-actions,
+.list .entry.directory .entry-actions {
+  bottom: 0;
+  top: 0;
+  right: 10px;
+}
+.list .duration,
+.list .file-size {
+  width: 70px;
+  text-align: right;
+  color: var(--muted);
+  font-size: 13px;
+}
+.list .chevron {
+  display: none;
+}
+.list .directory .entry-open {
+  padding-right: 292px;
+}
+.list .pin-badge {
+  top: 3px;
+  left: 3px;
+}
+.list .cover-play {
+  width: 24px;
+  height: 24px;
+}
+.list .cover-play svg {
+  width: 13px;
+}
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  min-height: 100%;
+  text-align: center;
+  padding: 16px;
+}
+.empty > svg {
+  color: var(--gold);
+}
+.empty h2 {
+  font-size: 21px;
+}
+.empty p {
+  max-width: 390px;
+}
+.empty .bare {
+  color: var(--gold);
+}
+.menu-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+}
+.lib-menu,
+.lib-dialog {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--edge);
+  box-shadow: var(--shadow);
+  border-radius: 14px;
+  overflow: auto;
+}
+.lib-menu {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 16px);
+  min-width: 215px;
+  padding: 6px;
+  outline: none;
+}
+.lib-menu button {
+  text-align: left;
+  justify-content: flex-start;
+  flex: none;
+  border: 0;
+  background: none;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+.lib-menu .chosen {
+  color: var(--gold);
+  background: var(--selected);
+}
+.lib-menu .chosen svg:last-child {
+  margin-left: auto;
+}
+.lib-menu p {
+  max-width: 210px;
+  font-size: 13px;
+  padding: 9px;
+}
+.lib-dialog {
+  width: min(92vw, 420px);
+  padding: 0;
+}
+.lib-dialog::backdrop {
+  background: #0007;
+}
+.lib-dialog section,
+.cache {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.cache {
+  padding: 8px 0;
+}
+.lib-dialog section {
+  padding: 22px;
+}
+.dialog-end {
+  justify-content: flex-end;
+}
+.palette {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+.palette span {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+.palette button[aria-pressed="true"] {
+  border-color: var(--gold);
+  background: var(--selected);
+}
+.art-preview strong {
+  overflow-wrap: anywhere;
+  min-width: 0;
+  max-height: 94px;
+  overflow: auto;
+}
+@media (max-width: 1160px) {
+  .view-tools button span {
+    display: none;
+  }
+  .filter-tabs button {
+    padding: 8px 12px;
+  }
+  .directory .chevron {
+    display: none;
+  }
+  .folder-line {
+    gap: 10px;
+  }
+  .library {
+    padding-left: 3%;
+    padding-right: 3%;
+  }
+  .indexing {
+    font-size: 0;
+    gap: 0;
+  }
+}
+@media (max-width: 950px) {
+  .folder-line h1 {
+    font-size: 23px;
+  }
+  .folder-line .lib-search {
+    flex-basis: 34%;
+  }
+  .filter-tabs {
+    gap: 0;
+  }
+  .library .shelf {
+    gap: 0;
+  }
+  .list .file-size {
+    display: none;
+  }
+  .list .directory .entry-open {
+    padding-right: 206px;
+  }
+  .list .entry-open {
+    gap: 9px;
+  }
+}
+@media (max-height: 660px) {
+  .library {
+    gap: 10px;
+    padding-top: 13px;
+  }
+  .folder-line > .folder-art {
+    width: 48px;
+  }
+  .library h1 {
+    font-size: 25px;
+  }
+  .library .crumbs {
+    margin-bottom: -5px;
+  }
+  .folder-line + .shelf {
+    padding-bottom: 6px;
+  }
+  .empty {
+    gap: 8px;
+  }
+  .empty > svg {
+    width: 28px;
+    height: 28px;
+  }
+}

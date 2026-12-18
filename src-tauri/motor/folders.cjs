@@ -34,11 +34,11 @@ try { if($d.ShowDialog($w) -eq 'OK'){[Console]::WriteLine($d.SelectedPath)} } fi
     ),
   );
 }
-async function edit({ op, dir }) {
-  if (op === "pick") {
+async function edit({ op, dir, old }) {
+  if (op === "pick" || op === "locate") {
     dir = await picker();
     if (!dir) return;
-    op = "add";
+    if (op === "pick") op = "add";
   }
   if (
     typeof dir !== "string" ||
@@ -47,8 +47,19 @@ async function edit({ op, dir }) {
   )
     throw Error("Ruta local inválida");
   dir = path.normalize(dir);
-  const dirs = folders().filter((x) => x !== dir);
-  if (op === "add") {
+  const dirs = folders().filter((x) =>
+    op === "remove" ? x !== dir : op !== "locate" || x !== old,
+  );
+  if (op === "add" || op === "locate") {
+    const folded = (s) => path.resolve(s).toLowerCase() + path.sep;
+    if (
+      dirs.some(
+        (x) =>
+          folded(x).startsWith(folded(dir)) ||
+          folded(dir).startsWith(folded(x)),
+      )
+    )
+      throw Error("Carpeta duplicada");
     if (!fs.statSync(dir).isDirectory()) throw Error("No es una carpeta");
     dirs.push(dir);
   } else if (op !== "remove") throw Error();
